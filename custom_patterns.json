@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__conseil_pointure",
+      "topic_label": "Re: Conseil Pointure",
+      "situation": "Re: Conseil Pointure",
+      "response_template": "Bonjour Luc,\n\nLe Powell en 42 est effectivement épuisé dans le coloris Daim Suede Taupe et Cuir Noir. En revanche, le 42 est disponible en Cuir Grainé Marron si ce coloris vous convient.\n\nPour les autres coloris, je ne peux pas vous promettre de réassort ni vous donner de date. Si vous souhaitez être alerté en priorité, vous pouvez vous abonner directement sur la fiche produit en cliquant sur la pointure épuisée.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__14123_confirm_e",
       "topic_label": "Re: Commande #14123 confirmée",
       "situation": "Re: Commande #14123 confirmée",
