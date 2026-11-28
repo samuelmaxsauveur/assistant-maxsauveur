@@ -2,6 +2,22 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__13370_confirm_e",
+      "topic_label": "Re: Commande #13370 confirmée",
+      "situation": "Re: Commande #13370 confirmée",
+      "response_template": "Salut George,\n\nTa commande #13370 (Wico Veau Velours Chocolat, 43) est bien enregistrée. D'après les informations que nous avons côté logistique, les paires arrivent chez nous la semaine prochaine et la tienne partira dans la foulée. Tu recevras automatiquement un email avec ton lien de suivi dès l'expédition.\n\nBon weekend !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande__13247",
+      "topic_label": "Commande #13247",
+      "situation": "Commande #13247",
+      "response_template": "Bonjour Johann,\n\nMerci pour la photo. Vous avez bien reçu Embauchoirs cèdre Max Sauveur avec deux pieds gauches au lieu d'un pied gauche et un pied droit au lieu de Embauchoirs bois de cèdre en 42 : l'erreur vient de notre atelier, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-11-28/LABEL-49adc8db-e3f8-498d-87a3-2af534b2a5e8-1795885286634-6A08379800474.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__re__commande_14113_question",
       "topic_label": "Re: Re: Commande 14113 question",
       "situation": "Re: Re: Commande 14113 question",
@@ -1072,14 +1088,6 @@
       "response_template": "Bonjour Chakir,\n\nNous n'avons pas encore réceptionné votre retour dans notre entrepôt. Dès réception et contrôle de la paire, le remboursement est traité sous 10 jours ouvrés.\n\nAvez-vous un numéro de suivi pour votre retour ? Cela permettra de localiser le colis.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 3
-    },
-    {
-      "topic": "commande__13247",
-      "topic_label": "Commande #13247",
-      "situation": "Commande #13247",
-      "response_template": "Bonjour Johann,\n\nPourriez-vous nous envoyer une photo des deux embauchoirs concernés ? Cela nous permettra de confirmer le problème côté logistique et de déclencher l'envoi de remplacement.\n\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
     },
     {
       "topic": "re__form_name_form_submitted_2026_11_06_15_15_14",
