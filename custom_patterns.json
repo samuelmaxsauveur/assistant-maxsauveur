@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__commande__13394",
+      "topic_label": "Re: Re: Commande #13394",
+      "situation": "Re: Re: Commande #13394",
+      "response_template": "Bonjour Gabriel,\n\nNous venons de modifier un paramètre sur votre code, il devrait maintenant fonctionner sans problème.\n\nN'hésitez pas si vous avez le moindre souci.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__10789___bottines_dakota_noires___d_collement_d",
       "topic_label": "Re: Commande #10789 – Bottines Dakota noires : décollement de la trépointe",
       "situation": "Re: Commande #10789 – Bottines Dakota noires : décollement de la trépointe",
