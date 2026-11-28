@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__10789___bottines_dakota_noires___d_collement_d",
+      "topic_label": "Re: Commande #10789 – Bottines Dakota noires : décollement de la trépointe",
+      "situation": "Re: Commande #10789 – Bottines Dakota noires : décollement de la trépointe",
+      "response_template": "Bonjour Jean-Baptiste,\n\nVotre paire est bien entre les mains de notre cordonnier. Comptez environ un mois avant qu'elle vous soit renvoyée.\n\nBon week-end à vous,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__conseil_pointure",
       "topic_label": "Re: Conseil Pointure",
       "situation": "Re: Conseil Pointure",
