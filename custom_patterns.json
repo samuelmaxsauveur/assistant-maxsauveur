@@ -5,9 +5,9 @@
       "topic": "re__bottines_wayne_bordeaux",
       "topic_label": "Re: Bottines wayne bordeaux",
       "situation": "Re: Bottines wayne bordeaux",
-      "response_template": "Bonjour matthieu,\n\nNous acceptons la prise en charge de votre paire pour réparation.\n\nVoici la procédure :\n\n1. Imprimez l'étiquette de retour prépayée ci-dessous et collez-la sur le colis :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-11-28/LABEL-7d301029-0198-4370-bdff-3ed69102adef-1795885441537-6A08376359135.pdf\n\n2. Téléchargez et complétez le bon de retour disponible ici : https://maxsauveur.com/pages/livraison-et-retour\nIndiquez comme motif : \"réparation\".\nNotez également votre référence de réparation : #14091_REPARATION\n\n3. Glissez le bon de retour à l'intérieur du colis et expédiez-le à :\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nComptez 6 à 8 semaines maximum entre la réception de votre paire et son retour chez vous. Si la réparation n'est pas possible, nous procéderons à un échange directement avec notre atelier.\n\nN'hésitez pas si vous avez la moindre question.\n\nJohn de Max Sauveur",
+      "response_template": "Bonjour Matthieu,\n\nPas de souci. Si vous préférez, nous pouvons vous échanger votre paire plutôt que de procéder à une réparation.\n\nL'étiquette de retour que nous vous avons envoyée est toujours valable. Utilisez-la pour nous renvoyer les boots, en indiquant comme motif « échange » sur le bon de retour (disponible ici : https://maxsauveur.com/pages/livraison-et-retour).\n\nDès réception et contrôle de la paire, nous organisons l'envoi de votre Wayne Bordeaux en 42.\n\nJohn de Max Sauveur",
       "key_points": "",
-      "example_count": 2
+      "example_count": 3
     },
     {
       "topic": "re__commande__13370_confirm_e",
