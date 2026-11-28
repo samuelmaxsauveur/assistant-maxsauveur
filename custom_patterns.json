@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__dakota_again",
+      "topic_label": "Re: Dakota again",
+      "situation": "Re: Dakota again",
+      "response_template": "Bonjour Thomas,\n\nLe lien de l'étiquette de notre précédent message ne fonctionnait pas. Voici le bon :\n\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-11-19/LABEL-baf69804-4f1d-4e73-bbd3-6f168b0d0459-1795099920084-6A08311842449.pdf\n\nIl s'ouvre en PDF. Collez l'étiquette sur le colis, glissez le bon de retour complété à l'intérieur, en notant la référence #12786_REPARATION_BIS, puis déposez-le dans un bureau de poste ou un point Colissimo.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "form_name_form_submitted_2026_11_28_09_41_27",
       "topic_label": "Form name Form submitted 2026-11-28 09:41:27",
       "situation": "Form name Form submitted 2026-11-28 09:41:27",
@@ -1198,14 +1206,6 @@
       "topic_label": "Re: Commande #13378 confirmée",
       "situation": "Re: Commande #13378 confirmée",
       "response_template": "Bonjour Gilles,\n\nLes Wico sont bien arrivés en entrepôt cette semaine. Après contrôle, votre commande #13378 partira la semaine prochaine. Vous recevrez automatiquement votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__dakota_again",
-      "topic_label": "Re: Dakota again",
-      "situation": "Re: Dakota again",
-      "response_template": "Bonjour Thomas,\n\nMerci, nous avons bien noté que vous nous retournez la paire sous peu.\n\nNous vérifions la disponibilité du 45 et revenons vers vous très rapidement avec une solution concrète.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
