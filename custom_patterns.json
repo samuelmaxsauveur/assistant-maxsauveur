@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_11_28_09_41_27",
+      "topic_label": "Form name Form submitted 2026-11-28 09:41:27",
+      "situation": "Form name Form submitted 2026-11-28 09:41:27",
+      "response_template": "Bonjour Timothé,\n\nAucun réassort n'est prévu pour le moment sur la Tony en cuir noir lisse.\n\nSi la situation évolue, nos abonnés en seront informés en priorité via la newsletter.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande_14118",
       "topic_label": "Commande 14118",
       "situation": "Commande 14118",
