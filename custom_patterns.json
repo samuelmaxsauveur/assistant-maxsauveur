@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__commande_14113_question",
+      "topic_label": "Re: Re: Commande 14113 question",
+      "situation": "Re: Re: Commande 14113 question",
+      "response_template": "Bonjour Paul,\n\nBonne nouvelle sur le stock : le 42 et le 42,5 sont tous les deux disponibles.\n\nMa recommandation avec 26,8 cm de pied reste le 42. Le Paul chausse serré au début, c'est voulu sur un mocassin sans lacets, le maintien en dépend. Le cuir et la semelle en liège se moulent progressivement au pied après quelques ports, et le confort s'installe rapidement. Le 42,5 est une option si vous souhaitez un peu plus de jeu dès le départ, mais il y a un risque que la chaussure devienne trop libre après rodage.\n\nDites-moi vers quelle taille vous souhaitez basculer et je modifie la commande immédiatement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "probl_me_de_semelle",
       "topic_label": "Problème de semelle",
       "situation": "Problème de semelle",
