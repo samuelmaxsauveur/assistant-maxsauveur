@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__commande_14113_question",
+      "topic_label": "Re: Re: Re: Commande 14113 question",
+      "situation": "Re: Re: Re: Commande 14113 question",
+      "response_template": "Bonjour Paul,\n\nC'est noté, votre commande est modifiée : le Paul en 44 devient un 42, vous faites le bon choix.\n\nVous recevrez automatiquement un email de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__bottines_wayne_bordeaux",
       "topic_label": "Re: Bottines wayne bordeaux",
       "situation": "Re: Bottines wayne bordeaux",
