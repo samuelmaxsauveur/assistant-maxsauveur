@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande_14118",
+      "topic_label": "Commande 14118",
+      "situation": "Commande 14118",
+      "response_template": "Bonjour Camille,\n\nVotre commande #14118 contient plusieurs articles, dont certains en précommande, ce qui implique deux livraisons distinctes :\n\n**La Chelsea Chapman et la ceinture Jesse** seront expédiées en priorité. La commande est en cours de préparation et partira très prochainement vers votre Consigne Carrefour City Marseille. Vous recevrez un email de suivi automatiquement dès l'expédition.\n\n**Les embauchoirs bois de cèdre** sont en précommande, avec une livraison prévue mi-novembre 2026. Je reviens vers vous dès que nous avons une date actualisée pour cet article.\n\n**La carte cadeau digitale de 50 €** (incluse dans l'offre Black Friday) arrive par email le lendemain de la commande. Si vous ne l'avez pas encore reçue, vérifiez vos spams.\n\nConcernant le délai de retour : le délai légal de 14 jours s'applique à partir de la réception, conformément à nos conditions générales. Nous ne prévoyons pas d'extension pour les fêtes. Pour la ceinture que vous souhaitez offrir à votre conjoint, si vous la commandez séparément, le délai courra bien sûr à partir de sa réception.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__14123_confirm_e",
       "topic_label": "Re: Commande #14123 confirmée",
       "situation": "Re: Commande #14123 confirmée",
