@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "disponibilit__mod_le_mocassin_peter_a__z_br_e",
+      "topic_label": "Disponibilité modèle Mocassin Peter A. Zébrée",
+      "situation": "Disponibilité modèle Mocassin Peter A. Zébrée",
+      "response_template": "Bonjour Kévin,\n\nAucun réassort n'est prévu sur ce modèle pour le moment.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__votre_avoir_pour_la_commande__13904",
       "topic_label": "Re: Votre avoir pour la commande #13904",
       "situation": "Re: Votre avoir pour la commande #13904",
