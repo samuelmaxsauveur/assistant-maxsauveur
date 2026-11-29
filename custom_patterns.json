@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__votre_avoir_pour_la_commande__13904",
+      "topic_label": "Re: Votre avoir pour la commande #13904",
+      "situation": "Re: Votre avoir pour la commande #13904",
+      "response_template": "Bonjour Joe,\n\nLes Dakota ont été temporairement retirés du site suite à un problème identifié sur les zips. Les paires sont retournées à notre atelier pour correction et reviendront mi-janvier.\n\nEn attendant, vous pouvez vous abonner à l'alerte pointure directement sur la fiche produit : dès que le 43 sera de nouveau disponible, vous serez prévenu en priorité.\n\nVotre avoir de 410 € (code 5SB2X7T5VAWM) reste valable jusqu'au 26 mai 2027, vous pourrez l'utiliser à ce moment-là.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "conseils_brogue_cuir_grain__bordeau",
       "topic_label": "Conseils Brogue cuir grainé bordeau",
       "situation": "Conseils Brogue cuir grainé bordeau",
