@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "conseils_brogues_cuir_grain__bordeaux",
+      "topic_label": "Conseils Brogues cuir grainé Bordeaux",
+      "situation": "Conseils Brogues cuir grainé Bordeaux",
+      "response_template": "Bonjour Valentin,\n\nNous n'avons pas encore eu l'occasion de tester les cirages Saphir sur notre Brogue grainée bordeaux, donc nous ne pouvons pas vous recommander une teinte précise sans risquer de vous orienter dans la mauvaise direction.\n\nLe plus sûr reste de vous rendre dans une boutique Saphir avec votre paire : leurs conseillers sont habitués à ce type de demande et pourront trouver la teinte la plus proche directement sur place.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_11_29_12_11_46",
       "topic_label": "Form name Form submitted 2026-11-29 12:11:46",
       "situation": "Form name Form submitted 2026-11-29 12:11:46",
