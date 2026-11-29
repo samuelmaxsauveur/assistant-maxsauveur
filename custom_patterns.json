@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "conseils_brogue_cuir_grain__bordeau",
+      "topic_label": "Conseils Brogue cuir grainé bordeau",
+      "situation": "Conseils Brogue cuir grainé bordeau",
+      "response_template": "Bonjour Valentin,\n\nVos observations sont exactes : la Brogue noire appartient à une ancienne série montée en cousu Goodyear, tandis que la Brogue bordeaux est une nouvelle série en cousu Blake. Les deux informations sont correctes, ce n'est pas une erreur de notre côté.\n\nEn revanche, la mention \"chausse large\" sur la fiche bordeaux est bien une erreur : ce modèle chausse normalement, comme une chaussure de ville standard.\n\nAvec 27,7 cm, je vous recommande le **43**.\n\nN'hésitez pas si vous avez d'autres questions avant de passer commande.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "conseils_brogues_cuir_grain__bordeaux",
       "topic_label": "Conseils Brogues cuir grainé Bordeaux",
       "situation": "Conseils Brogues cuir grainé Bordeaux",
