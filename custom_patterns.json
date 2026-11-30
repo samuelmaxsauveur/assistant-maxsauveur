@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "chaussures_qui_se_d_t_riorent_anormalement",
+      "topic_label": "Chaussures qui se détériorent anormalement",
+      "situation": "Chaussures qui se détériorent anormalement",
+      "response_template": "Bonjour Aymeric,\n\nMerci pour les photos, elles sont utiles.\n\nCe type d'altération sur la finition du cuir est effectivement inhabituel. Avant de pouvoir vous dire de quoi il s'agit et quelle suite donner, j'aurais besoin de vous poser une question : la paire a-t-elle pu être exposée à une source d'humidité importante ou de chaleur forte (radiateur, coffre de voiture en été, etc.) ?\n\nCela nous aidera à identifier l'origine du problème.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "imperm_able__",
       "topic_label": "Imperméable ?",
       "situation": "Imperméable ?",
