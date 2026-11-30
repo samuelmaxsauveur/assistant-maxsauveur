@@ -249,6 +249,22 @@ def exchange_info(case_id):
     return jsonify(out)
 
 
+@retours_bp.route('/historique/<kind>/<int:case_id>')
+def conversation_history(kind, case_id):
+    """The emails with the customer of one file (Erreurs, Retours, Réparations): see conversation.py."""
+    import conversation
+    contacts = conversation.file_contacts(kind, case_id)
+    if not contacts:
+        return _fail("Dossier introuvable", 404)
+    addresses, threads, label = contacts
+    try:
+        messages, total = conversation.history(addresses, threads)
+    except Exception as e:
+        print(f"[Conversation] {kind} {case_id}: {e}")
+        return _fail(f"Gmail indisponible : {e}")
+    return jsonify({'success': True, 'messages': messages, 'total': total, 'addresses': addresses, 'label': label})
+
+
 @retours_bp.route('/retours/echange/produit')
 def exchange_product():
     try:

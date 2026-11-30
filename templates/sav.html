@@ -344,12 +344,10 @@
             </div>
             <div class="card-body-text">{{ email.body[:350] }}</div>
             <div class="actions">
-                <button class="btn btn-green" onclick="createCase(
-                    '{{ email.id }}', '{{ email.thread_id }}',
-                    '{{ email.sender_email | replace("'", "\\'") }}',
-                    {{ email.sender | tojson }}, {{ email.subject | tojson }},
-                    {{ email.body | tojson }}, {{ (email.order_number or '') | tojson }}, this
-                )">+ Ouvrir cas SAV</button>
+                <button class="btn btn-green" data-email-id="{{ email.id }}" data-thread-id="{{ email.thread_id }}"
+                    data-sender-email="{{ email.sender_email }}" data-sender="{{ email.sender }}" data-subject="{{ email.subject }}"
+                    data-body="{{ email.body }}" data-order="{{ email.order_number or '' }}"
+                    onclick="const d = this.dataset; createCase(d.emailId, d.threadId, d.senderEmail, d.sender, d.subject, d.body, d.order, this)">+ Ouvrir cas SAV</button>
                 <button class="btn btn-gray" onclick="viewThread('{{ email.thread_id }}', this)">💬 Voir la conversation</button>
             </div>
             <div class="thread-box" id="thread-{{ email.thread_id }}"></div>

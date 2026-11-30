@@ -203,9 +203,13 @@
                             <button class="btn btn-purple" onclick="saveCase({{ c.id }}, this)">Enregistrer</button>
                             <span class="msg" id="msg-{{ c.id }}"></span>
                         </div>
+                        <div style="margin-top:12px;">
+                            <button class="btn btn-gray" onclick="showHistory(this, 'reparation', {{ c.id }})">💬 Historique des échanges</button>
+                            <div class="hist" id="hist-reparation-{{ c.id }}" style="display:none;"></div>
+                        </div>
                         <div class="actions" style="margin-top:14px; padding-top:10px; border-top:1px solid #f0f0f0;">
                             {% if c.can_cancel_label %}<label style="display:flex; gap:6px; align-items:center; font-size:13px; color:#555;"><input type="checkbox" id="cancel-label-{{ c.id }}" checked style="width:auto;"> Annuler aussi l'étiquette Wing envoyée au client (pas encore utilisée)</label>{% endif %}
-                            <button class="btn btn-gray" style="color:#b91c1c;" onclick="deleteCase({{ c.id }}, this, {{ c.wing_ref | tojson }}, {{ status_labels[c.status] | tojson }}, {{ 'true' if c.status in ('awaiting_customer', 'delivered_customer', 'credit_received', 'cancelled') else 'false' }})">🗑 Supprimer le dossier</button>
+                            <button class="btn btn-gray" style="color:#b91c1c;" data-ref="{{ c.wing_ref }}" data-status="{{ status_labels[c.status] }}" data-safe="{{ '1' if c.status in ('awaiting_customer', 'delivered_customer', 'credit_received', 'cancelled') else '' }}" onclick="deleteCase({{ c.id }}, this)">🗑 Supprimer le dossier</button>
                         </div>
                     </div>
                 </td>
@@ -341,7 +345,10 @@ async function sendWorkshop(btn) {
 }
 
 // A file whose problem is no longer relevant: gone from the assistant (the sheet keeps a line « Annulé »).
-async function deleteCase(id, btn, ref, status, safe) {
+// The file's reference and status come from data-* attributes: written into the onclick, their
+// double quotes ended the attribute and the button did nothing (fixed 30/11/2026).
+async function deleteCase(id, btn) {
+    const ref = btn.dataset.ref, status = btn.dataset.status, safe = !!btn.dataset.safe;
     const box = document.getElementById('cancel-label-' + id);
     const cancel = !!(box && box.checked);
     let question = `Supprimer le dossier ${ref} ?` + (cancel ? `\nSon étiquette Wing sera annulée : le client ne pourra plus l'utiliser.` : '');
@@ -415,5 +422,6 @@ async function addReceived() {
     if (d.success) setTimeout(() => location.href = '/reparations?onglet=a-traiter', 2000);
 }
 </script>
+{% include '_history.html' %}
 </body>
 </html>

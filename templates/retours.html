@@ -271,6 +271,13 @@
         </div>
         {% endif %}
 
+        <div class="section">
+            <h3>Échanges avec le client</h3>
+            <button class="btn btn-gray" id="hist-btn-retour-{{ c.id }}" onclick="showHistory(this, 'retour', {{ c.id }})">💬 Historique des échanges</button>
+            <div class="hist" id="hist-retour-{{ c.id }}" style="display:none;"></div>
+            {% if d.reply_text %}<script>document.addEventListener('DOMContentLoaded', () => showHistory(document.getElementById('hist-btn-retour-{{ c.id }}'), 'retour', {{ c.id }}));</script>{% endif %}
+        </div>
+
         {% if unclaimed and o and c.status in ('waiting_client', 'to_decide') %}
         {% set hint = d.relay_hint or {} %}
         <div class="section" id="recreer">
@@ -1087,5 +1094,6 @@ if (location.hash === '#fiche') {
     if (target) target.scrollIntoView();
 }
 </script>
+{% include '_history.html' %}
 </body>
 </html>

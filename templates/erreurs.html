@@ -218,6 +218,12 @@
         </div>
         {% endif %}
 
+        <div class="section"><h3>Échanges avec le client</h3>
+            <button class="btn btn-gray" id="hist-btn-erreur-{{ c.id }}" onclick="showHistory(this, 'erreur', {{ c.id }})">💬 Historique des échanges</button>
+            <div class="hist" id="hist-erreur-{{ c.id }}" style="display:none;"></div>
+            {% if d.reply %}<script>document.addEventListener('DOMContentLoaded', () => showHistory(document.getElementById('hist-btn-erreur-{{ c.id }}'), 'erreur', {{ c.id }}));</script>{% endif %}
+        </div>
+
         <div class="section"><h3>Photos du client</h3>
             <div class="thumbs">
                 {% for n in view.photos %}
@@ -479,5 +485,6 @@ function sendSsl(btn) {
         body: document.getElementById('ssl-body').value}, btn, 'Envoi…', `/erreurs?onglet=tableau&mois=${MONTH}`);
 }
 </script>
+{% include '_history.html' %}
 </body>
 </html>

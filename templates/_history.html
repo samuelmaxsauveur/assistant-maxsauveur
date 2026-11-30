@@ -1,0 +1,71 @@
+{# The email conversation of a file (Erreurs, Retours, Réparations): conversation.py, /historique/<kind>/<id>. #}
+<style>
+    .hist { margin-top: 10px; }
+    .hist-head { font-size: 12px; color: #666; margin-bottom: 6px; }
+    .hist-list { max-height: 520px; overflow-y: auto; border: 1px solid #eee; border-radius: 8px; padding: 8px; background: #fcfcfc; }
+    .hist-msg { padding: 9px 11px; border-radius: 8px; margin: 6px 0; font-size: 13px; line-height: 1.5; }
+    .hist-msg.received { background: #f6f6f6; border-left: 3px solid #d4d4d4; margin-right: 8%; }
+    .hist-msg.sent { background: #eff6ff; border-left: 3px solid #93c5fd; margin-left: 8%; }
+    .hist-meta { font-size: 11px; color: #888; margin-bottom: 4px; }
+    .hist-text { white-space: pre-wrap; color: #222; word-break: break-word; }
+    .hist-more { color: #2563eb; cursor: pointer; font-size: 12px; }
+</style>
+<script>
+function _histEsc(s) {
+    return String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+}
+function _histToggle(el) {
+    const text = el.previousElementSibling;
+    const full = text.dataset.full === '1';
+    text.textContent = full ? text.dataset.short : text.dataset.long;
+    text.dataset.full = full ? '' : '1';
+    el.textContent = full ? '… voir tout' : 'réduire';
+}
+// Loads once, then shows or hides. Opened on its own when the customer has answered.
+async function showHistory(btn, kind, id) {
+    const box = document.getElementById(`hist-${kind}-${id}`);
+    if (!box) return;
+    if (box.dataset.loaded) {
+        const open = box.style.display !== 'none';
+        box.style.display = open ? 'none' : 'block';
+        btn.textContent = open ? '💬 Historique des échanges' : "💬 Masquer l'historique";
+        return;
+    }
+    const label = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = '⏳ Lecture des mails…';
+    try {
+        const res = await fetch(`/historique/${kind}/${id}`);
+        const j = await res.json().catch(() => ({success: false, error: 'Réponse illisible (' + res.status + ')'}));
+        if (!j.success) throw new Error(j.error || 'Erreur');
+        const head = j.messages.length
+            ? `${j.messages.length} message${j.messages.length > 1 ? 's' : ''}${j.total > j.messages.length ? ` (les ${j.messages.length} derniers sur ${j.total})` : ''} avec ${_histEsc(j.addresses.join(', ') || 'le client')}, du plus ancien au plus récent.`
+            : `Aucun mail trouvé avec ${_histEsc(j.addresses.join(', ') || 'ce client')}.`;
+        let subject = null;
+        const items = j.messages.map(m => {
+            if (m.auto) return `<div class="hist-meta" style="margin:4px 0 4px 8%;">📤 Réponse automatique « Quelques informations utiles » · ${_histEsc(m.date)}</div>`;
+            const who = m.direction === 'sent' ? '📤 Nous' : '📥 ' + _histEsc(m.who);
+            const subj = m.subject && m.subject.replace(/^((re|tr|fwd?)\s*:\s*)+/i, '') !== subject ? ` · <em>${_histEsc(m.subject)}</em>` : '';
+            subject = (m.subject || '').replace(/^((re|tr|fwd?)\s*:\s*)+/i, '');
+            const files = m.attachments.length ? `<br>📎 ${_histEsc(m.attachments.join(', '))}` : '';
+            const long = m.text || '(message vide)';
+            const short = long.length > 700 ? long.slice(0, 700) + '…' : long;
+            const more = long.length > 700 ? `<span class="hist-more" onclick="_histToggle(this)">… voir tout</span>` : '';
+            return `<div class="hist-msg ${m.direction === 'sent' ? 'sent' : 'received'}">
+                <div class="hist-meta">${who} · ${_histEsc(m.date)}${subj}${files}</div>
+                <div class="hist-text" data-short="${_histEsc(short)}" data-long="${_histEsc(long)}">${_histEsc(short)}</div>${more}</div>`;
+        }).join('');
+        box.innerHTML = `<div class="hist-head">${head}</div>` + (items ? `<div class="hist-list">${items}</div>` : '');
+        box.dataset.loaded = '1';
+        box.style.display = 'block';
+        btn.textContent = "💬 Masquer l'historique";
+        const list = box.querySelector('.hist-list');
+        if (list) list.scrollTop = list.scrollHeight;
+    } catch (e) {
+        box.style.display = 'block';
+        box.innerHTML = '<div class="hist-head">⚠️ ' + _histEsc(e.message) + '</div>';
+        btn.textContent = label;
+    }
+    btn.disabled = false;
+}
+</script>
