@@ -55,12 +55,16 @@ def repairs_page():
         c['can_cancel_label'] = repairs.can_cancel_label(c)
     by_workshop = {}
     for c in cases:
-        by_workshop.setdefault(c.get('workshop') or 'Sans atelier', []).append(c)
+        # « Arthur Pinho » and « Artur Pinho » are one workshop: grouped under its own name.
+        key = workshop.key_for(c.get('workshop'))
+        by_workshop.setdefault(workshop.WORKSHOPS[key]['name'] if key else (c.get('workshop') or 'Sans atelier'), []).append(c)
     open_cases = [c for c in all_cases if c['status'] not in ('delivered_customer', 'credit_received', 'cancelled')]
     return render_template('repairs.html', tab=tab, stages=repairs.STAGES, counts=counts, cases=cases,
                            by_workshop=by_workshop, statuses=repairs.STATUSES,
                            status_labels=repairs.STATUS_LABELS, decisions=repairs.DECISIONS,
                            parcel_labels=repairs.PARCEL_LABELS, workshops=workshop.WORKSHOPS,
+                           workshop_keys={name: workshop.key_for(name) for name in by_workshop},
+                           workshop_names=workshop.names(),
                            delivery_options=returns.DELIVERY_OPTIONS, inbox=database.get_repair_inbox(),
                            open_cases=open_cases, ups_link=ups_tracking.tracking_link,
                            ups_auto=ups_tracking.enabled(), samuel_connected=gmail_helper.get_samuel_service() is not None)

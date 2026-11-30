@@ -126,7 +126,7 @@
     {% endif %}
 
     {% for wname, group in by_workshop.items() %}
-    {% set wkey = (workshops.items() | selectattr('1.name', 'equalto', wname) | map(attribute='0') | first) %}
+    {% set wkey = workshop_keys.get(wname) %}
     <div class="card" data-workshop="{{ wkey or '' }}" data-wname="{{ wname }}">
         <div class="group-head">
             <div>
@@ -178,7 +178,7 @@
                             <select data-field="decision">{% for key, text in decisions.items() %}<option value="{{ key }}" {% if key == (c.decision or '') %}selected{% endif %}>{{ text or '—' }}</option>{% endfor %}</select>
                         </div>
                         <div class="full"><label class="f">Problème constaté</label><input data-field="problem" value="{{ c.problem or '' }}"></div>
-                        <div><label class="f">Atelier</label><input data-field="workshop" value="{{ c.workshop or '' }}"></div>
+                        <div><label class="f">Atelier</label><input data-field="workshop" list="workshop-names" value="{{ c.workshop or '' }}" placeholder="Choisis ou écris"></div>
                         <div><label class="f">Référence atelier</label><input data-field="workshop_ref" value="{{ c.workshop_ref or '' }}"></div>
                         <div class="full"><label class="f">Notes</label><textarea data-field="notes">{{ c.notes or '' }}</textarea></div>
                     </div>
@@ -422,6 +422,7 @@ async function addReceived() {
     if (d.success) setTimeout(() => location.href = '/reparations?onglet=a-traiter', 2000);
 }
 </script>
+<datalist id="workshop-names">{% for n in workshop_names %}<option value="{{ n }}">{% endfor %}</datalist>
 {% include '_history.html' %}
 </body>
 </html>

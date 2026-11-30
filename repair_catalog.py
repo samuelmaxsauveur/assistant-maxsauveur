@@ -20,7 +20,8 @@ PARCEL_TYPES = {
 
 # Maker and maker's model reference, from the 2026 order forms (BDC 2026) and
 # Samuel's answers of 12/10/2026. An empty reference means the model comes
-# from an older order form. Dakota (Darksea) goes to a cobbler for now.
+# from an older order form. Dakota: the Artur Pinho factory by default (Samuel, 30/11/2026);
+# Darksea and the cobbler (« Cordonnier ») stay a choice in the file.
 WORKSHOP_BY_MODEL = {
     "paul": ("Penha", "13465"),
     "brogues": ("Penha", "13806"),
@@ -40,7 +41,7 @@ WORKSHOP_BY_MODEL = {
     "plain toe": ("Arturo Vintage", ""),
     "wico": ("Gomes e Leite", "4305"),
     "le boat": ("Gomes e Leite", "4376"),
-    "dakota": ("Cordonnier", ""),
+    "dakota": ("Artur Pinho", ""),
 }
 
 

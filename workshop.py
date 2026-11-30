@@ -17,7 +17,33 @@ WORKSHOPS = {
     "gomes": {"name": "Gomes e Leite", "emails": ["geral@gomeseleite.pt", "elisabete@gomeseleite.pt"], "lang": "fr"},
     # Belts, Florence; Samuel writes to Nicolò Greco in English.
     "santa": {"name": "Santa Trinita", "emails": ["commerciale.santatrinita@gmail.com"], "lang": "en"},
+    # Dakota boots (Samuel, 30/11/2026): the Artur Pinho factory in Portugal, or Darksea
+    # (Joel Ribeiro, JR Foot Lab). Written in French like the other Portuguese workshops.
+    "arturpinho": {"name": "Artur Pinho", "emails": ["joao.cristino@arturpinho.com"], "lang": "fr",
+                   "aliases": ["Arthur Pinho"]},
+    "darksea": {"name": "Darksea", "emails": ["joel@jrfootlab.pt"], "lang": "fr",
+                "aliases": ["Dark Sea", "JR Foot Lab"]},
 }
+# Names a file can carry without a workshop to write to (the cobbler stays an option for Dakota).
+OTHER_NAMES = ["Cordonnier", "Arturo Vintage"]
+
+
+def _norm(name):
+    return re.sub(r"[^a-z0-9]", "", (name or "").lower())
+
+
+def key_for(name):
+    """The workshop a file's name points to (« Dark Sea », « darksea » -> darksea), or None."""
+    wanted = _norm(name)
+    for key, w in WORKSHOPS.items():
+        if wanted and wanted in {_norm(n) for n in [w["name"], *w.get("aliases", [])]}:
+            return key
+    return None
+
+
+def names():
+    """What the « Atelier » field offers: the workshops, then the other names."""
+    return [w["name"] for w in WORKSHOPS.values()] + OTHER_NAMES
 
 # Shoe boxes, Samuel's measures: low 33 x 20 x 12 cm, boots 33 x 22 x 12 cm.
 # Belts and accessories travel as a low box.

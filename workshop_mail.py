@@ -22,8 +22,16 @@ import repair_docs
 import repairs
 
 # Sender domain, or full address for a workshop writing from a Gmail account.
+def _same(file_name, workshop_name):
+    """A file's workshop is this one, however Samuel typed it (« Dark Sea » for Darksea)."""
+    import workshop as workshops
+    return file_name == workshop_name or (
+        workshops.key_for(file_name) is not None and workshops.key_for(file_name) == workshops.key_for(workshop_name))
+
+
 WORKSHOP_DOMAINS = {"penha.pt": "Penha", "gomeseleite.pt": "Gomes e Leite",
-                    "commerciale.santatrinita@gmail.com": "Santa Trinita"}
+                    "commerciale.santatrinita@gmail.com": "Santa Trinita",
+                    "arturpinho.com": "Artur Pinho", "jrfootlab.pt": "Darksea"}
 LABEL_NAME = re.compile(r"\b(ups|upa)\b.*label|label.*\b(ups|upa)\b", re.I)
 CREDIT_NAME = re.compile(r"n\.?\s*cred|nota[ _-]d[ei][ _-]cr[eé]dito|credit|cr[ée]dit|avoir", re.I)
 UPS_TRACKING = re.compile(r"\b1Z[0-9A-Z]{16}\b")
@@ -91,7 +99,7 @@ def _match_credit(workshop, info):
     colour must both match, the size only decides between two pairs.
     """
     candidates = [c for c in database.get_repair_cases()
-                  if c.get("decision") == "credit" and c.get("workshop") == workshop
+                  if c.get("decision") == "credit" and _same(c.get("workshop"), workshop)
                   and c["status"] not in ("credit_received", "cancelled")]
     matched = []
     for item in info.get("items") or []:
@@ -119,7 +127,7 @@ def _note(case, line):
 
 def _handle_pdf(workshop, filename, data, sender, subject, date):
     by_name = "label" if LABEL_NAME.search(filename) else "credit" if CREDIT_NAME.search(filename) else None
-    awaiting_credit = any(c["status"] == "credit_requested" and c.get("workshop") == workshop
+    awaiting_credit = any(c["status"] == "credit_requested" and _same(c.get("workshop"), workshop)
                           for c in database.get_repair_cases())
     if by_name is None and not awaiting_credit:
         return None  # invoices, receipts, packing lists: not repair business
@@ -130,7 +138,7 @@ def _handle_pdf(workshop, filename, data, sender, subject, date):
 
     if kind == "label":
         waiting = [c for c in database.get_repair_cases()
-                   if c["status"] == "label_requested" and c.get("workshop") == workshop]
+                   if c["status"] == "label_requested" and _same(c.get("workshop"), workshop)]
         if waiting:
             tracking = info.get("tracking") or ""
             for c in waiting:
