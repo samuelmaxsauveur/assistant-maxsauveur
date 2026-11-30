@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "r_assort_des_dakota_noires_en_41__",
+      "topic_label": "Réassort des Dakota noires en 41 ?",
+      "situation": "Réassort des Dakota noires en 41 ?",
+      "response_template": "Bonjour Valérian,\n\nUn réassort des Dakota noires est prévu mi-janvier. Je vous conseille d'activer l'alerte pointure directement sur la fiche produit (cliquez sur le 41 barré, puis « Prévenez-moi quand disponible »), vous serez ainsi notifié dès qu'elles reviennent.\n\nPour la pointure : oui, le 41 est le bon choix.\n\nÀ bientôt,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande_13386",
       "topic_label": "Re: Commande 13386",
       "situation": "Re: Commande 13386",
