@@ -2,6 +2,78 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande_13596",
+      "topic_label": "Commande 13596",
+      "situation": "Commande 13596",
+      "response_template": "Bonjour Alexandre,\n\nVotre commande #13596 (Wico Cuir Grainé Noir, 43) n'est effectivement pas encore expédiée. Un retard sur l'arrivée des semelles en atelier a décalé l'envoi de votre commande, et c'est nous qui en sommes responsables.\n\nVoici les deux options que nous vous proposons :\n\n1. Un remboursement intégral de 299 €, sur votre moyen de paiement d'origine.\n\n2. L'expédition de votre paire dès cette semaine, avec un imperméabilisant glissé dans le colis en guise de compensation.\n\nDites-moi simplement quelle option vous convient et nous traitons cela immédiatement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
+      "topic": "commande__13998_confirm_e",
+      "topic_label": "Commande #13998 confirmée",
+      "situation": "Commande #13998 confirmée",
+      "response_template": "Bonjour Florian,\n\nAvec 25,8 cm, vous êtes effectivement à la limite entre le 40 et le 41. Pour vous aider à choisir, tout dépend de comment vous avez ressenti le 40 :\n\n• Si la gêne était légère, le 41 sera la bonne taille.\n• Si vous vous sentiez vraiment à l'étroit, le 41,5 pourrait être plus adapté.\n\nQu'en était-il exactement ?\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 6
+    },
+    {
+      "topic": "form_name_form_submitted_2026_11_28_15_24_59",
+      "topic_label": "Form name Form submitted 2026-11-28 15:24:59",
+      "situation": "Form name Form submitted 2026-11-28 15:24:59",
+      "response_template": "Bonjour David,\n\nMerci pour les photos.\n\nAprès examen, ce type de fissure n'est pas un défaut de fabrication. Sur un cuir plein fleur comme celui-ci, ce genre de problème est quasiment impossible à l'état naturel. La fissure a très vraisemblablement été amorcée par un contact avec quelque chose de tranchant, même minime, qui s'est ensuite accentué avec le temps.\n\nMalheureusement, dans cette situation, nous ne pouvons pas intervenir : la paire est trop abîmée pour être réparée convenablement, et ce type de dommage n'est pas couvert.\n\nJe ne suis pas certain non plus qu'un cordonnier pourra faire quelque chose.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__13793",
+      "topic_label": "Votre retour pour la commande #13793",
+      "situation": "Votre retour pour la commande #13793",
+      "response_template": "Bonjour Stéphane,\n\nNous comprenons votre point de vue, mais le délai de retour de 14 jours court à partir de la réception, quelle que soit la solution intermédiaire testée. Votre paire a été livrée le 30 octobre, et nous ne l'avons reçue en retour que le 26 novembre, soit bien au-delà de ce délai.\n\nPar ailleurs, lorsque nous vous avons proposé de commander le 43, vous ne l'avez pas fait. Si vous l'aviez commandé rapidement, le problème aurait pu être réglé dans les temps. Le stock de ce modèle évolue vite, notamment en période de fortes ventes, et c'est précisément pourquoi ce délai de 14 jours existe.\n\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
+      "topic": "commande__13496",
+      "topic_label": "Commande #13496",
+      "situation": "Commande #13496",
+      "response_template": "Bonjour Michael,\n\nNous avons bien reçu votre retour : le colis est arrivé chez SSL le 26 novembre.\n\nVoici ce qui s'applique à votre commande #13496, conformément à nos CGV et à votre mode de paiement initial :\n\nLa commande a été réglée via un avoir de 169 € (émis suite au retour de la ceinture de la commande #12132) et 175,75 € par carte Mastercard. Un avoir utilisé ne peut pas être converti en remboursement monétaire, c'est une condition expressément prévue dans nos CGV que vous avez acceptées. L'avoir de 169 € sera donc réactivé sur votre compte.\n\nLa part réglée par carte, soit 175,75 €, vous sera remboursée sur votre Mastercard se terminant par 8990.\n\nConcernant le réassort du Paul Marron 41 : celui-ci est lié à une nouvelle livraison de notre côté, et non à votre retour.\n\nVotre dossier est en cours de traitement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "form_name_form_submitted_2026_11_27_20_14_05",
+      "topic_label": "Form name Form submitted 2026-11-27 20:14:05",
+      "situation": "Form name Form submitted 2026-11-27 20:14:05",
+      "response_template": "Bonjour,\n\nMerci pour votre message. Pourriez-vous nous préciser de quelle paire il s'agit (la Deck ou les Brogues) ?\n\nDe notre côté, nous allons nous renseigner pour voir si une remise à neuf de la doublure est envisageable via notre atelier, mais nous ne sommes pas certains que ce soit possible. Nous revenons vers vous dès que nous avons une réponse.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "produit_info",
+      "topic_label": "Informations produit et conseils d'entretien",
+      "situation": "Client demande des conseils spécifiques sur l'entretien du daim, pose des questions sur les matières naturelles avant achat, ou cherche à valider son choix de modèle selon ses caractéristiques (confort, semelle, matière). Inclut explications sur le cuir pleine fleur et son comportement naturel.",
+      "response_template": "Bonjour [Prénom],\n\nMerci pour votre message.\n\n**ENTRETIEN DU DAIM**\n\nLe daim demande un entretien spécifique, différent du cuir lisse :\n- Une brosse à daim pour raviver les fibres et enlever la poussière\n- Un spray imperméabilisant pour daim avant le premier port, et à renouveler régulièrement\n- En cas de tache, une gomme à daim permet d'effacer les marques légères à sec\n\nÀ éviter absolument : les cirages classiques et les crèmes pour cuir lisse, qui abîmeraient le daim.\n\n**SUR LES MATIÈRES NATURELLES**\n\nNos chaussures sont fabriquées en full grain leather (cuir pleine fleur, non corrigé). C'est une matière naturelle qui marque avec l'usage, se patine, et s'assouplit avec le temps. Les variations de teinte, les petites imperfections ou les marques de gras sont des caractéristiques, pas des défauts. Elles témoignent de l'authenticité et de la qualité du cuir.\n\n**SUR LE CONFORT ET LA SEMELLE**\n\nNos chaussures sont équipées d'une semelle intérieure en liège qui se moule progressivement à la forme exacte de votre pied. Au premier port, la sensation peut sembler rigide ou serrante, c'est normal : après quelques sorties, le résultat est celui d'un chausson sur mesure.\n\n**SUR LES CIRAGES SAPHIR**\n\nNous ne pouvons pas recommander une teinte de cirage Saphir sans avoir testé directement sur le modèle concerné. Le plus sûr reste de vous rendre dans une boutique Saphir avec votre paire : leurs conseillers sont habitués à ce type de demande et pourront trouver la teinte la plus proche directement sur place.",
+      "key_points": "Ton : rassurant, éducatif sur les matières naturelles. Distinguer daim (entretien spécifique) du cuir lisse. Full grain leather = matière vivante, marques normales et naturelles. Semelle liège = se moule au pied, rigidité initiale normale. Ne jamais recommander un cirage sans test préalable — rediriger vers boutique spécialisée.",
+      "example_count": 23
+    },
+    {
+      "topic": "stock_disponibilite",
+      "topic_label": "Disponibilité et rupture de stock",
+      "situation": "Client demande la disponibilité d'un modèle et d'une taille spécifiques avant de passer commande, signale qu'une taille ne s'affiche plus sur le site, ou interroge sur un réassort après rupture. Inclut aussi les cas où une pointure revient en stock après rupture, ou des fins de série.",
+      "response_template": "Bonjour [Prénom],\n\n**Situation de stock :**\nLe [MODÈLE] en [VARIANTE] taille [TAILLE] [est bien disponible sur notre site / n'est malheureusement pas disponible actuellement].\n\n[SI DISPONIBLE]\nVous pouvez passer commande directement. Votre colis partira en livraison [Type] selon notre calendrier habituel. Vous recevrez un lien de suivi dès l'expédition.\n\n[SI INDISPONIBLE ET RÉASSORT PRÉVU]\nNous prévoyons un réassort en [PÉRIODE]. Je vous recommande d'activer l'alerte pointure directement sur la fiche produit : vous serez notifié dès que votre taille revient en stock, sans avoir à revenir vérifier régulièrement.\n\n[SI INDISPONIBLE ET RUPTURE DÉFINITIVE]\nMalheureusement, aucun réassort n'est prévu sur ce modèle dans cette taille. Nous travaillons avec des collections en quantités limitées, et certaines pointures ne reviennent pas systématiquement. Je vous recommande d'activer l'alerte pointure sur la fiche produit : si une réédition intervient, vous serez informé en priorité.\n\n[SI FIN DE SÉRIE]\nCe modèle en [VARIANTE] [COULEUR] est en fin de série : il n'y aura pas de réassort.",
+      "key_points": "Ton : transparent et pratique. Ne JAMAIS s'engager sur date de réassort incertaine — dire 'pas de date ferme' plutôt que de décevoir. Toujours proposer l'alerte pointure comme solution prioritaire. Fins de série = aucun réassort. Accepter qu'une taille ne revienne jamais, expliquer les collections limitées. Ne jamais créer fausse attente.",
+      "example_count": 56
+    },
+    {
+      "topic": "pointure_echange",
+      "topic_label": "Échange de pointure après réception",
+      "situation": "Client a reçu une paire dans une mauvaise pointure et souhaite l'échanger. Client demande si la sensation serrée au premier essayage sur mocassin justifie vraiment un retour ou si c'est du rodage normal. Diagnostic pointure avant retour pour éviter aller-retours inutiles. Conseil basé sur comparaison de modèles Max Sauveur (Paul, Wayne, etc.) comme repères valides.",
+      "response_template": "Bonjour [Prénom],\n\nMerci pour votre retour – on comprend tout à fait la situation.\n\n**AVANT DE RETOURNER : Une question importante sur la pointure**\n\nSur un mocassin notamment, une légère tension au cou-de-pied au premier essayage est souvent trompeur. Le cuir et la semelle en liège s'assouplissent avec le port et se moulent au pied après quelques sorties. Avant de retourner la paire, pouvez-vous me confirmer :\n- Avez-vous essayé la paire à l'intérieur pendant quelques minutes ?\n- Le problème persiste-t-il, ou était-ce juste la première impression ?\n- À quel endroit exactement trouvez-vous la paire trop grande ou trop serrée ? (en longueur, au cou-de-pied, au talon ?)\n\nCe diagnostic simple peut éviter un aller-retour inutile.\n\n**SUR LES MOCASSINS - SENSATION COU-DE-PIED**\n\nSans lacets, le mocassin serre naturellement au cou-de-pied au premier port — c'est précisément ce qui assure le maintien. Le cuir épais et la semelle en liège s'assouplissent rapidement avec le port et après quelques sorties, l'ajustement devient naturel et confortable. Cette phase est normale et nécessaire, pas une mauvaise pointure.\n\nUn mocassin doit chausser serré au départ. Si vous avez déjà porté des mocassins et qu'ils vous ont serré sur le dessus du pied, cela peut indiquer un cou-de-pied un peu plus haut ou plus large que la moyenne — auquel cas le rodage peut être légèrement plus long, mais le résultat final reste optimal après quelques semaines.\n\n**SUR LES MODÈLES QUI CHAUSSENT GRAND**\n\nLe Wayne, le Deck, le Dakota, le Brogue Derby, le Springsteen chaussent légèrement grand. Si votre mesure en cm vous place théoriquement en 44 mais que vous avez pris un 45 par habitude, l'échange vers le 44 peut être justifié. Proposer semelle d'ajustement comme alternative au retour si client hésite.",
+      "key_points": "Ton friendly et patient. CRITIQUE : poser diagnostic AVANT accepter retour — un excès de tension au cou-de-pied au premier essayage sur mocassin est normal et nécessaire, cuir + liège s'assouplissent rapidement. Cela évite un aller-retour inutile. Pour modèles chaussant grand (Wayne, Deck, Dakota, Brogue Derby, Springsteen) : valider si demi-taille en dessous justifiée. Accepter comparaisons de modèles Max Sauveur comme repères valides. Expliquer assouplissement du liège comme processus naturel et rapide (quelques semaines).",
+      "example_count": 121
+    },
+    {
       "topic": "disponibilit__mod_le_mocassin_peter_a__z_br_e",
       "topic_label": "Disponibilité modèle Mocassin Peter A. Zébrée",
       "situation": "Disponibilité modèle Mocassin Peter A. Zébrée",
@@ -48,14 +120,6 @@
       "response_template": "# Document des réponses types — Max Sauveur\n\n## Livraison & Suivi\n\n### Précommande — Statut et délai\n**Quand :** Client demande le statut d'une précommande ou s'inquiète du délai\n**Réponse type :**\nBonjour [Prénom],\n\nVotre commande #[N°] est bien enregistrée et le paiement est confirmé. Il s'agit d'une précommande, avec une livraison prévue pour [DATE]. Le statut vide que vous observez est normal à ce stade.\n\nDès que votre colis est pris en charge par le transporteur, vous recevrez automatiquement un email avec votre lien de suivi.\n\n### Modification du point relais\n**Quand :** Client demande à changer le point de livraison après commande\n**Réponse type :**\nBonjour [Prénom],\n\nC'est fait, votre point relais a été mis à jour vers [ADRESSE]. Cette modification n'apparaîtra pas dans votre email initial, mais elle est bien prise en compte et visible sur votre lien de suivi dès l'expédition.\n\n### Colis en transit — problème de livraison\n**Quand :** Colis indiqué livré mais non reçu, ou statut bloqué\n**Réponse type :**\nBonjour [Prénom],\n\nNotre suivi indique que le colis [N°] a été livré à votre point relais. Voici le lien pour vérifier : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=[N°]\n\nEn cas de divergence, Chronopost demande que la réclamation soit ouverte des deux côtés. Nous ouvrons une enquête et vous invitons à les contacter directement au 09 69 391 391.\n\n---\n\n## Conseils Pointure\n\n### Mesure en cm — recommandation taille\n**Quand :** Client fournit sa mesure en cm et demande sa taille\n**Réponse type :**\nBonjour [Prénom],\n\nAvec [MESURE] cm de pied, en ajoutant 0,2 cm vous êtes à [TOTAL] cm, ce qui vous place en **[TAILLE]** sur notre guide.\n\nLe [MODÈLE] chausse [légèrement grand/juste/serré]. Je vous recommande donc le **[TAILLE_FINALE]** pour [raison d'ajustement].\n\nN'hésitez pas si vous avez d'autres questions avant de passer commande.\n\n### Moccasin Paul — sensation serrée\n**Quand :** Client s'inquiète du chaussant serré du Paul au premier essayage\n**Réponse type :**\nBonjour [Prénom],\n\nUne légère tension au cou-de-pied est **normal et nécessaire** sur un mocassin sans lacets. Le maintien dépend entièrement de cette zone. Le cuir et la semelle en liège se moulent progressivement au pied après quelques ports, et le confort s'installe rapidement.\n\n---\n\n## Retours & Échanges\n\n### Échange de pointure — procédure\n**Quand :** Client souhaite changer de taille\n**Réponse type :**\nBonjour [Prénom],\n\nVoici la procédure :\n\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « avoir »)\n2. Glissez-le dans la boîte avec la paire\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous émettrons un avoir pour commander la bonne taille.\n\n### Défaut de fabrication\n**Quand :** Client signale une semelle décollée, couture lâchée, cuir fendu, etc.\n**Réponse type :**\nBonjour [Prénom],\n\nLes photos confirment bien [un défaut de fabrication]. Nous prenons cela en charge intégralement : retour, réparation et renvoi, sans frais pour vous.\n\n**Garantie à vie des semelles :** Les semelles peuvent être ressemelées indéfiniment.\n\nVoici la procédure : [lien vers bon de retour et instructions complètes]\n\n### Remboursement — délai légal dépassé\n**Quand :** Retour effectué après 14 jours de réception\n**Réponse type :**\nBonjour",
       "key_points": "",
       "example_count": 221
-    },
-    {
-      "topic": "pointure_echange",
-      "topic_label": "Échange de pointure après réception",
-      "situation": "Client a reçu une paire dans une mauvaise pointure et souhaite l'échanger. Client demande si la sensation serrée au premier essayage sur mocassin justifie vraiment un retour ou si c'est du rodage normal. Diagnostic pointure avant retour pour éviter aller-retours inutiles. Conseil basé sur comparaison de modèles Max Sauveur (Paul, Wayne, etc.) comme repères valides.",
-      "response_template": "Bonjour [Prénom],\n\nMerci pour votre retour – on comprend tout à fait la situation.\n\n**AVANT DE RETOURNER : Une question importante sur la pointure**\n\nSur un mocassin notamment, une légère tension au cou-de-pied au premier essayage est souvent trompeur. Le cuir et la semelle en liège s'assouplissent avec le port et se moulent au pied après quelques sorties. Avant de retourner la paire, pouvez-vous me confirmer :\n- Avez-vous essayé la paire à l'intérieur pendant quelques minutes ?\n- Le problème persiste-t-il, ou était-ce juste la première impression ?\n- À quel endroit exactement trouvez-vous la paire trop grande ou trop serrée ? (en longueur, au cou-de-pied, au talon ?)\n\nCe diagnostic simple peut éviter un aller-retour inutile.\n\n**SUR LES MOCASSINS - SENSATION COU-DE-PIED**\n\nSans lacets, le mocassin serre un peu au cou-de-pied au premier port, c'est normal et nécessaire pour le maintien. Le cuir et la semelle en liège s'assouplissent rapidement avec le port et après quelques sorties, l'ajustement devient naturel.\n\n**SUR LES MODÈLES QUI CHAUSSENT GRAND**\n\nLe Wayne, le Deck, le Dakota, le Brogue Derby, le Springsteen chaussent légèrement grand. Si votre mesure en cm vous place théoriquement en 43 mais que la paire vous semble grande, une demi-taille en dessous (42) peut être justifiée.\n\n**SI LA GÊNE PERSISTE**\n\nUne semelle d'ajustement en liège peut vraiment faire la différence : placée sous le pied, elle remonte le pied légèrement et réduit le mouvement excessif. Sinon, nous organisons un retour.",
-      "key_points": "Ton friendly et patient. CRITIQUE : poser diagnostic AVANT accepter retour — un excès de volume au premier essayage sur mocassin est normal, cuir + liège s'assouplissent. Cela évite un aller-retour inutile. Pour modèles chaussant grand (Wayne, Deck, Dakota, Brogue Derby, Springsteen) : valider si demi-taille en dessous justifiée. Proposer semelle d'ajustement comme alternative au retour. Sur Paul Mocassin Cuir Grainé Noir spécifiquement : recommander taille 45 plutôt que 44 habituelle pour confort initial, sauf autres coloris grainés (bordeaux) où rester en 44.",
-      "example_count": 120
     },
     {
       "topic": "form_name_form_submitted_2026_11_29_12_25_35",
@@ -194,14 +258,6 @@
       "example_count": 1
     },
     {
-      "topic": "form_name_form_submitted_2026_11_28_15_24_59",
-      "topic_label": "Form name Form submitted 2026-11-28 15:24:59",
-      "situation": "Form name Form submitted 2026-11-28 15:24:59",
-      "response_template": "Bonjour David,\n\nMerci pour votre message. Pourriez-vous nous envoyer quelques photos de la fente, ainsi que votre numéro de commande ? Cela nous permettra d'évaluer la situation et de vous proposer la meilleure solution.\n\nNous revenons vers vous très rapidement.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
       "topic": "pointure_conseil",
       "topic_label": "Conseil de pointure avant achat",
       "situation": "Client demande sa taille en fonction d'une mesure en cm. Peut inclure des questions de comparaison avec d'autres modèles Max Sauveur comme référence valide. Client pose des questions sur le chaussant spécifique d'un modèle avant achat. Client hésite entre deux pointures. Client demande confirmation de pointure pour un modèle spécifique avant achat. Client veut ajuster sa taille en fonction de ses paramètres physiques (pied large, cou-de-pied fort, etc.).",
@@ -320,14 +376,6 @@
       "response_template": "Bonjour Loïc,\n\nPour vous répondre avec précision : il s'agit bien de cuir box calf pleine fleur, conformément à la fiche produit. Ce que vous observez pourrait toutefois indiquer un problème survenu lors du traitement du cuir en chaîne de montage, côté tannerie, et non une substitution de matière.\n\nC'est précisément pourquoi nous avons besoin de l'expertise de notre atelier sur la paire physique. Nous ne pouvons pas vous apporter une réponse définitive avant de l'avoir examinée, et ce serait vous induire en erreur que de le faire.\n\nCe que nous pouvons vous confirmer par écrit : si notre atelier constate un défaut sur le cuir à réception, un échange contre une paire neuve vous sera proposé.\n\nVous pouvez envoyer la paire avec l'étiquette prépayée et la référence #13993_REPARATION que nous vous avons transmises. C'est la bonne voie pour obtenir une réponse factuelle et une solution adaptée.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "votre_retour_pour_la_commande__13793",
-      "topic_label": "Votre retour pour la commande #13793",
-      "situation": "Votre retour pour la commande #13793",
-      "response_template": "Bonjour Stephane,\n\nLe délai de retour prévu par nos conditions de vente étant dépassé, nous ne pouvons pas procéder au remboursement, même si la pointure en 43 ne vous convenait pas. Dans ce cas, seul un avoir serait possible.\n\nSi vous souhaitez tout de même tenter le 43, nous pouvons vous envoyer un avoir de 289 € valable 6 mois uniquement sur le modèle Chelsea Chapman - Chaussures Boots Cuir Grainé Bordeaux, que vous pourrez utiliser pour commander la bonne pointure. Si celle-ci ne vous convient pas non plus, nous pourrons vous émettre un nouvel avoir.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "re__re__question_pointure",
@@ -512,14 +560,6 @@
       "response_template": "Bonjour David,\n\nVotre commande #14083 (Brogues Derby Cuir Grainé Bordeaux, 43) vient d'être expédiée ce matin. Voici votre lien de suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR743037801TS\n\nLa livraison est estimée entre le 28 et le 30 novembre à la consigne Orange Bleue Angers, vous serez donc largement prêt pour le 4 décembre.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "stock_disponibilite",
-      "topic_label": "Disponibilité, rupture, modèle ou taille non disponible",
-      "situation": "Client demande la disponibilité d'un modèle et d'une taille spécifiques avant de passer commande, signale qu'une taille ne s'affiche plus sur le site, ou interroge sur un réassort après rupture. Inclut aussi les cas où une pointure revient en stock après rupture.",
-      "response_template": "Bonjour [Prénom],\n\n**Situation de stock :**\nLe [MODÈLE] en [VARIANTE] taille [TAILLE] [est bien disponible sur notre site / n'est malheureusement pas disponible actuellement], avec [NOMBRE] exemplaire(s) en stock.\n\n[SI DISPONIBLE]\nVous pouvez passer commande directement. Votre colis partira en livraison [Type] selon notre calendrier habituel. Vous recevrez un lien de suivi dès l'expédition.\n\n[SI INDISPONIBLE ET RÉASSORT PRÉVU]\nNous prévoyons un réassort en [PÉRIODE]. Je vous recommande d'activer l'alerte pointure directement sur la fiche produit : vous serez notifié dès que votre taille revient en stock, sans avoir à revenir vérifier régulièrement.\n\n[SI INDISPONIBLE ET PAS DE DATE CONFIRMÉE]\nJe n'ai pas de date ferme à vous communiquer pour le moment. Le mieux est d'activer l'alerte pointure sur la fiche produit : vous serez informé en priorité dès qu'une paire devient disponible.\n\n[SI RUPTURE DÉFINITIVE]\nMalheureusement, aucun réassort n'est prévu sur ce modèle dans cette taille. Nous travaillons avec des collections en quantités limitées, et certaines pointures ne reviennent pas systématiquement.\n\n**Alternatives :**\nSi cette pointure ne vous convient pas, je peux vous proposer [autre modèle ou taille disponible].",
-      "key_points": "Ton : transparent et pratique. Toujours confirmer le stock EXACT avant de suggérer au client de passer commande. Utiliser le nombre exact d'exemplaires en stock pour rassurer. Ne JAMAIS s'engager sur date de réassort incertaine — dire 'pas de date ferme' plutôt que de décevoir. Toujours proposer l'alerte pointure comme solution prioritaire. Si rupture définitive : expliquer les collections en quantités limitées. JAMAIS inventer une date si elle n'est pas confirmée.",
-      "example_count": 55
     },
     {
       "topic": "re__re__re__une_commande__13915_a__t__livr_e",
@@ -770,14 +810,6 @@
       "example_count": 1
     },
     {
-      "topic": "commande__13998_confirm_e",
-      "topic_label": "Commande #13998 confirmée",
-      "situation": "Commande #13998 confirmée",
-      "response_template": "Bonjour Florian,\n\nLe 41 n'est malheureusement pas disponible en stock en ce moment. Nous pouvons vous envoyer le 41,5 dès maintenant, ou patienter en attendant un éventuel retour en 41,  sans garantie de délai ni de disponibilité.\n\nDites-nous simplement quelle option vous préférez et nous nous en occupons.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 5
-    },
-    {
       "topic": "probl_me_commande__13990",
       "topic_label": "Problème COMMANDE #13990",
       "situation": "Problème COMMANDE #13990",
@@ -952,14 +984,6 @@
       "response_template": "Bonjour Jonathan,\n\nMerci pour la confirmation de l'envoi.\n\nDès réception et contrôle de votre paire, nous vous enverrons l'avoir par email pour commander le Blucher Derby Cuir Noir en 43.\n\nConcernant la carte cadeau : je peux transmettre votre demande à notre équipe pour qu'elle vous renvoie le lien de tirage. Je reviens vers vous dès que c'est fait.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "commande_13596",
-      "topic_label": "Commande 13596",
-      "situation": "Commande 13596",
-      "response_template": "Bonjour Alexandre,\n\nVos Wico sont bien arrivées ce matin en entrepôt. Nous sommes en train de vérifier l'ensemble des commandes avant expédition, ce qui prend un peu plus de temps que prévu. Votre paire partira au plus vite et vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "re__form_name_form_submitted_2026_11_20_17_06_35",
@@ -1246,14 +1270,6 @@
       "topic_label": "Demande de précision concernant la date d’expédition – Commande #13943",
       "situation": "Demande de précision concernant la date d’expédition – Commande #13943",
       "response_template": "Bonjour Suthagar,\n\nVotre paire arrive dans notre entrepôt la semaine prochaine. Nous procédons ensuite à l'inspection et à la vérification de la conformité, et votre colis repart la semaine suivante. Nous ne pouvons pas vous donner de date précise à ce stade, car cela dépend de la réception du colis de notre fournisseur.\n\nCompte tenu de vos déplacements début décembre, si vous souhaitez nous indiquer un point relais alternatif plus pratique, n'hésitez pas à nous le transmettre et nous l'intégrerons avant l'expédition.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "commande__13496",
-      "topic_label": "Commande #13496",
-      "situation": "Commande #13496",
-      "response_template": "Bonjour Michael,\n\nÀ ce jour, aucun retour n'est enregistré de notre côté sur la commande #13496 (Paul Mocassin Cuir Marron, pointure 41). Pourriez-vous nous transmettre le numéro de suivi de votre colis retour et le justificatif de dépôt ? Nous pourrons ainsi le localiser.\n\nConcernant l'avoir de 169 € : le 21 mai, vous nous aviez indiqué qu'un avoir pouvait vous convenir pour le retour de la ceinture de la commande #12132. Il a été émis le 2 juin, puis utilisé le 2 octobre pour régler une partie de la commande #13496. Comme le précisent nos conditions de retour, un avoir émis ne peut plus être converti en remboursement.\n\nPour une commande réglée en partie avec un avoir, voici ce qui s'applique au retour : votre avoir de 169 € est réactivé, et la part payée par carte, soit 175,75 €, est remboursée sur votre Mastercard se terminant par 8990. Cela suppose que le colis soit bien reçu, qu'il ait été envoyé dans les 14 jours suivant la livraison et que la paire soit en parfait état.\n\nDès réception de vos justificatifs, nous faisons le point.\n\nJohn - Service Client - Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
@@ -2328,14 +2344,6 @@
       "response_template": "Bonjour Morgan,\n\nLes échanges directs ne sont pas possibles, mais pas d'inquiétude : le bon de retour avec le motif \"avoir\" est exactement ce qu'il vous faut. Une fois votre retour réceptionné, vous recevrez un code pour recommander la Dakota dans la bonne taille.\n\nLa procédure :\n1. Téléchargez le bon de retour sur maxsauveur.com/pages/livraison-et-retour, motif \"avoir\"\n2. Glissez-le dans la boîte avec la paire\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, je vous envoie votre code.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "produit_info",
-      "topic_label": "Renseignements produit : matières, fabrication, styles, entretien à l'achat",
-      "situation": "Client demande des conseils spécifiques sur l'entretien du daim, pose des questions sur les matières naturelles avant achat, ou cherche à valider son choix de modèle selon ses caractéristiques (confort, semelle, matière). Inclut explications sur le cuir pleine fleur et son comportement naturel.",
-      "response_template": "Bonjour [Prénom],\n\nMerci pour votre message.\n\n**ENTRETIEN DU DAIM**\n\nLe daim demande un entretien spécifique, différent du cuir lisse :\n- Une brosse à daim pour raviver les fibres et enlever la poussière\n- Un spray imperméabilisant pour daim avant le premier port, et à renouveler régulièrement\n- En cas de tache, une gomme à daim permet d'effacer les marques légères à sec\n\nÀ éviter absolument : les cirages classiques et les crèmes pour cuir lisse, qui abîmeraient le daim.\n\n**SUR LES MATIÈRES NATURELLES**\n\nNos chaussures sont fabriquées en full grain leather (cuir pleine fleur, non corrigé). C'est une matière naturelle qui marque avec l'usage, se patine, et s'assouplit avec le temps. Les variations de teinte, les petites imperfections ou les marques de gras sont des caractéristiques, pas des défauts. Elles témoignent de l'authenticité et de la qualité du cuir.\n\n**SUR LE CONFORT ET LA SEMELLE**\n\nNos chaussures sont équipées d'une semelle intérieure en liège qui se moule progressivement à la forme exacte de votre pied. Au premier port, la sensation peut sembler rigide ou serrante, c'est normal : après quelques sorties, le résultat est celui d'un chausson sur mesure.\n\nCordialement,\nJohn – Service Client – Max Sauveur",
-      "key_points": "Ton : rassurant, éducatif sur les matières naturelles. Distinguer daim (entretien spécifique) du cuir lisse. Full grain leather = matière vivante, marques normales et naturelles. Semelle liège = se moule au pied, rigidité initiale normale. Ne jamais s'engager sur une taille sans mesure exacte du pied en cm. Expliquer l'assouplissement du cuir comme processus naturel, jamais comme défaut.",
-      "example_count": 22
     },
     {
       "topic": "dakota_pointure",
