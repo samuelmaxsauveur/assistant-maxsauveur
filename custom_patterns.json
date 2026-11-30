@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__une_commande__13926_est_en_transit",
+      "topic_label": "Re: Re: Une commande #13926 est en transit",
+      "situation": "Re: Re: Une commande #13926 est en transit",
+      "response_template": "Bonjour Victor,\n\nNotre entrepôt n'a pas encore réceptionné le colis. Dès qu'il arrive et est contrôlé, nous déclenchons le remboursement.\n\nUn dernier point à noter : comme indiqué précédemment, votre carte cadeau Mad Max sera définitivement perdue avec ce remboursement.\n\nNous revenons vers vous dès que c'est fait.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__conseils_brogue_cuir_grain__bordeau",
       "topic_label": "Re: Conseils Brogue cuir grainé bordeau",
       "situation": "Re: Conseils Brogue cuir grainé bordeau",
