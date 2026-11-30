@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "imperm_able__",
+      "topic_label": "Imperméable ?",
+      "situation": "Imperméable ?",
+      "response_template": "Bonjour Camille,\n\nPas besoin d'imperméabilisant sur vos mocassins en cuir lisse : c'est réservé aux cuirs suédés. Pour le cuir lisse, un lait naturel pour cuir suffit largement, il nourrit et protège la matière sans l'agresser.\n\nBelle journée à vous,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_11_29_12_25_35",
       "topic_label": "Re: Form name Form submitted 2026-11-29 12:25:35",
       "situation": "Re: Form name Form submitted 2026-11-29 12:25:35",
