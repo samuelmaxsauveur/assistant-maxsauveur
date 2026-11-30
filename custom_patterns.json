@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__bottines_wayne_bordeaux",
+      "topic_label": "Re: Bottines wayne bordeaux",
+      "situation": "Re: Bottines wayne bordeaux",
+      "response_template": "Bonjour Matthieu,\n\nPas de problème. L'étiquette de retour prépayée que nous vous avons envoyée est toujours valable. Utilisez-la pour nous renvoyer la paire, en indiquant « remboursement » sur le bon de retour (disponible ici : https://maxsauveur.com/pages/livraison-et-retour).\n\nDès réception et contrôle de la paire, nous procéderons au remboursement de 410 € sur votre moyen de paiement d'origine.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 4
+    },
+    {
       "topic": "re__commande_14118",
       "topic_label": "Re: Commande 14118",
       "situation": "Re: Commande 14118",
@@ -232,14 +240,6 @@
       "response_template": "Bonjour Paul,\n\nC'est noté, votre commande est modifiée : le Paul en 44 devient un 42, vous faites le bon choix.\n\nVous recevrez automatiquement un email de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__bottines_wayne_bordeaux",
-      "topic_label": "Re: Bottines wayne bordeaux",
-      "situation": "Re: Bottines wayne bordeaux",
-      "response_template": "Bonjour Matthieu,\n\nPas de souci. Si vous préférez, nous pouvons vous échanger votre paire plutôt que de procéder à une réparation.\n\nL'étiquette de retour que nous vous avons envoyée est toujours valable. Utilisez-la pour nous renvoyer les boots, en indiquant comme motif « échange » sur le bon de retour (disponible ici : https://maxsauveur.com/pages/livraison-et-retour).\n\nDès réception et contrôle de la paire, nous organisons l'envoi de votre Wayne Bordeaux en 42.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 3
     },
     {
       "topic": "re__commande__13370_confirm_e",
