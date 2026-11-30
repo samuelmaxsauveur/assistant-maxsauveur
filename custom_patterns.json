@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande_14118",
+      "topic_label": "Re: Commande 14118",
+      "situation": "Re: Commande 14118",
+      "response_template": "Bonjour Camille,\n\nVotre carte cadeau de 50 € vous sera envoyée aujourd'hui en de journée par email.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__commande__13394",
       "topic_label": "Re: Re: Re: Commande #13394",
       "situation": "Re: Re: Re: Commande #13394",
