@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__commande__13394",
+      "topic_label": "Re: Re: Re: Commande #13394",
+      "situation": "Re: Re: Re: Commande #13394",
+      "response_template": "Bonjour Gabriel,\n\nToutes nos excuses. Cette fois-ci ça devrait être la bonne, n'hésitez pas à retenter le code.\n\nJe reste en ligne pour vérifier cela et vous assister si besoin.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "chaussures_qui_se_d_t_riorent_anormalement",
       "topic_label": "Chaussures qui se détériorent anormalement",
       "situation": "Chaussures qui se détériorent anormalement",
