@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__une_commande__13926_est_en_transit",
+      "topic_label": "Re: Re: Re: Une commande #13926 est en transit",
+      "situation": "Re: Re: Re: Une commande #13926 est en transit",
+      "response_template": "Bonjour Victor,\n\nDe notre côté, nous n'avons pas plus d'informations que ce qu'affiche Chronopost sur le suivi. Voici le lien direct pour suivre votre colis en temps réel :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR730032788TS\n\nSi le statut « fin d'instance » persiste, nous vous conseillons de contacter directement Chronopost au 09 69 391 391 (service gratuit) avec votre numéro de suivi XR730032788TS, qui pourra vous donner la position exacte du colis.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__bottines_wayne_bordeaux",
       "topic_label": "Re: Bottines wayne bordeaux",
       "situation": "Re: Bottines wayne bordeaux",
