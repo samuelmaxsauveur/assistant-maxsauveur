@@ -45,7 +45,8 @@ STAGES = [
 ]
 STAGE_OF = {status: key for key, _, statuses in STAGES for status in statuses}
 
-DECISIONS = {"": "", "repair": "Paire à réparer", "credit": "Avoir demandé à l'atelier"}
+DECISIONS = {"": "", "repair": "Paire à réparer", "credit": "Avoir demandé à l'atelier",
+             "exchange": "Échange à l'identique demandé à l'atelier"}
 
 # A credit pair the workshop already knows about (shipped to it, or shown on
 # photos): its credit note can be chased until it arrives.

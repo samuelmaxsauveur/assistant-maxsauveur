@@ -47,8 +47,13 @@ def _ready_email(case, delivery, reminder=0):
     offers home delivery or Colissimo to those who prefer it.
     """
     model = repair_catalog.model_name(case.get("product")) or "paire"
-    intro = (f"Votre paire {model} est de retour de notre atelier et prête à vous être renvoyée."
-             if reminder == 0 else f"Votre paire {model} réparée vous attend toujours.")
+    if case.get("decision") == "exchange":
+        # The workshop replaced the pair with an identical new one (Darksea, leather quality, 30/11/2026).
+        intro = (f"Votre paire {model} a été remplacée par une paire neuve identique, prête à vous être envoyée."
+                 if reminder == 0 else f"Votre nouvelle paire {model} vous attend toujours.")
+    else:
+        intro = (f"Votre paire {model} est de retour de notre atelier et prête à vous être renvoyée."
+                 if reminder == 0 else f"Votre paire {model} réparée vous attend toujours.")
     body = f"""Bonjour {_first_name(case, delivery)},
 
 {intro}

@@ -15,6 +15,14 @@ import time
 
 from PIL import Image, ImageOps
 
+try:
+    # iPhone photos arrive as HEIC: Pillow alone cannot open them, and they were dropped (30/11/2026).
+    from pillow_heif import register_heif_opener
+    register_heif_opener()
+except ImportError:
+    pass
+
+
 import database
 import gmail as gmail_helper
 
@@ -115,25 +123,7 @@ def _customer_messages(service, case):
 
 
 def import_customer_photos(case):
-    """Copy the customer's emailed photos into the file (once, duplicates skipped)."""
-    service = gmail_helper.get_gmail_service()
-    existing = {n.rsplit("_", 1)[-1][:-4] for n in names(case["id"], "client")}
-    added = 0
-    for msg in _customer_messages(service, case):
-        sender = next((h["value"] for h in msg["payload"].get("headers", []) if h["name"].lower() == "from"), "")
-        if "maxsauveur.com" in sender.lower():
-            continue
-        for photo in gmail_helper.get_image_attachments(service, msg):
-            if len(names(case["id"], "client")) >= MAX_CLIENT_PHOTOS:
-                return added
-            raw = base64.b64decode(photo["data"])
-            if _tag(raw) in existing:
-                continue
-            try:
-                save(case["id"], raw, photo["mime"], source="client")
-            except ValueError as e:
-                print(f"[Photos] Skipped a customer photo for {case['wing_ref']}: {e}")
-                continue
-            existing.add(_tag(raw))
-            added += 1
-    return added
+    """Copy the customer's emailed photos into the file (once, duplicates skipped).
+    Read by repair_mails: every thread with the customer, photos of any size (30/11/2026)."""
+    import repair_mails
+    return repair_mails.import_photos(case)

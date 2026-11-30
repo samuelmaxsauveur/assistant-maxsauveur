@@ -70,7 +70,7 @@ def repairs_page():
                            ups_auto=ups_tracking.enabled(), samuel_connected=gmail_helper.get_samuel_service() is not None)
 
 
-WORKSHOP_MODES = ('label', 'credit', 'reminder')
+WORKSHOP_MODES = ('label', 'credit', 'reminder', 'exchange')
 
 
 def _mode(data):
@@ -146,13 +146,16 @@ def workshop_send():
     stamp = datetime.now().strftime('%d/%m/%Y')
     line = f"{stamp} : " + {'credit': f"demande d'avoir envoyée à {name} (sans renvoi)",
                             'reminder': f"relance avoir envoyée à {name}",
-                            'label': f"demande d'étiquette UPS envoyée à {name}"}[mode]
+                            'label': f"demande d'étiquette UPS envoyée à {name}",
+                            'exchange': f"demande d'échange à l'identique envoyée à {name}"}[mode]
     for case in cases:
         notes = (case.get('notes') or '').strip()
         fields = {'notes': f"{notes}\n{line}".strip()}
         if mode != 'reminder':
             # A reminder changes nothing else: the pair waits for its credit note where it is.
             fields.update(workshop=name, status='credit_requested' if mode == 'credit' else 'label_requested')
+            if mode == 'exchange':
+                fields['decision'] = 'exchange'
         repairs.update_case(case['id'], **fields)
     return jsonify({'success': True, 'photos': len(files), 'to': to, 'mode': mode})
 
@@ -183,6 +186,20 @@ def upload_photos(case_id):
         except ValueError as e:
             errors.append(f"{f.filename} : {e}")
     return jsonify({'success': bool(saved), 'saved': len(saved), 'errors': errors})
+
+
+@repairs_bp.route('/reparations/<int:case_id>/reprendre', methods=['POST'])
+def refill_from_mails(case_id):
+    """Photos and problem read again in the customer's emails (repair_mails)."""
+    import repair_mails
+    try:
+        result = repair_mails.refill(case_id)
+    except ValueError as e:
+        return jsonify({'success': False, 'error': str(e)}), 404
+    except Exception as e:
+        print(f"[Repairs] Refill failed for file {case_id}: {e}")
+        return jsonify({'success': False, 'error': f"Gmail : {e}"}), 502
+    return jsonify({'success': True, **result})
 
 
 @repairs_bp.route('/reparations/<int:case_id>/photos/client', methods=['POST'])

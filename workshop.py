@@ -23,7 +23,10 @@ WORKSHOPS = {
     "arturpinho": {"name": "Artur Pinho", "emails": ["joao.cristino@arturpinho.com"], "lang": "fr",
                    "aliases": ["Arthur Pinho", "Arturo Vintage"]},
     "darksea": {"name": "Darksea", "emails": ["joel@jrfootlab.pt"], "lang": "fr",
-                "aliases": ["Dark Sea", "JR Foot Lab"]},
+                "aliases": ["Dark Sea", "JR Foot Lab"],
+                # Samuel, 30/11/2026: a leather quality problem; Darksea takes every pair back for an identical one.
+                "exchange_agreed": "Darksea reprend les paires au cuir défectueux et les échange contre des paires identiques "
+                                   "(accord de novembre 2026) : propose-lui l'échange à l'identique."},
 }
 # Names a file can carry without a workshop to write to (the cobbler stays an option for Dakota).
 OTHER_NAMES = ["Cordonnier"]
@@ -98,6 +101,10 @@ TEXT = {
         "accessory": ("ceinture ou accessoire", "ceintures ou accessoires"), "and": "et",
         "carton": "Carton {i} : {fmt}, {kg} kg ({content})",
         "repair": "Réparation : {pb}", "credit": "Demande d'avoir, paire défectueuse : {pb}",
+        "exchange": "Échange contre une paire identique (même modèle, même pointure) : {pb}",
+        "exchange_subject": "Max Sauveur : échange à l'identique de {n} paire{s}",
+        "exchange_intro": "Nous avons {n} paire{s} défectueuse{s} à vous renvoyer pour un échange contre des paires identiques (même modèle, même pointure). Pourriez-vous nous transmettre une étiquette UPS pour l'expédition ?",
+        "exchange_intro_agreed": "Comme convenu, nous vous renvoyons {n} paire{s} au cuir défectueux pour un échange contre des paires identiques (même modèle, même pointure). Pourriez-vous nous transmettre une étiquette UPS pour l'expédition ?",
         "no_problem": ("voir photos", "à préciser"),
         "ref": "Référence atelier : {ref}", "ref_missing": "à compléter",
         "ours": "Notre référence : {ref}", "photos": " (photos jointes : {name})",
@@ -118,6 +125,10 @@ TEXT = {
         "accessory": ("belt or accessory", "belts or accessories"), "and": "and",
         "carton": "Carton {i}: {fmt}, {kg} kg ({content})",
         "repair": "Repair: {pb}", "credit": "Credit note, defective item: {pb}",
+        "exchange": "Exchange for an identical pair (same model, same size): {pb}",
+        "exchange_subject": "Max Sauveur: identical exchange of {n} item{s}",
+        "exchange_intro": "We have {n} defective item{s} to send back to you, to be exchanged for identical ones (same model, same size). Could you please send us a UPS label for the shipment?",
+        "exchange_intro_agreed": "As agreed, we are sending back {n} item{s} with defective leather, to be exchanged for identical ones (same model, same size). Could you please send us a UPS label for the shipment?",
         "no_problem": ("see photos", "to be specified"),
         "ref": "Your reference: {ref}", "ref_missing": "to be completed",
         "ours": "Our reference: {ref}", "photos": " (photos attached: {name})",
@@ -161,12 +172,14 @@ def draft_email(workshop_key, cases, photo_counts, mode="label"):
         subject = t["credit_subject"].format(n=n, s=plural)
     else:
         cartons = pack(cases)
+        intro = (t["label_intro"] if mode != "exchange" else
+                 t["exchange_intro_agreed"] if workshop.get("exchange_agreed") else t["exchange_intro"])
         lines += [
-            t["label_intro"].format(n=n, s=plural), "",
+            intro.format(n=n, s=plural), "",
             t["parcel"].format(c=len(cartons), cs="s" if len(cartons) > 1 else "", kg=sum(c["weight_kg"] for c in cartons)),
             *_numbered([_carton_line(t, i, c) for i, c in enumerate(cartons, 1)]),
         ]
-        subject = t["label_subject"].format(n=n, s=plural)
+        subject = t["exchange_subject" if mode == "exchange" else "label_subject"].format(n=n, s=plural)
     lines += ["", t["details"]]
     for i, case in enumerate(cases, 1):
         photos = photo_counts.get(case["id"], 0)
@@ -175,7 +188,8 @@ def draft_email(workshop_key, cases, photo_counts, mode="label"):
             "",
             f"{i}. {case.get('product') or ''}",
             t["ref"].format(ref=(case.get("workshop_ref") or "").strip() or t["ref_missing"]),
-            t["credit" if mode == "credit" or case.get("decision") == "credit" else "repair"].format(pb=problem),
+            t["exchange" if mode == "exchange" else
+              "credit" if mode == "credit" or case.get("decision") == "credit" else "repair"].format(pb=problem),
             t["ours"].format(ref=case["wing_ref"]) + (t["photos"].format(name=case["wing_ref"].lstrip("#")) if photos else ""),
         ]
     lines += [""] + t["end"]

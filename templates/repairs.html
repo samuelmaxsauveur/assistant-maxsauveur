@@ -198,7 +198,7 @@
                         </div>
                         <div class="actions">
                             <label class="btn btn-gray">📷 Ajouter des photos<input type="file" accept="image/*" multiple style="display:none;" onchange="uploadPhotos({{ c.id }}, this)"></label>
-                            <button class="btn btn-gray" onclick="importClientPhotos({{ c.id }}, this)">✉️ Photos du client</button>
+                            <button class="btn btn-gray" onclick="refillFromMails({{ c.id }}, this)">📥 Reprendre les mails et photos du client</button>
                             <label class="btn btn-gray">📄 Ajouter un PDF<input type="file" accept="application/pdf" style="display:none;" onchange="uploadDoc({{ c.id }}, this)"></label>
                             <button class="btn btn-purple" onclick="saveCase({{ c.id }}, this)">Enregistrer</button>
                             <span class="msg" id="msg-{{ c.id }}"></span>
@@ -221,7 +221,14 @@
         <div class="actions">
             {% if tab == 'a-traiter' %}
                 {% if wkey %}
+                {% if workshops[wkey].exchange_agreed %}
+                <div class="meta" style="flex-basis:100%; color:#5b21b6;">💡 {{ workshops[wkey].exchange_agreed }}</div>
+                <button class="btn btn-purple" onclick="previewWorkshop(this, 'exchange')">Demander l'échange à l'identique</button>
+                <button class="btn btn-gray" onclick="previewWorkshop(this, 'label')">Demander l'étiquette (réparation)</button>
+                {% else %}
                 <button class="btn btn-purple" onclick="previewWorkshop(this, 'label')">Demander l'étiquette (renvoi à l'atelier)</button>
+                <button class="btn btn-gray" onclick="previewWorkshop(this, 'exchange')">Demander l'échange à l'identique</button>
+                {% endif %}
                 <button class="btn btn-amber" onclick="previewWorkshop(this, 'credit')">Demander l'avoir (sans renvoi)</button>
                 {% else %}
                 <button class="btn btn-purple" onclick="groupStatus(this, 'sent_workshop', 'Ces paires sont déposées chez {{ wname }} ?')">Paires déposées chez {{ wname }}</button>
@@ -258,8 +265,12 @@ const post = (url, body) => fetch(url, {method: 'POST', headers: {'Content-Type'
     .then(r => r.json().catch(() => ({success: false, error: `Erreur serveur (${r.status})`})))
     .catch(() => ({success: false, error: 'Connexion impossible'}));
 const groupOf = el => el.closest('.card');
+// « repair » means every pair that comes back to the customer: repaired, or exchanged for an identical one.
 const selected = (card, decision) => [...card.querySelectorAll('.sel:checked')]
-    .filter(el => !decision || (el.dataset.decision || 'repair') === decision).map(el => el.value);
+    .filter(el => {
+        const d = el.dataset.decision || 'repair';
+        return !decision || (decision === 'repair' ? d !== 'credit' : d === decision);
+    }).map(el => el.value);
 const groupMsg = card => card.querySelector('.actions:last-of-type .msg') || card.querySelector('.msg');
 
 function toggleDetail(e, id) {
@@ -327,8 +338,9 @@ async function previewWorkshop(btn, mode) {
     const head = {
         credit: `Demande d'avoir, sans renvoi · ${d.photos} photo(s) jointe(s)`,
         reminder: `Relance pour l'avoir · ${d.case_ids.length} article(s) · sans pièce jointe, l'atelier a déjà les photos`,
-    }[mode] || `${d.cartons.map(c => `${c.format}, ${c.weight_kg} kg`).join(' + ')} · ${d.photos} photo(s) jointe(s)`
-        + `<br>Taille calculée d'après les boîtes de chaussures. Si tu utilises un autre carton, corrige ses dimensions dans le message.`;
+    }[mode] || ((mode === 'exchange' ? "Échange à l'identique · " : '')
+        + `${d.cartons.map(c => `${c.format}, ${c.weight_kg} kg`).join(' + ')} · ${d.photos} photo(s) jointe(s)`
+        + `<br>Taille calculée d'après les boîtes de chaussures. Si tu utilises un autre carton, corrige ses dimensions dans le message.`);
     draft.querySelector('.ws-summary').innerHTML = head + (warn.length ? `<br><span style="color:#b45309;">⚠️ ${warn.join(' · ')}</span>` : '');
     draft.style.display = 'block';
 }
@@ -359,6 +371,19 @@ async function deleteCase(id, btn) {
     const d = await post('/reparations/' + id + '/supprimer', {cancel_label: cancel});
     if (d.success) { msg.textContent = '✅ Dossier supprimé' + (d.done.length ? ' · ' + d.done.join(', ') : ''); setTimeout(() => location.reload(), 1200); }
     else { msg.textContent = '❌ ' + d.error; btn.disabled = false; }
+}
+
+// The customer's emails read again: his photos (any size) and the defect he describes.
+async function refillFromMails(id, btn) {
+    const msg = document.getElementById('msg-' + id);
+    btn.disabled = true; msg.textContent = '⏳ Lecture de ses mails…';
+    const d = await post('/reparations/' + id + '/reprendre');
+    btn.disabled = false;
+    if (!d.success) { msg.textContent = '❌ ' + d.error; return; }
+    const parts = [`${d.messages} mail(s) du client lu(s)`, `${d.photos_added} photo(s) ajoutée(s), ${d.photos} au total`];
+    parts.push(d.filled ? `problème rempli : « ${d.problem} »` : d.problem ? `problème lu dans ses mails : « ${d.problem} » (le tien est gardé)` : 'aucun défaut décrit dans ses mails');
+    msg.textContent = '✅ ' + parts.join(' · ');
+    if (d.photos_added || d.filled) setTimeout(() => location.reload(), 3500);
 }
 
 async function saveCase(id, btn) {
