@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__conseils_brogue_cuir_grain__bordeau",
+      "topic_label": "Re: Conseils Brogue cuir grainé bordeau",
+      "situation": "Re: Conseils Brogue cuir grainé bordeau",
+      "response_template": "Bonjour Valentin,\n\nOui, avec 27,7 cm le **43** est la bonne pointure sur les Brogues grainé noir également. Les deux modèles (noir et bordeaux) ont un chaussant similaire, donc la recommandation est identique.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "r_assort_des_dakota_noires_en_41__",
       "topic_label": "Réassort des Dakota noires en 41 ?",
       "situation": "Réassort des Dakota noires en 41 ?",
