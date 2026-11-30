@@ -19,13 +19,14 @@ WORKSHOPS = {
     "santa": {"name": "Santa Trinita", "emails": ["commerciale.santatrinita@gmail.com"], "lang": "en"},
     # Dakota boots (Samuel, 30/11/2026): the Artur Pinho factory in Portugal, or Darksea
     # (Joel Ribeiro, JR Foot Lab). Written in French like the other Portuguese workshops.
+    # « Arturo Vintage » was the same factory heard wrong (Samuel, 30/11/2026): Miller and Plain Toe too.
     "arturpinho": {"name": "Artur Pinho", "emails": ["joao.cristino@arturpinho.com"], "lang": "fr",
-                   "aliases": ["Arthur Pinho"]},
+                   "aliases": ["Arthur Pinho", "Arturo Vintage"]},
     "darksea": {"name": "Darksea", "emails": ["joel@jrfootlab.pt"], "lang": "fr",
                 "aliases": ["Dark Sea", "JR Foot Lab"]},
 }
 # Names a file can carry without a workshop to write to (the cobbler stays an option for Dakota).
-OTHER_NAMES = ["Cordonnier", "Arturo Vintage"]
+OTHER_NAMES = ["Cordonnier"]
 
 
 def _norm(name):
