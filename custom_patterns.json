@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "mise_en_demeure_de_remboursement___commande__13928__jo_l_wan",
+      "topic_label": "MISE EN DEMEURE DE REMBOURSEMENT – Commande #13928 (Joël Wanlin)",
+      "situation": "MISE EN DEMEURE DE REMBOURSEMENT – Commande #13928 (Joël Wanlin)",
+      "response_template": "Bonjour Joël,\n\nNous avons bien pris connaissance de votre message.\n\nNous avons vérifié auprès de notre centre logistique : votre colis n'a pas été réceptionné. Le suivi indique une livraison, mais sans adresse de livraison ni confirmation de réception de notre côté, et notre entrepôt ne le trouve pas.\n\nNous recevons plusieurs colis de retour chaque jour sans incident. C'est pourquoi nous pensons qu'il y a un problème sur l'acheminement de votre envoi.\n\nConformément aux règles applicables, vous restez responsable de votre colis jusqu'à sa livraison effective et confirmée chez nous. Nous ne pouvons donc pas déclencher de remboursement sans preuve de livraison.\n\nVoici ce que nous vous demandons : contactez Colissimo ou votre bureau de poste avec le numéro de suivi de votre retour, et obtenez une preuve officielle de livraison à notre adresse (SSL, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau). Dès que vous nous transmettez ce document, nous examinerons la situation et pourrons avancer.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__chelsea_chapman",
       "topic_label": "Re: Chelsea Chapman",
       "situation": "Re: Chelsea Chapman",
