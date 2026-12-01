@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_01_10_49_05",
+      "topic_label": "Form name Form submitted 2026-12-01 10:49:05",
+      "situation": "Form name Form submitted 2026-12-01 10:49:05",
+      "response_template": "Bonjour François,\n\nVotre commande #14105 vient d'être expédiée ce matin. Voici votre lien de suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR749012860TS\n\nLa livraison est estimée entre le 3 et le 5 décembre à votre point relais Consigne Grand Frais Carcassonne.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "mise_en_demeure_de_remboursement___commande__13928__jo_l_wan",
       "topic_label": "MISE EN DEMEURE DE REMBOURSEMENT – Commande #13928 (Joël Wanlin)",
       "situation": "MISE EN DEMEURE DE REMBOURSEMENT – Commande #13928 (Joël Wanlin)",
