@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__max_sauveur___service_client",
+      "topic_label": "Re: Max Sauveur — Service Client",
+      "situation": "Re: Max Sauveur — Service Client",
+      "response_template": "Bonjour Morgan,\n\nMerci pour votre compréhension.\n\nNous allons vous rembourser les frais d'expédition de votre commande lorsque la paire sera envoyée, mi-janvier. N'hésitez pas à nous le rappeler si vous ne recevez pas de nouvelles de notre part à ce moment-là.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 16
+    },
+    {
       "topic": "votre_commande_max_sauveur___information_importante",
       "topic_label": "Votre commande Max Sauveur — information importante",
       "situation": "Votre commande Max Sauveur — information importante",
@@ -496,14 +504,6 @@
       "response_template": "Bonjour Joël,\n\nVotre retour n'est pas encore enregistré dans notre système. Le délai de traitement est de 10 jours ouvrés à compter de la réception du colis, et votre paire a apparemment été envoyée sans numéro de suivi, ce qui rend son localisation difficile.\n\nAvez-vous le numéro de suivi pour suivre votre colis et savoir exactement où il est ?\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__max_sauveur___service_client",
-      "topic_label": "Re: Max Sauveur — Service Client",
-      "situation": "Re: Max Sauveur — Service Client",
-      "response_template": "Bonjour Dhoud,\n\nC'est noté, la réexpédition vers la Coccinelle Express (732CJ) est bien programmée. Vous recevrez un email avec votre lien de suivi dès que le colis est pris en charge.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 15
     },
     {
       "topic": "re__re__form_name_form_submitted_2026_11_24_21_04_47",
