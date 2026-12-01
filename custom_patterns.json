@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_01_15_13_27",
+      "topic_label": "Form name Form submitted 2026-12-01 15:13:27",
+      "situation": "Form name Form submitted 2026-12-01 15:13:27",
+      "response_template": "Bonjour Louis,\n\nDe notre côté, nous ne voyons qu'un seul paiement de 298,75 € sur votre commande #14142. Les 1 000 € que vous voyez apparaître ne viennent pas de nous. Il s'agit probablement d'une ou plusieurs pré-autorisations bancaires temporaires, ce que certaines banques affichent avant de régulariser. Rapprochez-vous de votre banque avec la date du 27 novembre : ils pourront vous confirmer qu'un seul débit a été effectué en faveur de Max Sauveur.\n\nConcernant vos embauchoirs, ils ont bien été expédiés avec votre commande #13149. Voici votre lien de suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR735990928TS\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "brogues_cuir_marron",
       "topic_label": "Brogues Cuir marron",
       "situation": "Brogues Cuir marron",
