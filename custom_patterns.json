@@ -2,6 +2,54 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "max_sauveur___service_client",
+      "topic_label": "Max Sauveur — Service Client",
+      "situation": "Max Sauveur — Service Client",
+      "response_template": "Bonjour Morgan,\n\nJe me permets de vous contacter au sujet de votre commande #14100, et plus particulièrement de vos Dakota.\n\nNous avons réceptionné un réassort la semaine dernière, depuis lequel votre paire aurait dû partir. Malheureusement, ce réassort n'a pas passé notre contrôle qualité : des problèmes de finitions et de cuir ont été détectés sur plusieurs paires, et nous avons dû les retourner à notre atelier. Votre pointure fait partie des paires concernées, et nous n'en avons plus en stock à ce jour.\n\nNotre atelier s'est engagé à reproduire les paires non conformes pour mi-janvier. C'est à cette date que nous pourrons vous expédier les Dakota en 42.\n\nNous comprenons que ce délai supplémentaire n'est pas idéal. Si vous préférez ne pas attendre et commander une autre paire, nous effectuerons l'échange sans problème. Dans le cas contraire, votre commande reste en attente et repart dès que les paires arrivent en entrepôt.\n\nDites-moi ce que vous préférez, je m'en occupe.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 20
+    },
+    {
+      "topic": "commande__13998_confirm_e",
+      "topic_label": "Commande #13998 confirmée",
+      "situation": "Commande #13998 confirmée",
+      "response_template": "Bonjour Florian,\n\nParfait, nous partons sur le 41,5.\n\nIl vous reste simplement à choisir le point relais Chronopost (Shop2Shop) où vous souhaitez la recevoir via ce lien :\nhttps://assistant-maxsauveur-production.up.railway.app/erreur/CD6AQJtcTq4YyUrnL-vByQ\n\nLa paire partira dès votre confirmation.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 7
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__14055",
+      "topic_label": "Votre retour pour la commande #14055",
+      "situation": "Votre retour pour la commande #14055",
+      "response_template": "Bonjour Brieuc,\n\nNous avons bien reçu votre retour (Chelsea Chapman - Chaussures Boots Cuir Noir, pointure 42) et votre demande de remboursement est enregistrée. On s'en occupe.\n\nPar simple curiosité, au-delà du problème de taille, est-ce qu'il y a un détail sur le modèle (le cuir, la forme ou le style) qui ne vous a pas totalement convaincu ?\n\nOn essaie de comprendre si une autre pièce de la collection pourrait mieux vous correspondre, que vous soyez plutôt dans une recherche d'esthétique précise ou de durabilité.\n\n=> Si une autre pointure ou un autre modèle vous tente, voici ce qu'on peut faire : nous vous envoyons un avoir de 324 €, soit le prix de votre paire (289 €) et 35 € offerts par la maison. Il est valable 6 mois sur toute la collection, chaussures et ceintures, et la livraison de votre nouvelle commande est offerte, à l'adresse de votre choix.\n\nAutrement dit, vous gardez l'avantage de votre commande initiale et vous repartez avec 35 € de plus.\n\nDites-moi simplement si vous préférez cette option ou si nous validons le remboursement initial sur votre compte. Sans réponse de votre part d'ici le mardi 8 décembre, nous procéderons au remboursement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__14030",
+      "topic_label": "Votre retour pour la commande #14030",
+      "situation": "Votre retour pour la commande #14030",
+      "response_template": "Bonjour Valentin,\n\nNous avons bien reçu votre retour (Chelsea Chapman - Chaussures Boots Cuir Grainé Bordeaux, pointure 42) et votre demande de remboursement est enregistrée. On s'en occupe.\n\nPar simple curiosité, est-ce qu'il y a un détail sur le modèle (le cuir, la forme ou le style) qui ne vous a pas totalement convaincu ?\n\nOn essaie de comprendre si une autre pièce de la collection pourrait mieux vous correspondre, que vous soyez plutôt dans une recherche d'esthétique précise ou de durabilité.\n\n=> Si une autre pointure ou un autre modèle vous tente, voici ce qu'on peut faire : nous vous envoyons un avoir de 324 €, soit le prix de votre paire (289 €) et 35 € offerts par la maison. Il est valable 6 mois sur toute la collection, chaussures et ceintures, et la livraison de votre nouvelle commande est offerte, à l'adresse de votre choix.\n\nAutrement dit, vous repartez avec une nouvelle pièce sans rien débourser, et 35 € de plus en poche.\n\nDites-moi simplement si vous préférez cette option ou si nous validons le remboursement initial sur votre compte. Sans réponse de votre part d'ici le mardi 8 décembre, nous procéderons au remboursement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__14053",
+      "topic_label": "Votre retour pour la commande #14053",
+      "situation": "Votre retour pour la commande #14053",
+      "response_template": "Bonjour Benoit,\n\nNous avons bien reçu votre retour (Carter - Ceinture Western en Cuir Noir, taille 95) et votre demande de remboursement est enregistrée. On s'en occupe.\n\nPar simple curiosité, est-ce qu'il y a un détail sur le modèle (le cuir, la forme ou le style) qui ne vous a pas totalement convaincu ?\n\nOn essaie de comprendre si une autre pièce de la collection pourrait mieux vous correspondre, que vous soyez plutôt dans une recherche d'esthétique précise ou de durabilité.\n\n=> Si une autre pointure ou un autre modèle vous tente, voici ce qu'on peut faire : nous vous envoyons un avoir de 184 €, soit le prix de votre ceinture (169 €) et 15 € offerts par la maison. Il est valable 6 mois sur toute la collection, chaussures et ceintures, et la livraison de votre nouvelle commande est offerte, à l'adresse de votre choix.\n\nAutrement dit, vous gardez l'avantage de votre commande initiale et vous repartez avec 15 € de plus.\n\nDites-moi simplement si vous préférez cette option ou si nous validons le remboursement initial sur votre compte. Sans réponse de votre part d'ici le mardi 8 décembre, nous procéderons au remboursement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande__13373_confirm_e",
+      "topic_label": "Commande #13373 confirmée",
+      "situation": "Commande #13373 confirmée",
+      "response_template": "Bonjour Bruno,\n\nVotre commande #13373 (Wico Veau Velours Chocolat 43) n'est pas encore expédiée : nous attendons la réception des paires cette semaine, et nous l'expédions dès leur arrivée en entrepôt. Vous recevrez automatiquement votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__une_commande__13926_est_en_transit",
       "topic_label": "Re: Re: Re: Une commande #13926 est en transit",
       "situation": "Re: Re: Re: Une commande #13926 est en transit",
@@ -104,14 +152,6 @@
       "response_template": "Bonjour Alexandre,\n\nVotre commande #13596 (Wico Cuir Grainé Noir, 43) n'est effectivement pas encore expédiée. Un retard sur l'arrivée des semelles en atelier a décalé l'envoi de votre commande, et c'est nous qui en sommes responsables.\n\nVoici les deux options que nous vous proposons :\n\n1. Un remboursement intégral de 299 €, sur votre moyen de paiement d'origine.\n\n2. L'expédition de votre paire dès cette semaine, avec un imperméabilisant glissé dans le colis en guise de compensation.\n\nDites-moi simplement quelle option vous convient et nous traitons cela immédiatement.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 3
-    },
-    {
-      "topic": "commande__13998_confirm_e",
-      "topic_label": "Commande #13998 confirmée",
-      "situation": "Commande #13998 confirmée",
-      "response_template": "Bonjour Florian,\n\nAvec 25,8 cm, vous êtes effectivement à la limite entre le 40 et le 41. Pour vous aider à choisir, tout dépend de comment vous avez ressenti le 40 :\n\n• Si la gêne était légère, le 41 sera la bonne taille.\n• Si vous vous sentiez vraiment à l'étroit, le 41,5 pourrait être plus adapté.\n\nQu'en était-il exactement ?\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 6
     },
     {
       "topic": "form_name_form_submitted_2026_11_28_15_24_59",
@@ -648,14 +688,6 @@
       "response_template": "Bonjour Erwan,\n\nFaisons le point sur chacun de vos trois questions.\n\n**Remboursement commande #13915 (528,80 €)**\nLe remboursement effectivement traité est de 848,40 €, soit davantage que le montant que vous attendiez. Nous avons remboursé les trois paires de Wayne (Bordeaux 43, Bordeaux 42 et Noir 42.5) et avons conservé uniquement les accessoires que vous avez gardés (lait nettoyant et shampoing). Ce remboursement a été émis le 25 novembre sur votre Visa se terminant par 1261. Il devrait apparaître sur votre relevé d'ici quelques jours ouvrés si ce n'est pas déjà le cas.\n\n**Remboursement commande #13419 (410 €)**\nLe remboursement de 410 € a été initié le 26 novembre sur votre Visa se terminant par 1837. Comptez quelques jours ouvrés selon votre établissement bancaire.\n\n**Wayne Bordeaux 42.5**\nCette pointure est épuisée et non disponible à ce jour. Il n'y aura donc pas d'expédition sur ce point.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "max_sauveur___service_client",
-      "topic_label": "Max Sauveur — Service Client",
-      "situation": "Max Sauveur — Service Client",
-      "response_template": "Bonjour Dhoud,\n\nNous avons récemment reçu votre colis en retour expéditeur : il semble que les Embauchoirs bois de cèdre (41) n'aient pas pu être récupérés au point relais dans les délais impartis.\n\nPas de panique, ils sont bien chez nous et vous avez deux options :\n\n**1. Renvoyer la commande**\nIndiquez-moi un autre point relais Chrono2Shop et nous vous les renvoyons gratuitement. Vous pouvez en trouver un ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\n**2. Être remboursé**\nSi vous ne souhaitez plus votre commande, nous vous la remboursons, déduction faite de 9,50 € de frais de retour.\n\nDites-moi simplement quelle option vous convient et je m'en occupe dans la foulée.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 19
     },
     {
       "topic": "votre_retour_pour_la_commande__13971",
