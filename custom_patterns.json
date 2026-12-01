@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "ceinture_pr_commande",
+      "topic_label": "Ceinture précommande",
+      "situation": "Ceinture précommande",
+      "response_template": "Bonjour Tristan,\n\nVotre commande #13517 (La Gigi Ceinture Cuir Lézard Noir, 85) est bien en précommande, avec une livraison prévue pour mi-décembre 2026.\n\nVous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_01_15_13_27",
       "topic_label": "Form name Form submitted 2026-12-01 15:13:27",
       "situation": "Form name Form submitted 2026-12-01 15:13:27",
