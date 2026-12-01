@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_11_30_14_17_14",
+      "topic_label": "Form name Form submitted 2026-11-30 14:17:14",
+      "situation": "Form name Form submitted 2026-11-30 14:17:14",
+      "response_template": "Bonjour Bernard,\n\nVotre commande #13571 (La Gigi, ceinture cuir marron, taille 85) est bien enregistrée et le paiement est confirmé. Il s'agit d'une précommande, avec une livraison prévue pour mi-décembre 2026.\n\nDès que votre colis est pris en charge par le transporteur, vous recevrez automatiquement un email avec votre lien de suivi.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_11_30_12_43_40",
       "topic_label": "Form name Form submitted 2026-11-30 12:43:40",
       "situation": "Form name Form submitted 2026-11-30 12:43:40",
