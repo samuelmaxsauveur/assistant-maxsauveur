@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__13986",
+      "topic_label": "Re :commande #13986",
+      "situation": "Re :commande #13986",
+      "response_template": "Bonjour Jean-Baptiste,\n\nVos deux paires (Wico Noir 42 et Moc Jagger Noir 41.5) arrivent chez nous cette semaine et repartent vers vous dans la foulée après inspection. Vous recevrez automatiquement votre lien de suivi dès l'expédition.\n\nMerci pour votre patience.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "ceinture_pr_commande",
       "topic_label": "Ceinture précommande",
       "situation": "Ceinture précommande",
