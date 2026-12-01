@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande_14118",
+      "topic_label": "Re: Commande 14118",
+      "situation": "Re: Commande 14118",
+      "response_template": "Bonjour Camille,\n\nVotre carte cadeau a bien été envoyée aujourd'hui par email. Pouvez-vous confirmer que vous l'avez bien reçue ?\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_01_10_49_05",
       "topic_label": "Form name Form submitted 2026-12-01 10:49:05",
       "situation": "Form name Form submitted 2026-12-01 10:49:05",
@@ -152,14 +160,6 @@
       "response_template": "Bonjour Matthieu,\n\nPas de problème. L'étiquette de retour prépayée que nous vous avons envoyée est toujours valable. Utilisez-la pour nous renvoyer la paire, en indiquant « remboursement » sur le bon de retour (disponible ici : https://maxsauveur.com/pages/livraison-et-retour).\n\nDès réception et contrôle de la paire, nous procéderons au remboursement de 410 € sur votre moyen de paiement d'origine.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 4
-    },
-    {
-      "topic": "re__commande_14118",
-      "topic_label": "Re: Commande 14118",
-      "situation": "Re: Commande 14118",
-      "response_template": "Bonjour Camille,\n\nVotre carte cadeau de 50 € vous sera envoyée aujourd'hui en de journée par email.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
     },
     {
       "topic": "re__re__re__commande__13394",
