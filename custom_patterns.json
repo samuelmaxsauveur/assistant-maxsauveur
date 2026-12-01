@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__fw__commande__13970_annule_et_remplace",
+      "topic_label": "Re: Fw: Commande #13970 Annule et remplace",
+      "situation": "Re: Fw: Commande #13970 Annule et remplace",
+      "response_template": "Bonjour Jean-Baptiste,\n\nSur la pointure, voici ce qu'il faut garder en tête : le cuir et la semelle en liège des Wayne évoluent vraiment avec le port. Ce que vous ressentez aujourd'hui comme serré peut s'assouplir significativement au fil des sorties, le liège agissant comme une mémoire de forme qui épouse progressivement votre pied.\n\nTout dépend de comment vous ressentez le 40 concrètement. Si le talon frotte et que les orteils touchent le bout de la chaussure, alors le 41 aurait effectivement été la bonne pointure et on peut vous le renvoyer. Si en revanche c'est une sensation générale de tenue ferme sans point de friction précis, il y a de bonnes chances que le 40 s'assouplisse et devienne très confortable après quelques sorties.\n\nSi vous décidez de repasser sur le 41, nous prenons en charge la réexpédition.\n\nDites-moi ce que vous ressentez précisément, et on organise la suite.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__max_sauveur___service_client",
       "topic_label": "Re: Max Sauveur — Service Client",
       "situation": "Re: Max Sauveur — Service Client",
@@ -1358,14 +1366,6 @@
       "topic_label": "Form name Form submitted 2026-11-20 17:06:35",
       "situation": "Form name Form submitted 2026-11-20 17:06:35",
       "response_template": "Bonjour Théo,\n\nAvec 26,5 cm de pied, en ajoutant les 0,2 cm vous êtes à 26,7 cm, ce qui vous place en **40** sur notre guide. Le Cody cuir gras chausse légèrement grand, donc le 40 restant est en réalité la taille idéale pour vous.\n\nPour votre question sur le retour : oui, si la paire ne vous convient pas à réception, vous pouvez nous la retourner dans les 14 jours pour un remboursement complet (frais de livraison inclus si c'est l'intégralité de la commande). La procédure est disponible ici : https://maxsauveur.com/pages/livraison-et-retour\n\nIl ne reste qu'un exemplaire en stock, donc si vous souhaitez la commander, c'est le bon moment.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__fw__commande__13970_annule_et_remplace",
-      "topic_label": "Re: Fw: Commande #13970 Annule et remplace",
-      "situation": "Re: Fw: Commande #13970 Annule et remplace",
-      "response_template": "Bonjour Jean-Baptiste,\n\nNous avons bien réceptionné votre colis le 19 novembre. Le traitement des retours prend 10 jours ouvrés à compter de la réception, soit jusqu'au 3 décembre environ. Vous recevrez un email dès que le dossier sera traité.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
