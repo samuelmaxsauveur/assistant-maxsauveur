@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_11_27_20_14_05",
+      "topic_label": "Re: Form name Form submitted 2026-11-27 20:14:05",
+      "situation": "Re: Form name Form submitted 2026-11-27 20:14:05",
+      "response_template": "Bonjour Antoine,\n\nMerci pour la précision. La doublure talon au même endroit sur les deux pieds, c'est un point que nous voulons examiner avant de vous répondre.\n\nNous posons la question à notre atelier et revenons vers vous très rapidement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande_14118",
       "topic_label": "Re: Commande 14118",
       "situation": "Re: Commande 14118",
