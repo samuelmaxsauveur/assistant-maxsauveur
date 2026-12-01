@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "brogues_cuir_marron",
+      "topic_label": "Brogues Cuir marron",
+      "situation": "Brogues Cuir marron",
+      "response_template": "Bonjour Valentin,\n\nPas de souci, et bonne nouvelle : vous avez déjà passé commande hier soir, et les Brogues Derby Cuir Marron en 43 sont expédiées. Voici votre suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR749258580TS\n\nLe 43 est la bonne pointure pour votre pied, le maintien du talon et le confort des orteils seront au rendez-vous.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_11_27_20_14_05",
       "topic_label": "Re: Form name Form submitted 2026-11-27 20:14:05",
       "situation": "Re: Form name Form submitted 2026-11-27 20:14:05",
