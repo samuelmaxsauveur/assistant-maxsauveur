@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "votre_commande_max_sauveur___information_importante",
+      "topic_label": "Votre commande Max Sauveur — information importante",
+      "situation": "Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Sébastien,\n\nNous avons essayé de vous joindre ce matin, sans succès. Votre Paul Mocassin Cuir Noir en 43,5 n'est malheureusement plus disponible en stock.\n\nPlutôt que de bloquer votre commande, nous nous sommes permis de remplacer le 43,5 par le 44. La différence est vraiment minime sur ce modèle, et sur un mocassin, le 44 conviendra très bien si vous avez besoin d'une taille au-dessus du 43.\n\nVotre paire part dès aujourd'hui.\n\nSi jamais le 44 ne vous convient pas à réception, vous pouvez nous le retourner via le bon de retour disponible sur maxsauveur.com/pages/livraison-et-retour. Dès réception et contrôle, nous vous ferons parvenir un avoir pour commander la taille idéale.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
@@ -5166,14 +5174,6 @@
       "topic_label": "Retour reçu — remboursement en cours",
       "situation": "Retour reçu — remboursement en cours",
       "response_template": "Bonjour Charles,\n\nNous avons bien reçu votre retour et votre demande de remboursement est enregistrée. On s'en occupe.\n\nPar simple curiosité, est-ce qu'il y a un détail sur le Paul Bordeaux (le cuir, la forme ou le style) qui ne vous a pas totalement convaincu ?\n\nOn essaie de comprendre si une autre pièce de la collection pourrait mieux répondre à vos attentes, que vous soyez plutôt dans une recherche d'esthétique précise ou de confort.\n\n=> Si un autre modèle vous fait de l'œil, on peut vous proposer une solution plus simple : nous vous envoyons un avoir d'une valeur de 389€ (soit 35€ offerts par la maison) et nous prenons en charge les frais de livraison pour cet échange. Vous conservez bien sûr le bénéfice de votre offre BEBELT avec les 150€ sur la ceinture. Cela vous permet de trouver la pièce idéale sans aucun frais supplémentaire.\n\nDites-moi simplement si vous préférez cette option ou si nous validons le remboursement initial sur votre compte.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "votre_commande_max_sauveur___information_importante",
-      "topic_label": "Votre commande Max Sauveur — information importante",
-      "situation": "Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Léa,\n\nSuite à votre commande #13471, je reviens vers vous avec une mauvaise nouvelle : la ceinture Kayce Noire en taille 95 n'est finalement plus disponible en stock. Je suis sincèrement désolé pour cette situation, qui est entièrement de notre côté.\n\nNous avons deux options à vous proposer :\n\n**Option 1 : La Kayce Noire en taille 90**\nSi le 90 peut vous convenir (il s'agit d'une taille en dessous), nous pouvons vous l'expédier immédiatement.\n\n**Option 2 : Un autre modèle de ceinture**\nSi vous préférez, nous pouvons vous orienter vers un autre modèle de notre collection disponible dans votre taille. N'hésitez pas à jeter un œil sur le site et à me dire ce qui vous fait de l'œil.\n\n**Option 3 : Un remboursement complet**\nSi aucune de ces alternatives ne vous convient, nous procédons bien sûr au remboursement intégral de votre commande sur votre moyen de paiement d'origine, sous 3 à 5 jours ouvrés.\n\nDites-moi simplement quelle option vous préférez et je m'en occupe dans la foulée.\n\nEncore toutes mes excuses pour ce désagrément.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
