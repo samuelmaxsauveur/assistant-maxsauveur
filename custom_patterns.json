@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "votre_commande_max_sauveur___information_importante",
+      "topic_label": "Votre commande Max Sauveur — information importante",
+      "situation": "Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Oscar,\n\nVotre commande #14152 est bien enregistrée, mais nous avons un problème à vous signaler : la Liam en cuir noir, taille 95, n'est finalement plus disponible en raison d'une erreur de synchronisation de nos stocks.\n\nEst-ce qu'un autre modèle de ceinture vous conviendrait ? Dites-nous simplement lequel vous attire et nous regardons ce qu'on peut faire pour vous expédier rapidement.\n\nSi vous préférez un remboursement, pas de souci, nous le traitons sans délai.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
       "topic": "form_name_form_submitted_2026_11_30_14_17_14",
       "topic_label": "Form name Form submitted 2026-11-30 14:17:14",
       "situation": "Form name Form submitted 2026-11-30 14:17:14",
@@ -104,14 +112,6 @@
       "response_template": "Bonjour Morgan,\n\nMerci pour votre compréhension.\n\nNous allons vous rembourser les frais d'expédition de votre commande lorsque la paire sera envoyée, mi-janvier. N'hésitez pas à nous le rappeler si vous ne recevez pas de nouvelles de notre part à ce moment-là.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 16
-    },
-    {
-      "topic": "votre_commande_max_sauveur___information_importante",
-      "topic_label": "Votre commande Max Sauveur — information importante",
-      "situation": "Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Sébastien,\n\nNous avons essayé de vous joindre ce matin, sans succès. Votre Paul Mocassin Cuir Noir en 43,5 n'est malheureusement plus disponible en stock.\n\nPlutôt que de bloquer votre commande, nous nous sommes permis de remplacer le 43,5 par le 44. La différence est vraiment minime sur ce modèle, et sur un mocassin, le 44 conviendra très bien si vous avez besoin d'une taille au-dessus du 43.\n\nVotre paire part dès aujourd'hui.\n\nSi jamais le 44 ne vous convient pas à réception, vous pouvez nous le retourner via le bon de retour disponible sur maxsauveur.com/pages/livraison-et-retour. Dès réception et contrôle, nous vous ferons parvenir un avoir pour commander la taille idéale.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "_daily_doc",
