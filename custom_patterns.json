@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_11_30_12_43_40",
+      "topic_label": "Form name Form submitted 2026-11-30 12:43:40",
+      "situation": "Form name Form submitted 2026-11-30 12:43:40",
+      "response_template": "Bonjour Grégoire,\n\nNous recevons les pièces cette semaine et votre commande #13841 (Wico Cuir Grainé Noir, 40) partira dans la foulée. Veuillez nous excuser pour ce délai.\n\nVous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__13986",
       "topic_label": "Re :commande #13986",
       "situation": "Re :commande #13986",
