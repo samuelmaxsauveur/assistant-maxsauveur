@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_01_18_29_16",
+      "topic_label": "Form name Form submitted 2026-12-01 18:29:16",
+      "situation": "Form name Form submitted 2026-12-01 18:29:16",
+      "response_template": "Bonjour Cyril,\n\nNotre prestataire de paiement a rencontré un problème technique qui a entraîné un triple débit sur certaines commandes, dont la vôtre. Le remboursement du trop-perçu sera visible sur votre compte à partir du 3 décembre, vous n'avez rien à faire.\n\nVotre commande #14114 est d'ores et déjà expédiée. Vous pouvez la suivre ici : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR748980646TS\n\nNous en sommes navrés.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande__14113",
       "topic_label": "Commande #14113",
       "situation": "Commande #14113",
