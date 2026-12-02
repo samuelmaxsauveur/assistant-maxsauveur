@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "_14134_et___14135",
+      "topic_label": "#14134 et  #14135",
+      "situation": "#14134 et  #14135",
+      "response_template": "Bonjour Jordan,\n\nNotre prestataire de paiement PayPlug a rencontré un problème technique qui a entraîné des débits en double sur certaines commandes, dont les vôtres. C'est une erreur de leur côté, et nous en sommes mécontents tout autant que vous.\n\nLes remboursements du trop-perçu seront visibles sur votre compte à partir du 3 décembre, vous n'avez rien à faire.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__votre_commande_max_sauveur___information_importante",
       "topic_label": "Re: Votre commande Max Sauveur — information importante",
       "situation": "Re: Votre commande Max Sauveur — information importante",
