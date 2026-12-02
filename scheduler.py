@@ -608,14 +608,9 @@ def start():
         misfire_grace_time=3600
     )
 
-    # Gmail's auto-reply goes to Shogun's bounce address for contact-form
-    # messages: send it to the customer's real address instead.
-    scheduler.add_job(
-        form_autoreply.run,
-        "interval",
-        minutes=5,
-        id="form_autoreply"
-    )
+    # Contact-form auto-reply (form_autoreply.run): written but NOT scheduled.
+    # Samuel decides whether anything is sent automatically; add the job only
+    # once he has said yes.
 
     # Mad Max gift cards: links on 6 Nov, reminders on the 1st of each month.
     # Nothing is sent while MADMAX_SENDING is not "1".
