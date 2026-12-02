@@ -26,6 +26,14 @@ import database
 import gmail as gmail_helper
 
 QUERY = "from:no-reply@getshogun.com newer_than:2d"
+
+# Heure d'activation décidée par Sam (millisecondes, variable Railway) : aucun
+# message du formulaire reçu avant n'est jamais traité. Sans elle, rien ne part.
+def _since_ms():
+    try:
+        return int(os.getenv("FORM_AUTOREPLY_SINCE", "0"))
+    except ValueError:
+        return 0
 ONCE_PER_DAYS = 4          # comme Gmail : une réponse par client tous les 4 jours
 OWN_DOMAINS = ("maxsauveur.com", "maxsauveur.fr")
 
@@ -70,14 +78,6 @@ def _record(message_id, addr, status):
         conn.execute("INSERT OR IGNORE INTO form_autoreplies (message_id, email, status, created_at) VALUES (?, ?, ?, ?)",
                      (message_id, addr, status, datetime.now().isoformat(timespec="seconds")))
         conn.commit()
-    finally:
-        conn.close()
-
-
-def _is_first_run():
-    conn = database.get_connection()
-    try:
-        return conn.execute("SELECT COUNT(*) FROM form_autoreplies").fetchone()[0] == 0
     finally:
         conn.close()
 
@@ -127,23 +127,24 @@ def _send(service, to, vac):
 def run():
     """Toutes les 5 minutes : répond aux nouveaux messages du formulaire."""
     try:
+        since = _since_ms()
+        if not since:
+            return
         _init()
         service = gmail_helper.get_gmail_service()
         vac = service.users().settings().getVacation(userId="me").execute()
         found = service.users().messages().list(userId="me", q=QUERY, maxResults=50).execute().get("messages", [])
         new = [m["id"] for m in found if not _known(m["id"])]
-        if _is_first_run():
-            # Premier passage : on ne répond pas aux messages arrivés avant la mise en route.
-            for mid in new:
-                _record(mid, None, "before_start")
-            print(f"[Formulaire] Mise en route : {len(new)} message(s) existant(s) ignoré(s)", flush=True)
-            return
         if not _vacation_active(vac):
             # Réponse automatique coupée : ces messages ne seront pas rattrapés plus tard.
             for mid in new:
                 _record(mid, None, "autoreply_off")
             return
         for mid in new:
+            received = int(service.users().messages().get(userId="me", id=mid, format="minimal").execute()["internalDate"])
+            if received < since:
+                _record(mid, None, "before_start")
+                continue
             addr = _customer(service, mid)
             if not addr:
                 _record(mid, None, "no_customer")
