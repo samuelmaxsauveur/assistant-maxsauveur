@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "fwd__une_commande__14097_a__t__livr_e",
+      "topic_label": "Fwd: Une commande #14097 a été livrée",
+      "situation": "Fwd: Une commande #14097 a été livrée",
+      "response_template": "Bonjour Franck,\n\nLa procédure d'échange est simple : renvoyez la paire via le bon de retour disponible ici : https://maxsauveur.com/pages/livraison-et-retour, en cochant \"avoir\". Glissez le bon dans la boîte et expédiez le tout à :\n\n**SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau**\n\nDès réception et contrôle, nous vous envoyons un avoir pour commander le 42, qui est bien disponible.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_01_18_29_16",
       "topic_label": "Form name Form submitted 2026-12-01 18:29:16",
       "situation": "Form name Form submitted 2026-12-01 18:29:16",
