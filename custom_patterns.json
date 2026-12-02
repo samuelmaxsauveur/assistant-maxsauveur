@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande__14113",
+      "topic_label": "Commande #14113",
+      "situation": "Commande #14113",
+      "response_template": "Bonjour Paul,\n\nVotre commande #14113 vient d'être expédiée en totalité ce matin. Voici votre lien de suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR748992984TS\n\nLa livraison est estimée entre le 3 et le 5 décembre à votre point relais Consigne Pickup Chacun son box à Rezé, ce qui devrait être dans les temps pour samedi.\n\nBon mariage !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "mocassin_paul",
       "topic_label": "Mocassin Paul",
       "situation": "Mocassin Paul",
