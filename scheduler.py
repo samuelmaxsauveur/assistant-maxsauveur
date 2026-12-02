@@ -15,6 +15,7 @@ import returns
 import ups_tracking
 import workshop_mail
 import madmax
+import form_autoreply
 import retours
 import erreurs
 import avis
@@ -605,6 +606,15 @@ def start():
         avis.check_google,
         id="review_google_check_start",
         misfire_grace_time=3600
+    )
+
+    # Gmail's auto-reply goes to Shogun's bounce address for contact-form
+    # messages: send it to the customer's real address instead.
+    scheduler.add_job(
+        form_autoreply.run,
+        "interval",
+        minutes=5,
+        id="form_autoreply"
     )
 
     # Mad Max gift cards: links on 6 Nov, reminders on the 1st of each month.
