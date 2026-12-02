@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "mocassin_paul",
+      "topic_label": "Mocassin Paul",
+      "situation": "Mocassin Paul",
+      "response_template": "Bonjour Valentin,\n\nLa bonne nouvelle avec le Paul, c'est qu'il existe une méthode simple pour ne pas se tromper : mesurez votre pied nu, talon contre un mur, et marquez le bout du gros orteil. Ajoutez 0,2 cm à cette mesure, et notre guide des tailles fait le reste.\n\nUne chose importante à savoir : ne vous basez pas sur votre taille en basket. Les sneakers taillent généralement une à deux pointures plus grand que les chaussures en cuir. Votre 42 en basket peut très bien correspondre à un 40 ou 41 en chaussures de ville.\n\nDites-moi votre mesure en cm et je vous donne une recommandation précise.\n\nQuelques points utiles en attendant :\n\n**Sur le mocassin Paul** : il chausse serré au départ, c'est normal et même nécessaire, puisque sans lacets c'est le cou-de-pied qui assure le maintien. Le cuir et la semelle en liège se moulent progressivement au pied après quelques ports, le confort s'installe rapidement.\n\n**Sur l'essayage** : Max Sauveur est exclusivement en ligne, il n'y a pas de boutique physique.\n\n**Sur les échanges** : si la taille ne vous convient pas à réception, vous pouvez retourner la paire et obtenir un avoir pour commander la bonne taille. Je vous expliquerai la procédure en détail une fois la bonne pointure identifiée.\n\nEnvoyez-moi votre mesure, on règle ça.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
