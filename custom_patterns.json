@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__votre_commande_max_sauveur___information_importante",
+      "topic_label": "Re: Votre commande Max Sauveur — information importante",
+      "situation": "Re: Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Oscar,\n\nVotre demande de remboursement est bien enregistrée. Le remboursement de 178,75 € a été effectué aujourd'hui sur votre moyen de paiement d'origine via Payplug. Comptez 3 à 5 jours ouvrés selon votre banque.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__commande__13351_confirm_e",
       "topic_label": "Re: Commande #13351 confirmée",
       "situation": "Re: Commande #13351 confirmée",
@@ -5198,14 +5206,6 @@
       "topic_label": "Délai livraison",
       "situation": "Délai livraison",
       "response_template": "Bonjour Lien,\n\nVotre commande #13442 contient le Wayne Bordeaux 41, qui est en précommande, comme indiqué sur la fiche produit au moment de l'achat. La livraison est prévue pour mi-octobre.\n\nDès que votre colis est pris en charge par le transporteur, vous recevrez automatiquement un email avec votre lien de suivi.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__votre_commande_max_sauveur___information_importante",
-      "topic_label": "Re: Votre commande Max Sauveur — information importante",
-      "situation": "Re: Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Léa,\n\nC'est confirmé : votre commande #13471 est bien annulée et le remboursement de 198,75€ sera effectué sur votre moyen de paiement d'origine sous 3 à 5 jours ouvrés.\n\nDésolé de ne pas avoir pu vous satisfaire cette fois-ci. Si la Kayce Noire en 95 revient un jour en stock, n'hésitez pas à activer l'alerte sur la fiche produit.\n\nBonne journée à vous deux.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
