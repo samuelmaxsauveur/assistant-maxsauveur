@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__votre_retour_pour_la_commande__13952",
+      "topic_label": "RE: Votre retour pour la commande #13952",
+      "situation": "RE: Votre retour pour la commande #13952",
+      "response_template": "Bonjour Aristide,\n\nMerci pour votre relance. Nous vérifions cet écart de notre côté et revenons vers vous très rapidement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
