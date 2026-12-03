@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__mocassin_paul",
+      "topic_label": "Re: Re: Mocassin Paul",
+      "situation": "Re: Re: Mocassin Paul",
+      "response_template": "Bonjour Valentin,\n\nSur les échanges de taille : si à réception la pointure ne vous convient pas, vous pouvez retourner la paire dans les 14 jours. Téléchargez le bon de retour sur maxsauveur.com/pages/livraison-et-retour (motif « avoir »), glissez-le dans la boîte et expédiez à :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, vous recevrez un avoir pour commander la bonne taille.\n\nSur un éventuel code de réduction : nous n'en gérons pas de notre côté, mais il y a une roue sur notre site qui peut vous en offrir un. Ça vaut le coup d'essayer avant de passer commande !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__form_name_form_submitted_2026_11_24_21_04_47",
       "topic_label": "Re: Re: Re: Form name Form submitted 2026-11-24 21:04:47",
       "situation": "Re: Re: Re: Form name Form submitted 2026-11-24 21:04:47",
