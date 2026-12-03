@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_02_20_35_37",
+      "topic_label": "Form name Form submitted 2026-12-02 20:35:37",
+      "situation": "Form name Form submitted 2026-12-02 20:35:37",
+      "response_template": "Bonjour Mélaine,\n\nVotre Wico Cuir Grainé Noir en 44 sera expédié la semaine prochaine. Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__mocassin_paul",
       "topic_label": "Re: Re: Mocassin Paul",
       "situation": "Re: Re: Mocassin Paul",
