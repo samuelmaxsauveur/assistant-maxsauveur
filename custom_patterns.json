@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__fwd__une_commande__14097_a__t__livr_e",
+      "topic_label": "Re: Fwd: Une commande #14097 a été livrée",
+      "situation": "Re: Fwd: Une commande #14097 a été livrée",
+      "response_template": "Bonjour Franck,\n\nMerci, nous traitons votre retour dès réception.\n\nSur la pointure : la différence entre le 42 et le 42,5 est vraiment très faible, et si le 41 vous serrait, le 42 vous conviendra bien. D'ailleurs, sur un mocassin, être légèrement ajusté est conseillé : le cuir et la semelle en liège évoluent beaucoup avec le port, au point que certains clients finissent par ajouter une semelle d'ajustement quelques mois plus tard tellement ça s'est assoupli. Le 42 est donc tout à fait le bon choix.\n\nDès réception et contrôle de votre paire, vous recevrez un avoir pour commander le Paul Cuir Noir en 42.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__chaussures_qui_se_d_t_riorent_anormalement",
       "topic_label": "Re: Chaussures qui se détériorent anormalement",
       "situation": "Re: Chaussures qui se détériorent anormalement",
