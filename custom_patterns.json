@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__chaussures_qui_se_d_t_riorent_anormalement",
+      "topic_label": "Re: Chaussures qui se détériorent anormalement",
+      "situation": "Re: Chaussures qui se détériorent anormalement",
+      "response_template": "Bonjour Aymeric,\n\nMerci pour votre réponse. Dans ce cas, nous souhaitons examiner la paire de plus près, car ce type d'altération ne nous est pas familier et seul notre atelier peut nous dire de quoi il s'agit.\n\nNous prenons en charge le retour pour que la paire puisse être inspectée. Mais je préfère être transparent avec vous : nous ne pouvons pas vous garantir à ce stade une réparation, un échange ou un remboursement. Tout dépendra de ce que l'atelier constate sur le cuir. Si quelque chose peut être fait, nous le ferons avec grand plaisir.\n\nDites-moi si cela vous convient, et je vous transmets la procédure de retour.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_02_17_11_35",
       "topic_label": "Form name Form submitted 2026-12-02 17:11:35",
       "situation": "Form name Form submitted 2026-12-02 17:11:35",
