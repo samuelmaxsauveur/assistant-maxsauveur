@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__form_name_form_submitted_2026_11_24_21_04_47",
+      "topic_label": "Re: Re: Re: Form name Form submitted 2026-11-24 21:04:47",
+      "situation": "Re: Re: Re: Form name Form submitted 2026-11-24 21:04:47",
+      "response_template": "Bonjour Loïc,\n\nOui, nous l'avons bien reçue, merci.\n\nNous avons pu constater avec notre atelier et la tannerie qu'il s'agit d'un défaut de production sur une série de cuir, incluant votre paire. Nous avons procédé au retrait de l'ensemble des paires concernées, y compris celles en stock, pour lancer une nouvelle production avec un cuir conforme.\n\nNotre atelier s'est engagé à nous livrer ces nouvelles paires mi-janvier. Nous vous expédierons la vôtre dès réception.\n\nNous reviendrons vers vous à ce moment-là.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_02_18_26_34",
       "topic_label": "Form name Form submitted 2026-12-02 18:26:34",
       "situation": "Form name Form submitted 2026-12-02 18:26:34",
