@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_02_21_52_04",
+      "topic_label": "Form name Form submitted 2026-12-02 21:52:04",
+      "situation": "Form name Form submitted 2026-12-02 21:52:04",
+      "response_template": "Bonjour Valentine,\n\nLa ceinture Jesse Croco Noir est disponible en taille 95, ce sera la bonne taille pour 95 cm de tour de taille.\n\nPour la question du délai : pas de problème, nous étendons le délai de retour à 30 jours pour les cadeaux de Noël. Si la taille ne convient pas, votre conjoint pourra nous retourner la ceinture pour un échange, sous réserve de disponibilité de la taille souhaitée. Si la taille n'est plus disponible à ce moment-là, nous lui enverrons un avoir du même montant.\n\nEn revanche, un remboursement ne sera pas possible dans ce cadre.\n\nBonne commande et belles fêtes !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__mocassin_paul",
       "topic_label": "Re: Mocassin Paul",
       "situation": "Re: Mocassin Paul",
