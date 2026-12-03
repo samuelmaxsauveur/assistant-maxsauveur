@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__mise_en_demeure_de_remboursement___preuves_de_d_p_t_et_d",
+      "topic_label": "Re: MISE EN DEMEURE DE REMBOURSEMENT – Preuves de dépôt et de livraison Colissimo 8N05833985104 – Commande #13928",
+      "situation": "Re: MISE EN DEMEURE DE REMBOURSEMENT – Preuves de dépôt et de livraison Colissimo 8N05833985104 – Commande #13928",
+      "response_template": "Bonjour Joël,\n\nMerci pour ces éléments.\n\nLa preuve de dépôt et la capture du suivi en ligne ne sont malheureusement pas suffisantes pour débloquer le dossier. Ce qu'il nous faut, c'est un document officiel Colissimo mentionnant le nom du destinataire et la signature de réception du colis à l'adresse de notre prestataire.\n\nSans ce justificatif, nous ne pouvons pas faire avancer le dossier auprès de notre assurance, le colis n'ayant toujours pas été réceptionné de notre côté.\n\nNous vous invitons à contacter directement Colissimo ou votre bureau de poste pour obtenir ce document. Dès que vous nous le transmettez, nous examinons la situation sans délai.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__fwd__une_commande__14097_a__t__livr_e",
       "topic_label": "Re: Fwd: Une commande #14097 a été livrée",
       "situation": "Re: Fwd: Une commande #14097 a été livrée",
