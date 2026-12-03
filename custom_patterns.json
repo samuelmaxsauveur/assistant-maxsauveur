@@ -2,18 +2,18 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__mise_en_demeure_de_remboursement___preuves_de_d_p_t_et_d",
+      "topic_label": "Re: MISE EN DEMEURE DE REMBOURSEMENT – Preuves de dépôt et de livraison Colissimo 8N05833985104 – Commande #13928",
+      "situation": "Re: MISE EN DEMEURE DE REMBOURSEMENT – Preuves de dépôt et de livraison Colissimo 8N05833985104 – Commande #13928",
+      "response_template": "Bonjour Joël,\n\nNous prenons bonne note de vos démarches auprès de SignalConso et de votre établissement bancaire.\n\nPour clarifier les choses : le fait que nos conditions générales ne vous imposent pas un mode d'expédition précis vous laisse libre du choix du transporteur, mais un colis retour voyage sous la responsabilité de l'expéditeur jusqu'à sa réception effective par notre entrepôt. Entre l'oubli du bon de retour à l'intérieur du carton, un numéro de suivi communiqué seulement avant-hier après deux semaines d'échanges indiquant un envoi sans suivi, et un suivi Colissimo sans adresse ni signature affichant une mise en livraison et une livraison à la même minute (11h10), demander un justificatif précis à La Poste relève d'une vérification normale, et non d'une exigence abusive.\n\nNous répondrons directement sur la plateforme SignalConso en versant l'intégralité de l'historique chronologique et des justificatifs au dossier.\n\nConcernant la demande de rétrofacturation engagée auprès de votre banque, cette procédure bloque de fait tout remboursement direct de notre part pendant son instruction afin d'éviter un double règlement. Nous transmettrons également l'ensemble de nos échanges et éléments factuels à notre prestataire de paiement dans ce cadre.\n\nEn parallèle, notre centre logistique SSL poursuit sa recherche physique parmi les colis non identifiés sur la base du numéro 8N05833985104 communiqué le 1er décembre.\n\nCordialement\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "d_lai_d__change_ou_de_remboursement___no_l",
       "topic_label": "Délai d’échange ou de remboursement - Noël",
       "situation": "Délai d’échange ou de remboursement - Noël",
       "response_template": "Bonjour Delphine,\n\nBonne initiative de commander à l'avance. Voici ce qu'on peut faire pour les fêtes :\n\nSi la pointure ne convient pas, votre conjoint pourra nous retourner la paire pour un échange même après le délai de 14 jours. En revanche, un remboursement ne sera pas possible hors délai. Si la pointure souhaitée n'est plus disponible à ce moment-là, nous lui enverrons un avoir du même montant pour choisir ce qu'il souhaite sur le site.\n\nPour vous conseiller sur la bonne taille, quelle est sa pointure habituelle ? Et si vous avez la mesure de son pied en cm (talon contre un mur), c'est encore mieux, les Brogues Derby ont un chaussant spécifique.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__mise_en_demeure_de_remboursement___preuves_de_d_p_t_et_d",
-      "topic_label": "Re: MISE EN DEMEURE DE REMBOURSEMENT – Preuves de dépôt et de livraison Colissimo 8N05833985104 – Commande #13928",
-      "situation": "Re: MISE EN DEMEURE DE REMBOURSEMENT – Preuves de dépôt et de livraison Colissimo 8N05833985104 – Commande #13928",
-      "response_template": "Bonjour Joël,\n\nMerci pour ces éléments.\n\nLa preuve de dépôt et la capture du suivi en ligne ne sont malheureusement pas suffisantes pour débloquer le dossier. Ce qu'il nous faut, c'est un document officiel Colissimo mentionnant le nom du destinataire et la signature de réception du colis à l'adresse de notre prestataire.\n\nSans ce justificatif, nous ne pouvons pas faire avancer le dossier auprès de notre assurance, le colis n'ayant toujours pas été réceptionné de notre côté.\n\nNous vous invitons à contacter directement Colissimo ou votre bureau de poste pour obtenir ce document. Dès que vous nous le transmettez, nous examinons la situation sans délai.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
