@@ -205,6 +205,37 @@ def create_code(avoir):
     return code
 
 
+def create_percent_code(avoir, percent, ends_at):
+    """Code de réduction en pourcentage demandé par Samuel (« un code de 10 % jusqu'à
+    la fin de la semaine ») : même client, une seule utilisation, sur les chaussures
+    et ceintures homme (ou le modèle seul), jusqu'à la date qu'il donne."""
+    code = "".join(secrets.choice(_CODE_ALPHABET) for _ in range(12))
+    data = _gql("""
+        mutation($d: DiscountCodeBasicInput!) {
+          discountCodeBasicCreate(basicCodeDiscount: $d) {
+            codeDiscountNode { id }
+            userErrors { field message }
+          }
+        }""", {"d": {
+            "title": f"Code SAV -{percent:g} % {avoir['order']} · {avoir['email']}",
+            "code": code,
+            "startsAt": datetime.now(timezone.utc).isoformat(),
+            "endsAt": ends_at.isoformat(),
+            "customerSelection": {"customers": {"add": [avoir["customer_id"]]}},
+            "customerGets": {
+                "value": {"percentage": round(percent / 100, 4)},
+                "items": _items(avoir),
+            },
+            "usageLimit": 1,
+            "appliesOncePerCustomer": True,
+            "combinesWith": {"orderDiscounts": False, "productDiscounts": False, "shippingDiscounts": False},
+        }})
+    res = data["discountCodeBasicCreate"]
+    if res["userErrors"]:
+        raise RuntimeError(f"Shopify a refusé le code : {res['userErrors']}")
+    return code
+
+
 def create_shipping_code(avoir):
     """Free shipping on the order paid with the avoir: same customer, same end
     date, single use, combinable with the avoir code only."""
