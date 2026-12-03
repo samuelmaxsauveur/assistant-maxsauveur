@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__mocassin_paul",
+      "topic_label": "Re: Mocassin Paul",
+      "situation": "Re: Mocassin Paul",
+      "response_template": "Bonjour Valentin,\n\nAvec 26,5 cm (pied droit, le plus grand), c'est le 42 que je vous recommande sur le Paul.\n\nLe Paul chausse petit par nature, donc il faut prendre une taille au-dessus de ce que le guide brut indiquerait. Vos Kleman qui ont « lâché » avec le temps confirment que vous avez intérêt à ne pas partir trop court sur un cuir qui va travailler.\n\nLe 42 est bien disponible. Vous pouvez commander directement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__votre_retour_pour_la_commande__13952",
       "topic_label": "RE: Votre retour pour la commande #13952",
       "situation": "RE: Votre retour pour la commande #13952",
