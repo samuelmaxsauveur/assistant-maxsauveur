@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "d_lai_d__change_ou_de_remboursement___no_l",
+      "topic_label": "Délai d’échange ou de remboursement - Noël",
+      "situation": "Délai d’échange ou de remboursement - Noël",
+      "response_template": "Bonjour Delphine,\n\nBonne initiative de commander à l'avance. Voici ce qu'on peut faire pour les fêtes :\n\nSi la pointure ne convient pas, votre conjoint pourra nous retourner la paire pour un échange même après le délai de 14 jours. En revanche, un remboursement ne sera pas possible hors délai. Si la pointure souhaitée n'est plus disponible à ce moment-là, nous lui enverrons un avoir du même montant pour choisir ce qu'il souhaite sur le site.\n\nPour vous conseiller sur la bonne taille, quelle est sa pointure habituelle ? Et si vous avez la mesure de son pied en cm (talon contre un mur), c'est encore mieux, les Brogues Derby ont un chaussant spécifique.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__mise_en_demeure_de_remboursement___preuves_de_d_p_t_et_d",
       "topic_label": "Re: MISE EN DEMEURE DE REMBOURSEMENT – Preuves de dépôt et de livraison Colissimo 8N05833985104 – Commande #13928",
       "situation": "Re: MISE EN DEMEURE DE REMBOURSEMENT – Preuves de dépôt et de livraison Colissimo 8N05833985104 – Commande #13928",
