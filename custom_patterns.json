@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__fwd__re__fwd__une_commande__14097_a__t__livr_e",
+      "topic_label": "Re: Fwd: Re: Fwd: Une commande #14097 a été livrée",
+      "situation": "Re: Fwd: Re: Fwd: Une commande #14097 a été livrée",
+      "response_template": "Bonjour Franck,\n\nParfait, noté. En attendant, je vous conseille d'activer l'alerte pointure directement sur la fiche du Paul Cuir Noir : dès que le 42,5 sera de retour en stock, vous recevrez un email automatiquement. (Pensez à sélectionner la pointure 42,5 pour être tenu informé de son retour.)\n\nJe vous ferai signe de mon côté dès que c'est confirmé.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "fwd__re__fwd__une_commande__14097_a__t__livr_e",
       "topic_label": "Fwd: Re: Fwd: Une commande #14097 a été livrée",
       "situation": "Fwd: Re: Fwd: Une commande #14097 a été livrée",
