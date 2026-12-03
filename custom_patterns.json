@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__merci_pour_votre_message___quelques_informations_utiles_",
+      "topic_label": "Re: Merci pour votre message - Quelques informations utiles Re: Rétractation commande 13992",
+      "situation": "Re: Merci pour votre message - Quelques informations utiles Re: Rétractation commande 13992",
+      "response_template": "Bonjour Kévin,\n\nNous ne pouvons confirmer le traitement de votre rétractation qu'à la réception de la paire dans notre entrepôt.\n\nDès que nous l'avons reçue et contrôlée, nous revenons vers vous pour la suite.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 4
+    },
+    {
       "topic": "re__mise_en_demeure_de_remboursement___preuves_de_d_p_t_et_d",
       "topic_label": "Re: MISE EN DEMEURE DE REMBOURSEMENT – Preuves de dépôt et de livraison Colissimo 8N05833985104 – Commande #13928",
       "situation": "Re: MISE EN DEMEURE DE REMBOURSEMENT – Preuves de dépôt et de livraison Colissimo 8N05833985104 – Commande #13928",
@@ -4376,14 +4384,6 @@
       "response_template": "Bonjour Théo,\n\nAvec 25,5 cm de pied, notre guide vous place en **40**.\n\nLe Wayne a une forme similaire au Powell et chausse légèrement grand. Je vous recommande donc le **40** sans hésitation.\n\nVotre référence Bobbies/Dr. Martens en 41 est cohérente avec nos chaussures en cuir : les marques que vous citez taillent souvent un peu plus grand qu'une chaussure de ville en cuir pleine fleur. Le 40 sera la bonne pointure.\n\nN'hésitez pas si vous avez d'autres questions avant de passer commande.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__merci_pour_votre_message___quelques_informations_utiles_",
-      "topic_label": "Re: Merci pour votre message - Quelques informations utiles Re: Commande 13062",
-      "situation": "Re: Merci pour votre message - Quelques informations utiles Re: Commande 13062",
-      "response_template": "Bonjour Raphaël,\n\nVotre commande sera expédiée la semaine prochaine. Vous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 3
     },
     {
       "topic": "form_name_form_submitted_2026_10_22_17_24_28",
