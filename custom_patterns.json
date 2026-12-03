@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "fwd__re__fwd__une_commande__14097_a__t__livr_e",
+      "topic_label": "Fwd: Re: Fwd: Une commande #14097 a été livrée",
+      "situation": "Fwd: Re: Fwd: Une commande #14097 a été livrée",
+      "response_template": "Bonjour Franck,\n\nLe Paul Cuir Noir en 42,5 est épuisé pour le moment. Nous attendons un réassort, mais il ne devrait pas arriver avant fin décembre.\n\nSi vous êtes prêt à patienter jusqu'à cette date, dès que la pointure est disponible je vous préviens pour que vous puissiez commander.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__merci_pour_votre_message___quelques_informations_utiles_",
       "topic_label": "Re: Merci pour votre message - Quelques informations utiles Re: Rétractation commande 13992",
       "situation": "Re: Merci pour votre message - Quelques informations utiles Re: Rétractation commande 13992",
