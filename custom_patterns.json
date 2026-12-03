@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_02_17_11_35",
+      "topic_label": "Form name Form submitted 2026-12-02 17:11:35",
+      "situation": "Form name Form submitted 2026-12-02 17:11:35",
+      "response_template": "Bonjour Lucas,\n\nVotre commande #14000 (Wico Veau Velours Chocolat 43) est bien enregistrée. Les paires arrivent chez nous cette semaine et la vôtre partira dans la foulée. Vous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__une_commande__14051_est_en_transit",
       "topic_label": "Re: Une commande #14051 est en transit",
       "situation": "Re: Une commande #14051 est en transit",
