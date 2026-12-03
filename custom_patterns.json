@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_02_18_26_34",
+      "topic_label": "Form name Form submitted 2026-12-02 18:26:34",
+      "situation": "Form name Form submitted 2026-12-02 18:26:34",
+      "response_template": "Bonjour Fahd,\n\nPas de problème pour l'échange de la ceinture Jesse en 85, elle est bien disponible. Voici comment procéder :\n\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour\n2. Indiquez le motif : « avoir »\n3. Glissez le bon dans le colis et expédiez la ceinture à :\n   SSL – Solutions & Services Logistiques\n   14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous vous enverrons un avoir correspondant au montant de la ceinture pour repasser commande dans la bonne taille.\n\nConcernant le pop-up store, les stocks en boutique événementielle sont indépendants de nos stocks web, l'échange ne pourra malheureusement pas se faire sur place.\n\nBonne journée !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__re__re__re__re__une_commande__12957_est_en_trans",
       "topic_label": "Re: Re: Re: Re: Re: Re: Re: Une commande #12957 est en transit",
       "situation": "Re: Re: Re: Re: Re: Re: Re: Une commande #12957 est en transit",
