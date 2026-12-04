@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "conseils",
+      "topic_label": "Conseils",
+      "situation": "Conseils",
+      "response_template": "Bonjour Valentin,\n\nRavi que les Brogues en 43 vous plaisent ! Avec 27,7 cm de pied, je vous recommande le **44** sur le Paul, que ce soit en cuir grainé marron ou en cuir lisse marron. Le Paul chausse serré au départ, sans lacets le maintien dépend du cou-de-pied, donc il faut prendre une taille au-dessus de ce que le guide brut indiquerait. Les deux coloris sont actuellement disponibles en 44.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
