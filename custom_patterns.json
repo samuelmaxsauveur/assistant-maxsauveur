@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__d_lai_d__change_ou_de_remboursement___no_l",
+      "topic_label": "Re: Délai d’échange ou de remboursement - Noël",
+      "situation": "Re: Délai d’échange ou de remboursement - Noël",
+      "response_template": "Bonjour Delphine,\n\nPas besoin de sortir le mètre ruban en douce ! Avec ses derbies Bobbies en 44, on part sur du 44 sans prendre de risque. Si ça ne va pas à l'essayage, on fait l'échange rapidement.\n\nBonne commande et belles fêtes !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "votre_commande_max_sauveur___information_importante",
       "topic_label": "Votre commande Max Sauveur — information importante",
       "situation": "Votre commande Max Sauveur — information importante",
