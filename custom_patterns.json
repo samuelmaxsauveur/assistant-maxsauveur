@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__13364_confirm_e",
+      "topic_label": "Re: Commande #13364 confirmée",
+      "situation": "Re: Commande #13364 confirmée",
+      "response_template": "Bonjour Frédéric,\n\nVotre commande #13364 (Wico Cuir Grainé Noir, 42) est bien enregistrée et le paiement est confirmé. L'expédition est prévue dans les prochaines semaines, et vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nBonne journée !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande_non_re_u",
       "topic_label": "Commande non reçu",
       "situation": "Commande non reçu",
