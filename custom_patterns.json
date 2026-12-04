@@ -2,6 +2,22 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "probl_me_de_code_promo",
+      "topic_label": "Problème de code promo",
+      "situation": "Problème de code promo",
+      "response_template": "Bonjour Edouard,\n\nEssayez de ressaisir le code WHEEL15SIDFLL directement dans le champ « Code de réduction » au moment du paiement (étape du récapitulatif de commande, juste avant de valider). Le champ se trouve en dessous du résumé de votre panier.\n\nN'hésitez pas à revenir vers nous si le problème persiste.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande_14126",
+      "topic_label": "Commande 14126",
+      "situation": "Commande 14126",
+      "response_template": "Bonjour Mickaël,\n\nMerci pour votre retour.\n\nL'offre Black Friday lie les cadeaux à la paire de boots : il n'est pas possible de retourner les chaussures seules en conservant la ceinture. Si vous souhaitez un remboursement, l'ensemble du colis devra nous revenir (boots, ceinture, cirage, embauchoirs).\n\nEn revanche, si les boots ne conviennent qu'en pointure, voici ce que l'on peut faire : nous vous envoyons un avoir de 289 € correspondant au prix des boots, valable sur toute la collection, et vous conservez tout le reste. Cela vous permet de commander une autre pointure ou un autre modèle au moment qui vous convient.\n\nDites-moi ce que vous préférez et on s'organise.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__fwd__commande__13378_confirm_e",
       "topic_label": "Re: Fwd: Commande #13378 confirmée",
       "situation": "Re: Fwd: Commande #13378 confirmée",
