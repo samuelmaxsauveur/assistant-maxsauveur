@@ -2,6 +2,22 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande_non_re_u",
+      "topic_label": "Commande non reçu",
+      "situation": "Commande non reçu",
+      "response_template": "Bonjour Reynald,\n\nVotre ceinture Jesse Croco Noir a bien été expédiée le 26 novembre vers votre point relais Kiosque Gambetta Clémenceau à Bordeaux.\n\nVous pouvez suivre votre colis ici : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR743092476TS\n\nLa livraison était estimée entre le 28 et le 30 novembre, donc n'hésitez pas à passer au point relais si vous ne l'avez pas encore récupéré.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "une_commande__14144_a__t__livr_e",
+      "topic_label": "Une commande #14144 a été livrée",
+      "situation": "Une commande #14144 a été livrée",
+      "response_template": "Bonjour,\n\nJ'ai bien examiné vos photos.\n\nConcernant le lait nettoyant, la bague de sécurité est effectivement rompue, ce qui n'est pas normal. Au titre des articles L. 217-8 et L. 217-9 du Code de la consommation, la garantie légale prévoit en premier lieu le remplacement du produit concerné. Pour régler cela simplement et nous excuser de ce désagrément, je vous laisse le choix : soit nous vous remboursons immédiatement le flacon (ou nous vous en renvoyons un neuf à nos frais) et vous conservez celui reçu, soit nous prenons en charge le retour de ce seul flacon pour son remplacement ou son remboursement.\n\nPour les embauchoirs, le produit est parfaitement conforme au sens de l'article L. 217-5. Les marques sombres sur le bois et le carton ne sont pas des salissures : le cèdre rouge brut non verni libère naturellement ses huiles essentielles, c'est précisément ce qui absorbe l'humidité dans vos chaussures et laisse fréquemment des taches au contact du carton. Quant au carton intérieur déchiré, il s'agit d'un emballage de protection secondaire qui peut être fragilisé pendant le transport ou lors de l'ouverture, sans aucune incidence sur la qualité ou l'usage des embauchoirs.\n\nLes Blucher sont eux aussi totalement conformes. La légère marque visible sur le côté du cuir est une trace superficielle de frottement qui disparaît en quelques secondes d'un coup de brosse ou de chiffon doux. La démarcation sur la semelle correspond au raccord de la trépointe, une étape technique obligatoire sur un montage artisanal.\n\nJuridiquement, un problème isolé sur un flacon d'entretien ne remet pas en cause la conformité des autres articles de la commande, et les conditions de résolution de la vente prévues à l'article L. 217-14 ne sont pas réunies. Nous ne pouvons donc pas fournir d'étiquette de retour prépayée pour l'ensemble de la commande.\n\nSi vous souhaitez malgré tout retourner les chaussures et les embauchoirs, vous pouvez bien sûr exercer votre droit de rétractation conformément aux articles L. 221-18 et L. 221-23 du Code de la consommation. Selon nos conditions générales de vente, les frais de retour restent à votre charge et le remboursement intervient dès réception et contrôle d'articles strictement neufs et non portés.\n\nMerci de m'indiquer l'option que vous retenez pour le lait nettoyant ainsi que votre décision pour le reste de la commande.\n\nÀ vous,\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "recherche_de_pointure",
       "topic_label": "recherche de pointure",
       "situation": "recherche de pointure",
@@ -2934,14 +2950,6 @@
       "topic_label": "Re: Re: Commande #13410 / DECK Marron t 43",
       "situation": "Re: Re: Commande #13410 / DECK Marron t 43",
       "response_template": "Bonjour Xavier,\n\nMerci pour la confirmation. Nous attendons le retour de notre logistique dès réception de la paire, et revenons vers vous dès que la vérification est effectuée.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "commande_non_re_u",
-      "topic_label": "Commande non reçu",
-      "situation": "Commande non reçu",
-      "response_template": "Bonjour Nathan,\n\nVotre commande #13700 contient deux ceintures en précommande, la Gigi Cuir Marron et la Morricone Western Noir. La livraison est prévue pour mi-décembre 2026, comme indiqué sur les fiches produit au moment de votre achat.\n\nDès que votre colis est pris en charge par le transporteur, vous recevrez automatiquement un email avec votre lien de suivi.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
