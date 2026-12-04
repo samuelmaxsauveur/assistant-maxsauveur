@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__une_commande__14189_est_en_transit",
+      "topic_label": "Re: Une commande #14189 est en transit",
+      "situation": "Re: Une commande #14189 est en transit",
+      "response_template": "Bonjour Carole,\n\nNous voyons que vous avez passé une seconde commande (#14201) pour la Jesse Croco Noir en taille 90, qui n'est pas encore expédiée.\n\nLa ceinture en taille 70 (#14189) est déjà en route vers votre point relais, avec une livraison estimée entre le 5 et le 7 décembre. Réceptionnez-la, puis retournez-la via notre bon de retour disponible ici : https://maxsauveur.com/pages/livraison-et-retour (motif : « remboursement »). Dès réception et contrôle, nous remboursons les 178,75 € sur votre Mastercard.\n\nLa commande en taille 90 suivra son cours normalement.\n\nBonne journée !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_04_13_50_46",
       "topic_label": "Form name Form submitted 2026-12-04 13:50:46",
       "situation": "Form name Form submitted 2026-12-04 13:50:46",
