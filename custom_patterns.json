@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_04_13_50_46",
+      "topic_label": "Form name Form submitted 2026-12-04 13:50:46",
+      "situation": "Form name Form submitted 2026-12-04 13:50:46",
+      "response_template": "Bonjour Julien,\n\nLa Cody est actuellement en rupture complète sur toutes les tailles, et aucun réassort n'est prévu pour le moment.\n\nPour un modèle au profil similaire, les Wood Derby que vous avez déjà sont dans cet esprit. Si vous cherchez quelque chose de différent ou avec un peu plus de caractère montagne, n'hésitez pas à me décrire ce que vous avez en tête, je verrai ce qu'on peut avoir de proche dans la collection.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__13364_confirm_e",
       "topic_label": "Re: Commande #13364 confirmée",
       "situation": "Re: Commande #13364 confirmée",
