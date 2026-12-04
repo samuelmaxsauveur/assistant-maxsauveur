@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__recherche_de_pointure",
+      "topic_label": "RE: recherche de pointure",
+      "situation": "RE: recherche de pointure",
+      "response_template": "Bonjour,\n\nLa logique est la suivante : sur un mocassin, les chaussures en cuir taillent différemment des chaussures de ville classiques, et encore plus des sneakers. Votre 43 habituel en chaussure de ville nous place effectivement plus bas sur notre guide, avec le chaussant spécifique de ce modèle.\n\nCela dit, je ne peux pas vous garantir que le 41 sera parfait sans que vous l'ayez essayé, c'est toujours une part d'ajustement individuel selon le pied.\n\nSur le stock : le Moc Jagger cuir noir est épuisé dans les tailles disponibles. Il reste en revanche le Moc Jagger Pony Marron en 41 (2 paires en stock), si ce coloris vous convient.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__une_commande__14189_est_en_transit",
       "topic_label": "Re: Une commande #14189 est en transit",
       "situation": "Re: Une commande #14189 est en transit",
