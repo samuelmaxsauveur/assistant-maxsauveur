@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__fwd__commande__13378_confirm_e",
+      "topic_label": "Re: Fwd: Commande #13378 confirmée",
+      "situation": "Re: Fwd: Commande #13378 confirmée",
+      "response_template": "Bonjour Gilles,\n\nAucun harcèlement de votre part, ne vous inquiétez pas !\n\nVos Wico partent dans les tout prochains jours. Vous recevrez automatiquement votre lien de suivi dès l'expédition, et la livraison en Suisse sera largement assurée avant le 18 décembre.\n\nEt pour la fourrure léopard par -2°, on fait ce qu'on peut 😄\n\nBonne journée,\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__recherche_de_pointure",
       "topic_label": "RE: recherche de pointure",
       "situation": "RE: recherche de pointure",
