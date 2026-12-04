@@ -2,6 +2,30 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "recherche_de_pointure",
+      "topic_label": "recherche de pointure",
+      "situation": "recherche de pointure",
+      "response_template": "Bonjour,\n\nAvec 27,5 cm, notre guide vous place en **42**. Le Moc Jagger chausse légèrement grand, je vous recommande donc le **41**.\n\nLe 41 est disponible. Vous pouvez commander directement.\n\nUne petite précision sur le mocassin : sans lacets, il serre un peu au cou-de-pied au premier port, c'est tout à fait normal. Le cuir et la semelle en liège se moulent progressivement au pied après quelques sorties.\n\nBonne commande !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "_14134_et__14135",
+      "topic_label": "#14134 et #14135",
+      "situation": "#14134 et #14135",
+      "response_template": "Bonjour Jordan,\n\nVotre commande #14135 sera expédiée la semaine prochaine. Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur, et la livraison est prévue entre le 11 et le 15 décembre.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "retour_commande__14116",
+      "topic_label": "Retour commande #14116",
+      "situation": "Retour commande #14116",
+      "response_template": "Bonjour Florian,\n\nLa situation est claire et voici ce que ça donne concrètement avec l'offre Black Friday.\n\n**Le 41 est malheureusement épuisé**, tout comme le 41,5. Les seules pointures disponibles en Springsteen Marron sont le 42 (que vous avez) et le 43.\n\nPour ce qui est du retour partiel (boots + embauchoirs), voici les règles de l'offre Black Friday :\n\nLes 3 cadeaux (ceinture Jesse, embauchoirs, carte cadeau 50 €) sont liés à l'achat des boots. Si vous retournez les boots pour un **remboursement**, les cadeaux doivent revenir avec la paire dans leur état d'origine. La ceinture Jesse (169 €) et les embauchoirs (29 €) non retournés seraient déduits du remboursement, et la carte cadeau de 50 € serait désactivée (ou ses 50 € déduits si elle a déjà été utilisée).\n\nEn revanche, si vous optez pour un **avoir**, vous conservez vos 3 cadeaux.\n\nVoici ce que je vous propose : nous vous envoyons un avoir de **445 €** (prix de la paire 410 € + 35 € offerts par la maison), la livraison de votre nouvelle commande est offerte, et vous gardez la ceinture Jesse, les embauchoirs et votre carte cadeau de 50 €. Vous pouvez utiliser cet avoir sur n'importe quel modèle de la collection.\n\nSi vous préférez malgré tout le remboursement des boots uniquement, en gardant la ceinture : il faudra alors déduire le prix de la Jesse (169 €) du remboursement, soit **241 €** remboursés (410 € - 169 €). Les embauchoirs et la carte cadeau devraient dans ce cas revenir avec les boots, sinon leurs valeurs (29 € et 50 €) seraient également déduites.\n\nDites-moi l'option qui vous convient et je m'occupe de la suite.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_04_00_03_06",
       "topic_label": "Form name Form submitted 2026-12-04 00:03:06",
       "situation": "Form name Form submitted 2026-12-04 00:03:06",
