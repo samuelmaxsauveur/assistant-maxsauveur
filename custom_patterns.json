@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_04_00_03_06",
+      "topic_label": "Form name Form submitted 2026-12-04 00:03:06",
+      "situation": "Form name Form submitted 2026-12-04 00:03:06",
+      "response_template": "Bonjour Axel,\n\nMerci pour votre message.\n\nAvant de traiter votre dossier, nous avons besoin de quelques photos pour confirmer l'erreur :\n\n- La boîte de la paire reçue, avec l'étiquette de pointure bien visible\n- L'intérieur de la chaussure, avec la pointure marquée (sous la languette ou sur le côté)\n- Des photos de l'état général de la chaussure\n\nDès réception, nous revenons vers vous rapidement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "r_clamation___commande_n__13967",
       "topic_label": "Réclamation : commande n° 13967",
       "situation": "Réclamation : commande n° 13967",
