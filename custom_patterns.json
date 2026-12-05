@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande_14126",
+      "topic_label": "Re: Commande 14126",
+      "situation": "Re: Commande 14126",
+      "response_template": "Bonjour Mickaël,\n\nPas de problème, nous prenons note de votre choix.\n\nPour ce retour, tout doit revenir : les boots, la ceinture Jesse, les embauchoirs et le cirage. La carte cadeau de 50 € sera désactivée (ou ses 50 € déduits du remboursement si elle a déjà été utilisée).\n\nLes frais de retour restent à votre charge conformément à nos CGV. Nous ne fournissons pas d'étiquette prépayée dans ce cas.\n\nVoici la procédure :\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « remboursement »)\n2. Glissez-le dans le colis avec l'ensemble des articles\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous procéderons au remboursement sur votre Visa se terminant par 3116.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__conseils",
       "topic_label": "Re: Conseils",
       "situation": "Re: Conseils",
