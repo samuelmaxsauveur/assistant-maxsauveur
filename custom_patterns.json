@@ -2,6 +2,46 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_05_12_04_34",
+      "topic_label": "Form name Form submitted 2026-12-05 12:04:34",
+      "situation": "Form name Form submitted 2026-12-05 12:04:34",
+      "response_template": "Bonjour,\n\nPour vous orienter vers la bonne taille, pourriez-vous mesurer votre pied nu, talon contre un mur, et me donner la longueur en centimètres ?\n\nDites-moi aussi quel modèle vous intéresse, et je vous donne une recommandation précise.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande_non_re_u",
+      "topic_label": "Commande non reçu",
+      "situation": "Commande non reçu",
+      "response_template": "Bonjour Reynald,\n\nLe colis est effectivement bloqué en transit depuis plusieurs jours. Nous ouvrons une enquête auprès de Chronopost de notre côté, et nous vous invitons à faire de même en les contactant au 09 69 391 391 (du lundi au samedi de 8h à 20h), avec votre numéro de suivi XR743092476TS.\n\nNous revenons vers vous dès que nous avons des éléments.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_04_18_14_45",
+      "topic_label": "Form name Form submitted 2026-12-04 18:14:45",
+      "situation": "Form name Form submitted 2026-12-04 18:14:45",
+      "response_template": "Bonjour Camille,\n\nLe Cody Derby Montagne en cuir gras marron est actuellement en rupture sur toutes les tailles. D'après nos informations, ce modèle est en fin de série et aucun réassort n'est prévu pour le moment.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "re___re__re__commande__13364_confirm_e",
+      "topic_label": "Re : Re: Re: Commande #13364 confirmée",
+      "situation": "Re : Re: Re: Commande #13364 confirmée",
+      "response_template": "Bonsoir Frédéric,\n\nBon courage avec les tongs ! La bonne nouvelle, c'est que votre Wico part la semaine prochaine, vous devriez être largement dans les temps pour Noël.\n\nBon week-end !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "re__chaussures_qui_se_d_t_riorent_anormalement",
+      "topic_label": "Re: Chaussures qui se détériorent anormalement",
+      "situation": "Re: Chaussures qui se détériorent anormalement",
+      "response_template": "Bonjour Aymeric,\n\nNous n'avons plus de boutique physique, la vente est entièrement en ligne. Le retour se fait uniquement par La Poste.\n\nVoici la procédure :\n\n1. Téléchargez et remplissez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « défaut fabrication »)\n2. Glissez le bon dans le colis\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nNous vous transmettrons une étiquette de retour prépayée dans un prochain email.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "probl_me_de_code_promo",
       "topic_label": "Problème de code promo",
       "situation": "Problème de code promo",
@@ -56,14 +96,6 @@
       "response_template": "Bonjour Frédéric,\n\nVotre commande #13364 (Wico Cuir Grainé Noir, 42) est bien enregistrée et le paiement est confirmé. L'expédition est prévue dans les prochaines semaines, et vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nBonne journée !\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "commande_non_re_u",
-      "topic_label": "Commande non reçu",
-      "situation": "Commande non reçu",
-      "response_template": "Bonjour Reynald,\n\nVotre ceinture Jesse Croco Noir a bien été expédiée le 26 novembre vers votre point relais Kiosque Gambetta Clémenceau à Bordeaux.\n\nVous pouvez suivre votre colis ici : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR743092476TS\n\nLa livraison était estimée entre le 28 et le 30 novembre, donc n'hésitez pas à passer au point relais si vous ne l'avez pas encore récupéré.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "une_commande__14144_a__t__livr_e",
@@ -214,14 +246,6 @@
       "topic_label": "Re: Fwd: Une commande #14097 a été livrée",
       "situation": "Re: Fwd: Une commande #14097 a été livrée",
       "response_template": "Bonjour Franck,\n\nMerci, nous traitons votre retour dès réception.\n\nSur la pointure : la différence entre le 42 et le 42,5 est vraiment très faible, et si le 41 vous serrait, le 42 vous conviendra bien. D'ailleurs, sur un mocassin, être légèrement ajusté est conseillé : le cuir et la semelle en liège évoluent beaucoup avec le port, au point que certains clients finissent par ajouter une semelle d'ajustement quelques mois plus tard tellement ça s'est assoupli. Le 42 est donc tout à fait le bon choix.\n\nDès réception et contrôle de votre paire, vous recevrez un avoir pour commander le Paul Cuir Noir en 42.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__chaussures_qui_se_d_t_riorent_anormalement",
-      "topic_label": "Re: Chaussures qui se détériorent anormalement",
-      "situation": "Re: Chaussures qui se détériorent anormalement",
-      "response_template": "Bonjour Aymeric,\n\nMerci pour votre réponse. Dans ce cas, nous souhaitons examiner la paire de plus près, car ce type d'altération ne nous est pas familier et seul notre atelier peut nous dire de quoi il s'agit.\n\nNous prenons en charge le retour pour que la paire puisse être inspectée. Mais je préfère être transparent avec vous : nous ne pouvons pas vous garantir à ce stade une réparation, un échange ou un remboursement. Tout dépendra de ce que l'atelier constate sur le cuir. Si quelque chose peut être fait, nous le ferons avec grand plaisir.\n\nDites-moi si cela vous convient, et je vous transmets la procédure de retour.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
