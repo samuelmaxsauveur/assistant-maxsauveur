@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__fw__commande__13970_annule_et_remplace",
+      "topic_label": "Re: Re: Re: Fw: Commande #13970 Annule et remplace",
+      "situation": "Re: Re: Re: Fw: Commande #13970 Annule et remplace",
+      "response_template": "Bonjour Jean-Baptiste,\n\nNous ne pouvons pas prendre en charge les frais de retour dans ce cas. L'échange de pointure génère deux expéditions pour une seule vente, ce qui représente déjà un coût pour nous. Les frais de retour restent donc à votre charge, comme pour tout retour standard.\n\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__probl_me_de_code_promo",
       "topic_label": "Re: Problème de code promo",
       "situation": "Re: Problème de code promo",
