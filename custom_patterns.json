@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__conseils",
+      "topic_label": "Re: Conseils",
+      "situation": "Re: Conseils",
+      "response_template": "Bonjour Valentin,\n\nLe Paul cuir lisse marron en 44 sera de retour dans les 10 prochains jours.\n\nBonne journée !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__fw__commande__13970_annule_et_remplace",
       "topic_label": "Re: Re: Fw: Commande #13970 Annule et remplace",
       "situation": "Re: Re: Fw: Commande #13970 Annule et remplace",
