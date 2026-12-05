@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__une_commande__14112_est_en_transit",
+      "topic_label": "RE: Une commande #14112 est en transit",
+      "situation": "RE: Une commande #14112 est en transit",
+      "response_template": "Bonjour Baptiste,\n\nNous allons tenter de joindre Chronopost pour voir si un réacheminement est possible, mais honnêtement les chances sont limitées une fois le colis déposé en point relais.\n\nLe plus probable est que le colis revienne à notre entrepôt une fois le délai de mise à disposition expiré. Dès que c'est le cas, nous vous recontactons pour choisir ensemble un nouveau point relais Chronopost plus proche de chez vous.\n\nNous revenons vers vous dès que nous avons du nouveau.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande_14126",
       "topic_label": "Re: Commande 14126",
       "situation": "Re: Commande 14126",
