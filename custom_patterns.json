@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_05_00_55_15",
+      "topic_label": "Form name Form submitted 2026-12-05 00:55:15",
+      "situation": "Form name Form submitted 2026-12-05 00:55:15",
+      "response_template": "Bonjour Sarah,\n\nLe retour a bien été réceptionné dans notre entrepôt. Aucun remboursement n'a encore été déclenché à ce stade.\n\nComptez jusqu'à 14 jours ouvrables à compter de la réception pour le traitement. Le remboursement sera effectué sur la Visa utilisée lors de la commande, et il peut ensuite prendre quelques jours ouvrés supplémentaires selon votre banque.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__une_commande__14112_est_en_transit",
       "topic_label": "RE: Une commande #14112 est en transit",
       "situation": "RE: Une commande #14112 est en transit",
