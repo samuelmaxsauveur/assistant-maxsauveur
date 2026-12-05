@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_05_12_04_34",
+      "topic_label": "Re: Form name Form submitted 2026-12-05 12:04:34",
+      "situation": "Re: Form name Form submitted 2026-12-05 12:04:34",
+      "response_template": "Bonjour Thierry,\n\nPour vous guider vers la bonne taille de ceinture, pourriez-vous me préciser votre tour de taille en centimètres ? Et si vous avez un modèle en tête, dites-le moi aussi.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__fw__commande__13970_annule_et_remplace",
       "topic_label": "Re: Re: Re: Fw: Commande #13970 Annule et remplace",
       "situation": "Re: Re: Re: Fw: Commande #13970 Annule et remplace",
