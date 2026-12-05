@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__probl_me_de_code_promo",
+      "topic_label": "Re: Problème de code promo",
+      "situation": "Re: Problème de code promo",
+      "response_template": "Bonjour Édouard,\n\nLe code WHEEL15SIDFLL correspond bien à une réduction de 15 €, et non 15 %. C'est ce qu'il a toujours été, et le montant déduit au moment du paiement est donc correct.\n\nN'hésitez pas si vous avez d'autres questions.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_05_00_55_15",
       "topic_label": "Form name Form submitted 2026-12-05 00:55:15",
       "situation": "Form name Form submitted 2026-12-05 00:55:15",
