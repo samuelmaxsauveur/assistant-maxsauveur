@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__fw__commande__13970_annule_et_remplace",
+      "topic_label": "Re: Re: Fw: Commande #13970 Annule et remplace",
+      "situation": "Re: Re: Fw: Commande #13970 Annule et remplace",
+      "response_template": "Bonjour Jean-Baptiste,\n\nPas de problème, on s'organise comme suit :\n\n1. Renvoyez-nous le Wayne en 40 via le bon de retour disponible ici : https://maxsauveur.com/pages/livraison-et-retour (motif : « avoir »), dans la boîte d'origine, à :\nSSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\n2. Dès réception et contrôle, nous réactivons votre avoir de 410 € (code 9VY6WCCCNU7K) pour que vous puissiez commander le Wayne Bordeaux en 41 directement sur le site.\n\n3. Lors de cette nouvelle commande, vous avancerez les frais de livraison. Dès que la commande est passée, envoyez-nous simplement la confirmation et nous vous remboursons ces frais de port.\n\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
