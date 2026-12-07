@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande",
+      "topic_label": "Commande",
+      "situation": "Commande",
+      "response_template": "Bonjour Elizabeth,\n\nLa commande #14221 a déjà été annulée. Seule la #14222 reste active et sera expédiée normalement.\n\nJe reste disponible si besoin.\n\nCordialement\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 4
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_06_15_15_51",
       "topic_label": "Form name Form submitted 2026-12-06 15:15:51",
       "situation": "Form name Form submitted 2026-12-06 15:15:51",
@@ -3240,14 +3248,6 @@
       "response_template": "Bonjour Thuy An,\n\nVotre commande #13461 (Dakota Cuir Noir en 42 et ceinture Jamie) est bien enregistrée. La Dakota sera expédiée la semaine prochaine. Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "commande",
-      "topic_label": "Commande",
-      "situation": "Commande",
-      "response_template": "Bonjour Agnès,\n\nRavi que les mocassins plaisent à votre fils !\n\nNous n'avons pas de code livraison offerte en ce moment. Les frais de port sont affichés directement au moment de la commande selon l'option choisie.\n\nSi vous avez des questions sur les Chelsea Boots avant de vous lancer (taille, modèle), n'hésitez pas.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 3
     },
     {
       "topic": "re__re__re__form_name_form_submitted_2026_11_05_14_46_28",
