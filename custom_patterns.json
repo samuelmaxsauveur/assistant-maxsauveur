@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__max_sauveur___service_client",
+      "topic_label": "Re: Re: Re: Max Sauveur — Service Client",
+      "situation": "Re: Re: Re: Max Sauveur — Service Client",
+      "response_template": "Bonjour Idriss,\n\nLors de votre dernière commande vous aviez pris le 40 sur ce modèle. Si celui-ci était un peu ajusté, je vous recommande le **41**, qui est bien disponible.\n\nLe Moc Jagger chausse légèrement grand, donc si votre 40 vous allait juste, une pointure supérieure pourrait convenir.\n\nBonne commande !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_05_12_04_34",
       "topic_label": "Re: Form name Form submitted 2026-12-05 12:04:34",
       "situation": "Re: Form name Form submitted 2026-12-05 12:04:34",
@@ -5310,14 +5318,6 @@
       "topic_label": "Commande #13410 / DECK Marron t 43",
       "situation": "Commande #13410 / DECK Marron t 43",
       "response_template": "Bonjour Xavier,\n\nMalheureusement, les commandes en précommande ne sont pas annulables à ce stade. Il vous faudra réceptionner la paire à la livraison, puis nous la retourner pour obtenir votre remboursement.\n\nVoici comment procéder dès réception du colis :\n\n1. Téléchargez et complétez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (indiquez le motif : « remboursement »)\n2. Emballez soigneusement la paire dans sa boîte d'origine avec le bon à l'intérieur\n3. Expédiez à notre adresse logistique :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, le remboursement de 335,00 € sera émis sur votre moyen de paiement d'origine sous 3 à 5 jours ouvrés.\n\nCordialement,\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__re__re__max_sauveur___service_client",
-      "topic_label": "Re: Re: Re: Max Sauveur — Service Client",
-      "situation": "Re: Re: Re: Max Sauveur — Service Client",
-      "response_template": "Bonjour Benjamin,\n\nRavi que la réparation soit à la hauteur !\n\nNous avons bien noté la housse manquante et nous allons vérifier auprès de l'atelier dans les meilleurs délais. Dès qu'elle est retrouvée, nous vous la renvoyons directement au 119 Boulevard Ney, 75018 Paris.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
