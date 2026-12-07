@@ -93,15 +93,33 @@ def _find_order(token, ref):
 
 
 def _pickup_id(token, expeditor_id):
-    """The pickup address the template's label was issued from (SSL)."""
+    """The pickup address the template's label was issued from (SSL): the active
+    one of its expeditor, the most recent if there are several. Wing removed the
+    isLastVersion field in December 2026, which broke every repair label."""
     data = _gql("""
-    { organizationPickups(input: { limit: 50 }) { id organizationExpeditorId deactivatedAt isLastVersion } }
+    { organizationPickups(input: { limit: 50 }) { id organizationExpeditorId deactivatedAt createdAt } }
     """, token=token)
-    pickups = (data.get('data') or {}).get('organizationPickups') or []
-    for p in pickups:
-        if p['organizationExpeditorId'] == expeditor_id and not p['deactivatedAt'] and p['isLastVersion']:
-            return p['id']
-    raise Exception("Adresse d'enlèvement SSL introuvable sur le compte Wing réparation")
+    if 'errors' in data:
+        raise Exception(f"Adresses d'enlèvement Wing illisibles : {data['errors']}")
+    pickups = [p for p in (data.get('data') or {}).get('organizationPickups') or []
+               if p['organizationExpeditorId'] == expeditor_id and not p['deactivatedAt']]
+    if not pickups:
+        raise Exception("Adresse d'enlèvement SSL introuvable sur le compte Wing réparation")
+    return max(pickups, key=lambda p: p.get('createdAt') or '')['id']
+
+
+def _unlabelled_order(order_number, token, suffixes):
+    """A repair order already created for this number but left without a label
+    (a failed attempt): it is reused instead of creating one more."""
+    number = str(order_number).strip().lstrip('#')
+    for suffix in suffixes:
+        order = _find_order(token, f"#{number}{suffix}")
+        if not order:
+            return None
+        fos = order.get('fulfillmentOrders') or []
+        if order.get('status') == 'CREATED' and fos and not fos[0].get('parcels'):
+            return order
+    return None
 
 
 def next_free_ref(order_number, token=None, suffixes=REF_SUFFIXES):
@@ -150,6 +168,20 @@ def create_repair_label(order_number, weight_kg=None, designation=None, suffixes
     template = _find_order(token, TEMPLATE_REF)
     if not template:
         raise Exception(f"Commande modèle {TEMPLATE_REF} introuvable sur le compte Wing réparation")
+    service = template['fulfillmentOrders'][0]['service']
+    expeditor_id = template['fulfillmentOrders'][0]['parcels'][0]['organizationExpeditorId']
+    # Checked before anything is created in Wing: a failure leaves no empty order behind.
+    pickup_id = _pickup_id(token, expeditor_id)
+
+    leftover = _unlabelled_order(order_number, token, suffixes)
+    if leftover and weight_kg is not None and any(
+            abs(float(op['product']['weight'] or 0) - float(weight_kg)) > 0.01 for op in leftover['orderProducts']):
+        leftover = None   # another parcel weight: a new order, not the old one
+    if leftover:
+        ref, order = leftover['ref'], leftover
+        fo_id = leftover['fulfillmentOrders'][0]['id']
+        print(f"[WingRepair] Reusing {ref}, created earlier without a label")
+        return _label(token, ref, order['id'], fo_id, pickup_id)
 
     ref = next_free_ref(order_number, token, suffixes)
 
@@ -165,9 +197,6 @@ def create_repair_label(order_number, weight_kg=None, designation=None, suffixes
             "quantity": op['quantity'],
             "weight": weight_kg if weight_kg is not None else p['weight'],
         })
-    service = template['fulfillmentOrders'][0]['service']
-    expeditor_id = template['fulfillmentOrders'][0]['parcels'][0]['organizationExpeditorId']
-
     created = _gql("""
     mutation($input: OrderToCreateInput!) {
       createOrder(input: $input) { id ref fulfillmentOrders { id } }
@@ -183,15 +212,18 @@ def create_repair_label(order_number, weight_kg=None, designation=None, suffixes
     order = created['data']['createOrder']
     fo_id = order['fulfillmentOrders'][0]['id']
     print(f"[WingRepair] Order {ref} created ({order['id']})")
+    return _label(token, ref, order['id'], fo_id, pickup_id)
 
+
+def _label(token, ref, order_id, fo_id, pickup_id):
+    """The billed Colissimo label of a repair order."""
     labelled = _gql("""
     mutation($input: CreateFulfillmentParcelInput!) {
       createFulfillmentParcel(input: $input) {
         id status parcels { trackingId labelURL trackingURL }
       }
     }
-    """, {"input": {"fulfillmentOrderId": fo_id,
-                    "organizationPickupId": _pickup_id(token, expeditor_id)}}, token)
+    """, {"input": {"fulfillmentOrderId": fo_id, "organizationPickupId": pickup_id}}, token)
     if 'errors' in labelled:
         # The order exists but has no label: Samuel can finish it by hand in Wing.
         raise Exception(f"Commande {ref} créée mais étiquette refusée : {labelled['errors']}")
@@ -200,7 +232,7 @@ def create_repair_label(order_number, weight_kg=None, designation=None, suffixes
 
     return {
         "ref": ref,
-        "order_id": order['id'],
+        "order_id": order_id,
         "tracking_id": parcel['trackingId'],
         "label_url": parcel['labelURL'],
         "tracking_url": parcel.get('trackingURL'),
