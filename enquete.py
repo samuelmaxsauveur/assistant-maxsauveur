@@ -155,6 +155,15 @@ def _catalog_items():
 
 
 ARTICLES = {"le", "la", "les", "l"}
+# Words of a product title that say nothing about its colour or leather.
+FILLER = {"en", "de", "du", "des", "d", "la", "le", "les", "l", "et", "a", "au", "aux", "un", "une",
+          "ceinture", "ceintures", "chaussure", "chaussures", "boots", "mocassin", "derby", "western"}
+
+
+def _stem(word):
+    """noire -> noir, marrons -> marron."""
+    word = word.rstrip("s")
+    return word[:-1] if word.endswith("e") and len(word) > 4 else word
 
 
 def _close(word, words):
@@ -174,18 +183,22 @@ def _mentioned_products(texts, limit=4):
     words = set(avoirs._norm(" ".join(texts)).split())
     if not words:
         return []
-    found = []
+    stems = {_stem(w) for w in words}
+    by_model = {}
     for p in _catalog_items():
         parts = p["title"].split(" - ")
         model = [w for w in avoirs._norm(parts[0]).split() if w not in ARTICLES]
         if not model or not all(_close(w, words) for w in model) or all(len(w) < 4 for w in model):
             continue
-        rest = set(avoirs._norm(parts[1] if len(parts) > 1 else "").split())
-        colour_hits = len(rest & words)
-        found.append((colour_hits, p["id"]))
-    found.sort(key=lambda x: -x[0])
-    best = found[0][0] if found else 0
-    return [pid for hits, pid in found if hits == best or best == 0][:limit]
+        rest = {_stem(w) for w in avoirs._norm(parts[1] if len(parts) > 1 else "").split() if w not in FILLER}
+        by_model.setdefault(" ".join(model), []).append((len(rest & stems), p["id"]))
+    # The best colour of EACH model named: « la Liam noire, ou peut-être la Jonny » keeps both
+    # (once, the Jonny's « en » made the Liam lose).
+    found = []
+    for items in by_model.values():
+        best = max(h for h, _ in items)
+        found += [pid for h, pid in items if h == best]
+    return found[:limit]
 
 
 OFFER_LABELS = {"bonus": "un avoir bonifié", "plain": "un avoir", "exchange": "un échange Mad Max gratuit",
@@ -372,18 +385,15 @@ def investigate(sender_email, customer_name="", orders=(), texts=()):
     wing_job = pool.submit(_wing_orders, list(numbers), sorted(names)) if numbers or names else None
 
     product_ids = []
+    # What the customer asks about now comes first: the stock list is capped.
+    try:
+        product_ids += _mentioned_products(texts[:3])
+    except Exception as e:
+        print(f"[Enquête] Products named in the email unavailable: {e}")
     for o in shopify + by_name:
         for l in o["lines"]:
             if l.get("product_id") and l.get("category") != "other" and l["product_id"] not in product_ids:
                 product_ids.append(l["product_id"])
-    try:
-        # The customer's email and, in the discussion, Samuel's own words: a customer
-        # wrote « LIANE » and Samuel answered « la Liam », which was never searched.
-        for pid in _mentioned_products(texts[:3]):
-            if pid not in product_ids:
-                product_ids.append(pid)
-    except Exception as e:
-        print(f"[Enquête] Products named in the email unavailable: {e}")
     stock_job = pool.submit(lambda: [_stock_line(p) for p in product_ids[:MAX_PRODUCTS + 3]])
 
     out = []
