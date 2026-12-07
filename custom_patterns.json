@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_06_15_15_51",
+      "topic_label": "Form name Form submitted 2026-12-06 15:15:51",
+      "situation": "Form name Form submitted 2026-12-06 15:15:51",
+      "response_template": "Bonjour Michel,\n\nVos Wico partent aujourd'hui ! Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nBonne réception,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__votre_commande_max_sauveur___information_importante",
       "topic_label": "Re: Votre commande Max Sauveur — information importante",
       "situation": "Re: Votre commande Max Sauveur — information importante",
