@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__13373_confirm_e",
+      "topic_label": "Re: Commande #13373 confirmée",
+      "situation": "Re: Commande #13373 confirmée",
+      "response_template": "Bonjour Bruno,\n\nVotre commande est bien en route ! Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
       "topic": "commande",
       "topic_label": "Commande",
       "situation": "Commande",
@@ -2048,14 +2056,6 @@
       "response_template": "Bonjour Flavie,\n\nVotre commande #13898 (Carter Ceinture Western Daim Marron Cognac) a bien été expédiée le 12 novembre. Voici votre lien de suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR731529928TS\n\nMalheureusement, le colis étant déjà en cours de livraison, il n'est plus possible de modifier le point relais de notre côté. Vous pouvez tenter de contacter directement Chronopost pour qu'ils interviennent, mais cela restera compliqué à ce stade de l'acheminement.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__commande__13373_confirm_e",
-      "topic_label": "Re: Commande #13373 confirmée",
-      "situation": "Re: Commande #13373 confirmée",
-      "response_template": "Bonjour Bruno,\n\nVotre paire est en cours de finalisation et l'expédition est prévue courant de la semaine prochaine. Vous recevrez automatiquement votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "re__re__re__commande__13863_confirm_e",
