@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_05_12_04_34",
+      "topic_label": "Re: Form name Form submitted 2026-12-05 12:04:34",
+      "situation": "Re: Form name Form submitted 2026-12-05 12:04:34",
+      "response_template": "Bonjour Thierry,\n\nLe Liam Ceinture Cuir Noir n'est disponible qu'en 85 au maximum (90, 95, 100 et 105 sont épuisées). Le 115 et le 120 ne sont pas proposés dans ce modèle.\n\nPour le Jonny, la plus grande taille disponible est le 100.\n\nSi votre tour de taille nécessite un 115 ou un 120, je vous invite à vérifier directement sur le site, le temps que je confirme avec notre équipe si ces tailles existent ou sont prévues.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_07_12_44_27",
       "topic_label": "Form name Form submitted 2026-12-07 12:44:27",
       "situation": "Form name Form submitted 2026-12-07 12:44:27",
@@ -144,14 +152,6 @@
       "response_template": "Bonjour [Prénom],\n\nMerci pour votre retour – on comprend tout à fait la situation.\n\n**AVANT DE RETOURNER : Une question importante sur la pointure**\n\nSur un mocassin notamment, une légère tension au cou-de-pied au premier essayage est souvent trompeur. Le cuir et la semelle en liège s'assouplissent avec le port et se moulent au pied après quelques sorties. Avant de retourner la paire, pouvez-vous me confirmer :\n- Avez-vous essayé la paire à l'intérieur pendant quelques minutes ?\n- Le problème persiste-t-il, ou était-ce juste la première impression ?\n- À quel endroit exactement trouvez-vous la paire trop grande ou trop serrée ? (en longueur, au cou-de-pied, au talon ?)\n- Comment se comportent vos orteils ? Touchez-vous sur le côté avec le gros orteil ?\n- Le talon « claque »-t-il à la marche (et pas seulement au test statique) ?\n\n**SUR LE FLOTTEMENT AU TALON**\n\nSur certains modèles comme le Powell qui chaussent légèrement grand, 5 à 10 mm de libre au talon sur votre pointure, c'est dans la fourchette attendue et normal. Avec un pied large, passer une taille en dessous résoudrait probablement le flottement en longueur, mais pourrait créer une gêne en largeur. L'écart de confort sera limité si le 43 chausse également légèrement grand.\n\n**MON AVIS**\n\nSi à la marche la sensation de flottement disparaît ou devient minime, restez en [TAILLE]. Une fine semelle de confort peut aussi réduire le jeu restant. Si au contraire le talon lève vraiment à la marche, l'autre pointure est à essayer en sachant qu'elle sera un peu plus ajustée en largeur.",
       "key_points": "Ton friendly et patient. CRITIQUE : poser diagnostic AVANT accepter retour — une tension au cou-de-pied et un flottement au talon au premier essayage peuvent être normaux selon le modèle. Flottement 5-10 mm au talon sur Powell = fourchette attendue, pas erreur. Évaluer si le problème persiste à la marche (différent du test statique). Ne jamais accepter d'échange sans cette analyse préalable.",
       "example_count": 125
-    },
-    {
-      "topic": "re__form_name_form_submitted_2026_12_05_12_04_34",
-      "topic_label": "Re: Form name Form submitted 2026-12-05 12:04:34",
-      "situation": "Re: Form name Form submitted 2026-12-05 12:04:34",
-      "response_template": "Bonjour Thierry,\n\nPour vous guider vers la bonne taille de ceinture, pourriez-vous me préciser votre tour de taille en centimètres ? Et si vous avez un modèle en tête, dites-le moi aussi.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
     },
     {
       "topic": "re__re__re__fw__commande__13970_annule_et_remplace",
