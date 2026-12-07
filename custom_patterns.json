@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re___14134_et__14135",
+      "topic_label": "Re: Re: #14134 et #14135",
+      "situation": "Re: Re: #14134 et #14135",
+      "response_template": "Bonjour Jordan,\n\nMalheureusement, les retours et échanges ne seront pas possibles au pop-up : les stocks sont dissociés et nous ne pouvons pas gérer les reprises sur place.\n\nPour renvoyer le Wayne 45, voici la procédure :\n\n1. Téléchargez le bon de retour sur maxsauveur.com/pages/livraison-et-retour (motif : « remboursement » ou « avoir » selon votre préférence)\n2. Glissez-le dans la boîte avec la paire\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous traitons votre dossier.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande__14132",
       "topic_label": "Commande #14132",
       "situation": "Commande #14132",
