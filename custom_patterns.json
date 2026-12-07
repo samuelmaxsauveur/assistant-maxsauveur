@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__re__re__re__semelles_deck_d_coll_es",
+      "topic_label": "Re: Re: Re: Re: Re: Re: Semelles Deck décollées",
+      "situation": "Re: Re: Re: Re: Re: Re: Semelles Deck décollées",
+      "response_template": "Bonjour Henri,\n\nVoici une nouvelle étiquette. Il faudra envoyer votre paire de chaussures dans les 72 heures, sinon elle va être désactivée.\nVoici la procédure :\n\n1. Imprimez l'étiquette de retour prépayée ci-dessous et collez-la sur le colis :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-07/LABEL-41273c3d-2e19-419f-855e-b49b67eed6a0-1796634403548-6A08444039037.pdf\n\n2. Téléchargez et complétez le bon de retour disponible ici : https://maxsauveur.com/pages/livraison-et-retour\nIndiquez comme motif : \"réparation\".\nNotez également votre référence de réparation : #6252_REPARATION\n\n3. Glissez le bon de retour à l'intérieur du colis et expédiez-le à :\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nComptez 6 à 8 semaines maximum entre la réception de votre paire et son retour chez vous. Si la réparation n'est pas possible, nous procéderons à un échange directement avec notre atelier.\n\nN'hésitez pas si vous avez la moindre question.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__commande__13373_confirm_e",
       "topic_label": "Re: Commande #13373 confirmée",
       "situation": "Re: Commande #13373 confirmée",
@@ -5702,14 +5710,6 @@
       "topic_label": "Précommande ceinture",
       "situation": "Précommande ceinture",
       "response_template": "Bonjour Léandre,\n\nVotre commande #13061 contient bien une ceinture à boucle personnalisable (Boucle Ivoire), passée début août. Il s'agit d'une précommande, comme indiqué sur la fiche produit au moment de l'achat. La livraison est estimée pour mi-octobre.\n\nDès que votre colis est pris en charge par le transporteur, vous recevrez automatiquement un email avec votre lien de suivi.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__re__re__re__re__re__semelles_deck_d_coll_es",
-      "topic_label": "Re: Re: Re: Re: Re: Re: Semelles Deck décollées",
-      "situation": "Re: Re: Re: Re: Re: Re: Semelles Deck décollées",
-      "response_template": "Bonjour Henri,\n\nL'étiquette que nous vous avions fournie n'est malheureusement plus valide. Elle a une durée de vie limitée à partir de sa génération, et il semble qu'elle ait expiré avant le dépôt. Nous ne sommes pas en mesure d'en générer une nouvelle.\n\nPour nous faire parvenir la paire, vous devrez l'expédier à vos frais à notre adresse logistique :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nPensez à glisser le bon de retour à l'intérieur du colis (disponible ici : https://maxsauveur.com/pages/livraison-et-retour) en indiquant comme motif « défaut fabrication ».\n\nDès réception, votre paire est prise en charge pour réparation.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
