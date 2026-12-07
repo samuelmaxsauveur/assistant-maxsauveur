@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re___14134_et__14135",
+      "topic_label": "Re: #14134 et #14135",
+      "situation": "Re: #14134 et #14135",
+      "response_template": "Bonjour Jordan,\n\nPas de problème, nous modifions le 45 en 44 sur votre Wico (#14135) dès maintenant.\n\nPetite question au passage : je remarque que vos deux commandes contiennent des modèles assez proches, la Wayne (déjà livrée) et la Wico. Souhaitez-vous garder les deux, ou envisagez-vous de n'en conserver qu'une ? Dites-nous simplement, et on adapte la suite en conséquence.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__re__re__re__semelles_deck_d_coll_es",
       "topic_label": "Re: Re: Re: Re: Re: Re: Semelles Deck décollées",
       "situation": "Re: Re: Re: Re: Re: Re: Semelles Deck décollées",
