@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande__14132",
+      "topic_label": "Commande #14132",
+      "situation": "Commande #14132",
+      "response_template": "Bonjour Paul,\n\nVotre commande #14132 part demain, et vous devriez recevoir votre colis entre le vendredi 11 et le mardi 15 décembre. La ceinture Jesse sera là bien avant les fêtes !\n\nVous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nBonne journée,\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re___14134_et__14135",
       "topic_label": "Re: #14134 et #14135",
       "situation": "Re: #14134 et #14135",
