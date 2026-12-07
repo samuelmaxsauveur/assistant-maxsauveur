@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__votre_commande_max_sauveur___information_importante",
+      "topic_label": "Re: Votre commande Max Sauveur — information importante",
+      "situation": "Re: Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Malory,\n\nLa commande a bien été mise à jour avec le 42,5. Vous recevrez automatiquement un email avec votre lien de suivi dès l'expédition, prévue pour demain. La livraison est estimée entre le 11 et le 15 décembre.\n\nSi la pointure ne vous convient pas à la réception, n'hésitez pas à nous écrire.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
       "topic": "conseil_pointure_et_r_assort___mod_le_chapman",
       "topic_label": "Conseil pointure et réassort – Modèle Chapman",
       "situation": "Conseil pointure et réassort – Modèle Chapman",
@@ -488,14 +496,6 @@
       "response_template": "Bonjour Jordan,\n\nNotre prestataire de paiement PayPlug a rencontré un problème technique qui a entraîné des débits en double sur certaines commandes, dont les vôtres. C'est une erreur de leur côté, et nous en sommes mécontents tout autant que vous.\n\nLes remboursements du trop-perçu seront visibles sur votre compte à partir du 3 décembre, vous n'avez rien à faire.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__votre_commande_max_sauveur___information_importante",
-      "topic_label": "Re: Votre commande Max Sauveur — information importante",
-      "situation": "Re: Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Oscar,\n\nVotre demande de remboursement est bien enregistrée. Le remboursement de 178,75 € a été effectué aujourd'hui sur votre moyen de paiement d'origine via Payplug. Comptez 3 à 5 jours ouvrés selon votre banque.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "re__commande__13351_confirm_e",
