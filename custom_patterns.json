@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__bottines_wayne_bordeaux",
+      "topic_label": "RE: Bottines wayne bordeaux",
+      "situation": "RE: Bottines wayne bordeaux",
+      "response_template": "Bonjour Matthieu,\n\nVotre paire a bien été réceptionnée dans notre entrepôt. Le dossier est en cours de traitement et le remboursement de 410 € sera effectué sur votre Payplug d'ici les prochains jours.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 5
+    },
+    {
       "topic": "re__re___14134_et__14135",
       "topic_label": "Re: Re: #14134 et #14135",
       "situation": "Re: Re: #14134 et #14135",
@@ -768,14 +776,6 @@
       "response_template": "Bonjour Victor,\n\nDe notre côté, nous n'avons pas plus d'informations que ce qu'affiche Chronopost sur le suivi. Voici le lien direct pour suivre votre colis en temps réel :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR730032788TS\n\nSi le statut « fin d'instance » persiste, nous vous conseillons de contacter directement Chronopost au 09 69 391 391 (service gratuit) avec votre numéro de suivi XR730032788TS, qui pourra vous donner la position exacte du colis.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__bottines_wayne_bordeaux",
-      "topic_label": "Re: Bottines wayne bordeaux",
-      "situation": "Re: Bottines wayne bordeaux",
-      "response_template": "Bonjour Matthieu,\n\nPas de problème. L'étiquette de retour prépayée que nous vous avons envoyée est toujours valable. Utilisez-la pour nous renvoyer la paire, en indiquant « remboursement » sur le bon de retour (disponible ici : https://maxsauveur.com/pages/livraison-et-retour).\n\nDès réception et contrôle de la paire, nous procéderons au remboursement de 410 € sur votre moyen de paiement d'origine.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 4
     },
     {
       "topic": "re__re__re__commande__13394",
