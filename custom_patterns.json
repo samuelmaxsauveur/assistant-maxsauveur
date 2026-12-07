@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "conseil_pointure_et_r_assort___mod_le_chapman",
+      "topic_label": "Conseil pointure et réassort – Modèle Chapman",
+      "situation": "Conseil pointure et réassort – Modèle Chapman",
+      "response_template": "Bonjour Toussaint,\n\nMerci pour cette description précise de la situation.\n\nSur le test du doigt derrière le talon : ce n'est pas vraiment le bon indicateur. En position statique, le pied ne se positionne pas de la même façon que lorsqu'on marche, et ce jeu peut être tout à fait normal.\n\nCe qui compte vraiment, c'est ce que vous ressentez en marchant. Pouvez-vous me dire :\n\n• Est-ce que la boot bouge ou claque à la marche ?\n• Est-ce que vous ressentez une gêne réelle en marchant ?\n\nPas besoin d'une longue sortie, quelques pas intérieur suffisent. Si la réponse est non aux deux questions, le 41 est tout à fait adapté, et une semelle d'ajustement permettrait de caler le pied un peu mieux si vous souhaitez affiner le maintien.\n\nConcernant le 40 et votre protubérance : c'est précisément ce type de particularité qui peut rendre une taille plus petite inconfortable, donc l'hésitation est légitime.\n\nSur le réassort et le pop-up : le 40 est actuellement épuisé et je ne peux pas vous promettre de réassort. Pour venir essayer le modèle Chapman, je ne voudrais pas vous faire déplacer car les stocks sont très limités sur ce modèle. En revanche, vous pouvez venir essayer n'importe quel autre modèle sans problème.\n\nDites-moi ce que vous ressentez à la marche et on fait le point ensemble.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__une_commande__14138_a__t__livr_e",
       "topic_label": "Re: Une commande #14138 a été livrée",
       "situation": "Re: Une commande #14138 a été livrée",
