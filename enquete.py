@@ -157,8 +157,20 @@ def _catalog_items():
 ARTICLES = {"le", "la", "les", "l"}
 
 
+def _close(word, words):
+    """The model's name as written, or with a customer's typo (« Jony », « Springsten »).
+    Only names of 5 letters or more: « Paule » must not become the Paul."""
+    if word in words:
+        return True
+    if len(word) < 5:
+        return False
+    import difflib
+    return any(len(w) >= 4 and difflib.SequenceMatcher(None, word, w).ratio() >= 0.85 for w in words)
+
+
 def _mentioned_products(texts, limit=4):
-    """Products named in the customer's own words (« ceinture Western modèle Carter ... noire »)."""
+    """Products named in the customer's own words (« ceinture Western modèle Carter ... noire »),
+    or in Samuel's instruction (« si la Liam est dans notre catalogue »)."""
     words = set(avoirs._norm(" ".join(texts)).split())
     if not words:
         return []
@@ -166,7 +178,7 @@ def _mentioned_products(texts, limit=4):
     for p in _catalog_items():
         parts = p["title"].split(" - ")
         model = [w for w in avoirs._norm(parts[0]).split() if w not in ARTICLES]
-        if not model or not all(w in words for w in model) or all(len(w) < 4 for w in model):
+        if not model or not all(_close(w, words) for w in model) or all(len(w) < 4 for w in model):
             continue
         rest = set(avoirs._norm(parts[1] if len(parts) > 1 else "").split())
         colour_hits = len(rest & words)
@@ -365,7 +377,9 @@ def investigate(sender_email, customer_name="", orders=(), texts=()):
             if l.get("product_id") and l.get("category") != "other" and l["product_id"] not in product_ids:
                 product_ids.append(l["product_id"])
     try:
-        for pid in _mentioned_products(texts[:2]):
+        # The customer's email and, in the discussion, Samuel's own words: a customer
+        # wrote « LIANE » and Samuel answered « la Liam », which was never searched.
+        for pid in _mentioned_products(texts[:3]):
             if pid not in product_ids:
                 product_ids.append(pid)
     except Exception as e:
@@ -422,6 +436,8 @@ def investigate(sender_email, customer_name="", orders=(), texts=()):
         if stock:
             out.append("Stock Shopify actuel par pointure ou taille (seule source pour dire qu'une taille est disponible ou épuisée) :\n"
                        + "\n".join("- " + s for s in stock))
+        out.append("Un produit cité qui n'apparaît pas dans ces recherches n'a simplement pas été retrouvé : ne jamais "
+                   "affirmer qu'il n'est pas au catalogue ni qu'il n'existe pas. Dire qu'il faut vérifier, ou demander à Samuel.")
     except Exception as e:
         print(f"[Enquête] Stock unreadable: {e}")
     try:
