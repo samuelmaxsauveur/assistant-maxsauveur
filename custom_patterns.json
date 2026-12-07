@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_07_12_44_27",
+      "topic_label": "Form name Form submitted 2026-12-07 12:44:27",
+      "situation": "Form name Form submitted 2026-12-07 12:44:27",
+      "response_template": "Bonjour Marion,\n\nMerci pour votre message. Votre colis a bien été expédié le 26 novembre (numéro de suivi : XR743087207TS) mais nous voyons également que la situation est bloquée.\n\nNous allons ouvrir une enquête auprès de Chronopost de notre côté et revenons vers vous dès que nous avons des informations concrètes.\n\nDe votre côté, nous vous conseillons de faire de même directement auprès de Chronopost, car cela peut parfois débloquer la situation ou vous donner des informations supplémentaires. Vous pouvez suivre votre colis et les contacter via ce lien : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR743087207TS\n\nNous revenons vers vous très rapidement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__max_sauveur___service_client",
       "topic_label": "Re: Re: Max Sauveur — Service Client",
       "situation": "Re: Re: Max Sauveur — Service Client",
