@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__fwd__re__re__une_commande__11763_est_en_transit",
+      "topic_label": "Re: Fwd: Re: Re: Une commande #11763 est en transit",
+      "situation": "Re: Fwd: Re: Re: Une commande #11763 est en transit",
+      "response_template": "Bonjour Adrien,\n\nMalheureusement, nous ne pouvons pas accepter ce retour. Le délai légal de 14 jours à compter de la réception est dépassé, et la paire a été portée, ce qui nous empêche de la remettre en vente à l'état neuf.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__max_sauveur___service_client",
       "topic_label": "Re: Re: Re: Max Sauveur — Service Client",
       "situation": "Re: Re: Re: Max Sauveur — Service Client",
