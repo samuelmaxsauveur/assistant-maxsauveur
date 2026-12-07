@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__une_commande__14138_a__t__livr_e",
+      "topic_label": "Re: Une commande #14138 a été livrée",
+      "situation": "Re: Une commande #14138 a été livrée",
+      "response_template": "Bonjour Adrian,\n\nRavi que la semelle Nike ait réglé le problème, même si on garde ça entre nous 😄\n\nPour les Brogues, avec votre mesure (27,7 cm + 0,2 cm) et votre pied large, je vous conseille le 44 également. Les Brogues chaussent légèrement grand, mais avec la largeur de pied que vous avez, c'est la bonne base. Et si à la réception ça vous semble un poil trop grand, on pourra faire l'échange en 43 sans souci.\n\nLe 44 est disponible en cuir grainé marron si c'est le coloris qui vous intéresse.\n\nBonne commande !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
@@ -32,14 +40,6 @@
       "response_template": "Bonjour [Prénom],\n\nMerci pour votre retour – on comprend tout à fait la situation.\n\n**AVANT DE RETOURNER : Une question importante sur la pointure**\n\nSur un mocassin notamment, une légère tension au cou-de-pied au premier essayage est souvent trompeur. Le cuir et la semelle en liège s'assouplissent avec le port et se moulent au pied après quelques sorties. Avant de retourner la paire, pouvez-vous me confirmer :\n- Avez-vous essayé la paire à l'intérieur pendant quelques minutes ?\n- Le problème persiste-t-il, ou était-ce juste la première impression ?\n- À quel endroit exactement trouvez-vous la paire trop grande ou trop serrée ? (en longueur, au cou-de-pied, au talon ?)\n- Comment se comportent vos orteils ? Touchez-vous sur le côté avec le gros orteil ?\n- Le talon « claque »-t-il à la marche (et pas seulement au test statique) ?\n\n**SUR LE FLOTTEMENT AU TALON**\n\nSur certains modèles comme le Powell qui chaussent légèrement grand, 5 à 10 mm de libre au talon sur votre pointure, c'est dans la fourchette attendue et normal. Avec un pied large, passer une taille en dessous résoudrait probablement le flottement en longueur, mais pourrait créer une gêne en largeur. L'écart de confort sera limité si le 43 chausse également légèrement grand.\n\n**MON AVIS**\n\nSi à la marche la sensation de flottement disparaît ou devient minime, restez en [TAILLE]. Une fine semelle de confort peut aussi réduire le jeu restant. Si au contraire le talon lève vraiment à la marche, l'autre pointure est à essayer en sachant qu'elle sera un peu plus ajustée en largeur.",
       "key_points": "Ton friendly et patient. CRITIQUE : poser diagnostic AVANT accepter retour — une tension au cou-de-pied et un flottement au talon au premier essayage peuvent être normaux selon le modèle. Flottement 5-10 mm au talon sur Powell = fourchette attendue, pas erreur. Évaluer si le problème persiste à la marche (différent du test statique). Ne jamais accepter d'échange sans cette analyse préalable.",
       "example_count": 125
-    },
-    {
-      "topic": "re__une_commande__14138_a__t__livr_e",
-      "topic_label": "Re: Une commande #14138 a été livrée",
-      "situation": "Re: Une commande #14138 a été livrée",
-      "response_template": "Bonjour Adrian,\n\nAvec 27,7 cm + 0,2 cm = 27,9 cm, vous êtes effectivement entre le 43 et le 44 sur notre guide. Vous avez choisi le 44 pour votre pied large, ce qui était le bon réflexe.\n\nLe Powell chausse légèrement grand, ce qui explique le jeu au talon que vous ressentez. 5 à 10 mm de libre au talon sur un 44 avec ce modèle, c'est dans la fourchette attendue. Avec un pied large, passer au 43 résoudrait probablement le flottement en longueur, mais pourrait créer une gêne en largeur, et le 43 chausse également légèrement grand, donc l'écart de confort pourrait être limité.\n\nLa vraie question est : comment se comportent vos orteils ? Si vous touchez sur le côté avec le gros orteil en 44, le 43 risque d'être trop juste en largeur. En revanche, si le talon \"claque\" à la marche (et pas seulement au test statique), c'est un signal plus sérieux.\n\nMon avis : si à la marche la sensation de flottement disparaît ou devient minime, restez en 44. Une fine semelle de confort peut aussi réduire le jeu restant. Si au contraire le talon lève vraiment à la marche, le 43 est à essayer en sachant qu'il sera un peu plus ajusté en largeur.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
     },
     {
       "topic": "re__form_name_form_submitted_2026_12_05_12_04_34",
