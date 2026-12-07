@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__max_sauveur___service_client",
+      "topic_label": "Re: Re: Max Sauveur — Service Client",
+      "situation": "Re: Re: Max Sauveur — Service Client",
+      "response_template": "Bonjour Idriss,\n\nPar quelle pointure étiez-vous intéressé ?\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 6
+    },
+    {
       "topic": "re__commande__14128_confirm_e",
       "topic_label": "Re: Commande #14128 confirmée",
       "situation": "Re: Commande #14128 confirmée",
@@ -2016,14 +2024,6 @@
       "response_template": "Bonjour Matthieu,\n\nL'offre BEBELT n'est malheureusement plus disponible à ce jour. Si la page est encore visible sur le site, elle sera retirée prochainement.\n\nN'hésitez pas si vous avez d'autres questions.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__re__max_sauveur___service_client",
-      "topic_label": "Re: Re: Max Sauveur — Service Client",
-      "situation": "Re: Re: Max Sauveur — Service Client",
-      "response_template": "Bonjour Maxime,\n\nMerci pour votre relance. Je vous dois une explication claire.\n\nNous avons tenté de procéder à votre remboursement de 239 € à deux reprises, les 2 septembre et 1er octobre, mais les deux tentatives ont échoué côté banque, notre prestataire de paiement. L'argent n'a donc jamais quitté notre système, ce qui explique que vous n'ayez rien reçu.\n\nNous sommes en train de régler ce problème technique pour procéder au virement et revenons vers vous très rapidement avec une confirmation.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 5
     },
     {
       "topic": "form_name_form_submitted_2026_11_20_07_51_29",
