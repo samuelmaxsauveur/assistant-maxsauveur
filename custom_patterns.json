@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande_14080",
+      "topic_label": "Re: Commande 14080",
+      "situation": "Re: Commande 14080",
+      "response_template": "Bonjour Alexandre,\n\nLe colis est bien arrivé chez nous le 4 décembre et est en cours de traitement. Comptez 10 jours ouvrés à partir de cette date pour le remboursement sur votre Mastercard.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
