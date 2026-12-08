@@ -22,7 +22,7 @@ def _after_status_change(case):
 
     Returns a short note for the page, or None.
     """
-    if case['status'] != 'back_logistics' or case.get('return_requested_at'):
+    if case['status'] != 'back_logistics' or case.get('return_requested_at') or case.get('return_order_ref'):
         return None
     try:
         returns.request_return(case)
@@ -53,6 +53,7 @@ def repairs_page():
         c['can_remind'] = c.get('decision') == 'credit' and c['status'] in repairs.CREDIT_AWAITED
         c['credit_reminders'] = re.findall(r"(\d{2}/\d{2}/\d{4}) : relance avoir", c.get('notes') or '')
         c['can_cancel_label'] = repairs.can_cancel_label(c)
+        c['can_create_order'] = returns.can_create_order(c)
     by_workshop = {}
     for c in cases:
         # « Arthur Pinho » and « Artur Pinho » are one workshop: grouped under its own name.
@@ -321,6 +322,50 @@ def delete_repair(case_id):
         print(f"[Repairs] Delete failed for file {case_id}: {e}")
         return jsonify({'success': False, 'error': str(e)}), 400
     return jsonify({'success': True, 'ref': case['wing_ref'], 'done': done})
+
+
+@repairs_bp.route('/reparations/<int:case_id>/commande-wing/apercu', methods=['POST'])
+def wing_order_preview(case_id):
+    """The form of the « Créer la commande Wing » button, filled in."""
+    case = database.get_repair_case(case_id)
+    if not case or not returns.can_create_order(case):
+        return jsonify({'success': False, 'error': 'Pas de paire à renvoyer pour ce dossier'}), 400
+    try:
+        preview = returns.order_preview(case)
+    except Exception as e:
+        print(f"[Returns] Preview failed for {case['wing_ref']}: {e}")
+        return jsonify({'success': False, 'error': f"Wing ou Shopify : {e}"}), 502
+    return jsonify({'success': True, **preview})
+
+
+@repairs_bp.route('/reparations/<int:case_id>/relais', methods=['POST'])
+def wing_order_relays(case_id):
+    data = request.json or {}
+    if not database.get_repair_case(case_id) or data.get('option') not in ('chrono_relay', 'colissimo_relay'):
+        return jsonify({'success': False, 'error': 'Demande invalide'}), 400
+    if not (data.get('zip') or '').strip() or not (data.get('city') or '').strip():
+        return jsonify({'success': False, 'error': 'Indique le code postal et la ville'}), 400
+    try:
+        relays = returns.search_relays(data['option'], data.get('address', ''), data['zip'].strip(),
+                                       data['city'].strip(), data.get('country') or 'FR')
+    except Exception as e:
+        return jsonify({'success': False, 'error': f"Recherche Wing : {e}"}), 502
+    return jsonify({'success': True, 'relays': relays})
+
+
+@repairs_bp.route('/reparations/<int:case_id>/commande-wing', methods=['POST'])
+def wing_order_create(case_id):
+    """Samuel sends the pair without waiting for the customer's choice (nothing is emailed to them)."""
+    case = database.get_repair_case(case_id)
+    if not case:
+        return jsonify({'success': False, 'error': 'Dossier introuvable'}), 404
+    try:
+        case = returns.create_order_by_samuel(case, request.json or {})
+    except ValueError as e:
+        return jsonify({'success': False, 'error': str(e)}), 400
+    except Exception as e:
+        return jsonify({'success': False, 'error': str(e)}), 502
+    return jsonify({'success': True, 'ref': case['return_order_ref']})
 
 
 @repairs_bp.route('/reparations/<int:case_id>', methods=['POST'])

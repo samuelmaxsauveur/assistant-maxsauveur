@@ -168,7 +168,7 @@
                     <div class="meta" style="margin-bottom:10px;">
                         {{ c.product }} · {{ c.weight_kg }} kg · commande #{{ c.order_number }} · {{ c.customer_email or 'pas d\'e-mail client' }}
                         {% if c.tracking_id %} · retour client <a href="https://www.laposte.fr/outils/suivre-vos-envois?code={{ c.tracking_id }}" target="_blank">{{ c.tracking_id }}</a>{% endif %}
-                        {% if c.delivery %}<br>📍 {{ delivery_options[c.delivery.option].label }}{% if c.delivery.relay_name %} : {{ c.delivery.relay_name }}{% endif %} · {{ c.delivery.zip }} {{ c.delivery.city }} · {% if c.return_order_ref %}commande Wing {{ c.return_order_ref }}{% else %}<span style="color:#b45309;">commande Wing à créer à la main</span>{% endif %}{% endif %}
+                        {% if c.delivery %}<br>📍 {{ delivery_options[c.delivery.option].label }}{% if c.delivery.relay_name %} : {{ c.delivery.relay_name }}{% endif %} · {{ c.delivery.zip }} {{ c.delivery.city }} · {% if c.return_order_ref %}commande Wing {{ c.return_order_ref }}{% else %}<span style="color:#b45309;">commande Wing à créer (bouton plus bas)</span>{% endif %}{% endif %}
                     </div>
                     <div class="grid" id="form-{{ c.id }}">
                         <div><label class="f">Statut</label>
@@ -203,6 +203,13 @@
                             <button class="btn btn-purple" onclick="saveCase({{ c.id }}, this)">Enregistrer</button>
                             <span class="msg" id="msg-{{ c.id }}"></span>
                         </div>
+                        {% if c.can_create_order %}
+                        <div style="margin-top:14px; padding-top:10px; border-top:1px solid #f0f0f0;">
+                            <button class="btn btn-green" onclick="openShip({{ c.id }}, this)">📦 Créer la commande Wing</button>
+                            <span class="meta">Envoi au client sans attendre son choix de point relais{% if c.decision == 'exchange' %} · échange : paire neuve prise dans le stock SSL{% endif %}.</span>
+                            <div id="ship-{{ c.id }}" data-ref="{{ c.wing_ref }}" style="display:none; margin-top:10px;"></div>
+                        </div>
+                        {% endif %}
                         <div style="margin-top:12px;">
                             <button class="btn btn-gray" onclick="showHistory(this, 'reparation', {{ c.id }})">💬 Historique des échanges</button>
                             <div class="hist" id="hist-reparation-{{ c.id }}" style="display:none;"></div>
@@ -384,6 +391,91 @@ async function refillFromMails(id, btn) {
     parts.push(d.filled ? `problème rempli : « ${d.problem} »` : d.problem ? `problème lu dans ses mails : « ${d.problem} » (le tien est gardé)` : 'aucun défaut décrit dans ses mails');
     msg.textContent = '✅ ' + parts.join(' · ');
     if (d.photos_added || d.filled) setTimeout(() => location.reload(), 3500);
+}
+
+// « Créer la commande Wing » on a file: Samuel sends the pair himself (address given by email,
+// exchange stock arrived…). Prefilled with the order's address and relay; nothing is emailed to the customer.
+const DELIVERY = {{ delivery_options | tojson }};
+const SHIP_FIELDS = [['first_name', 'Prénom'], ['last_name', 'Nom'], ['line1', 'Adresse'], ['line2', 'Complément'], ['zip', 'Code postal'],
+    ['city', 'Ville'], ['country_code', 'Pays (FR, BE…)'], ['phone', 'Téléphone'], ['email', 'E-mail']];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
+const shipBox = id => document.getElementById('ship-' + id);
+const shipVal = (id, k) => shipBox(id).querySelector(`[data-ship="${k}"]`).value.trim();
+
+async function openShip(id, btn) {
+    const box = shipBox(id), msg = document.getElementById('msg-' + id);
+    if (box.style.display === 'block') { box.style.display = 'none'; return; }
+    btn.disabled = true; msg.textContent = '⏳ Lecture de la commande…';
+    const d = await post(`/reparations/${id}/commande-wing/apercu`);
+    btn.disabled = false;
+    if (!d.success) { msg.textContent = '❌ ' + d.error; return; }
+    msg.textContent = '';
+    const v = d.delivery, p = d.product;
+    let pair = `Dans le colis : <strong>${esc(p.designation)}</strong>`;
+    if (p.exchange) {
+        pair += p.ean ? ` · EAN ${esc(p.ean)}` : ` · <span style="color:#b91c1c;">EAN introuvable dans la commande : Wing ne pourra pas la créer</span>`;
+        if (p.stock !== null && p.stock !== undefined)
+            pair += p.stock > 0 ? ` · stock Shopify : ${p.stock}` : ` · <span style="color:#b45309;">stock Shopify : ${p.stock}, SSL ne pourra l'expédier qu'après le réassort</span>`;
+    }
+    // A relay belongs to one carrier: one chosen relay per delivery option.
+    box.relays = v.relay_id ? {[v.option]: {id: v.relay_id, name: (v.relay_name || v.relay_id) + (v.relay_from_order ? ' (celui de la commande)' : '')}} : {};
+    box.innerHTML = `<div class="meta" style="margin-bottom:8px;">${pair}</div>
+        <div class="grid">
+            <div class="full"><label class="f">Livraison</label><select data-ship="option" onchange="shipOptionChanged(${id})">${Object.entries(DELIVERY).map(([k, o]) =>
+                `<option value="${k}" ${k === v.option ? 'selected' : ''}>${esc(o.label)}</option>`).join('')}</select></div>
+            <div class="full ship-relay"><label class="f">Point relais</label>
+                <div class="ship-current" style="font-size:13px; margin-bottom:6px;"></div>
+                <button class="btn btn-gray" onclick="searchShipRelays(${id}, this)">🔎 Chercher un point relais près de l'adresse ci-dessous</button>
+                <div class="ship-relays" style="margin-top:6px; font-size:13px;"></div></div>
+            ${SHIP_FIELDS.map(([k, label]) => `<div><label class="f">${label}</label><input data-ship="${k}" value="${esc(v[k])}"></div>`).join('')}
+        </div>
+        <div class="actions"><button class="btn btn-green" onclick="createShip(${id}, this)">Créer la commande dans Wing</button><span class="msg ship-msg"></span></div>`;
+    box.style.display = 'block';
+    shipOptionChanged(id);
+}
+
+function shipOptionChanged(id) {
+    const box = shipBox(id), option = shipVal(id, 'option'), relay = box.relays[option];
+    box.querySelector('.ship-relay').style.display = DELIVERY[option].relay ? '' : 'none';
+    box.querySelector('.ship-current').innerHTML = relay ? '✅ ' + esc(relay.name) : 'Aucun choisi';
+    box.querySelector('.ship-relays').innerHTML = '';
+}
+
+async function searchShipRelays(id, btn) {
+    const box = shipBox(id), list = box.querySelector('.ship-relays');
+    btn.disabled = true; list.textContent = '⏳ Recherche…';
+    const d = await post(`/reparations/${id}/relais`, {option: shipVal(id, 'option'), address: shipVal(id, 'line1'),
+        zip: shipVal(id, 'zip'), city: shipVal(id, 'city'), country: shipVal(id, 'country_code') || 'FR'});
+    btn.disabled = false;
+    if (!d.success) { list.textContent = '❌ ' + d.error; return; }
+    if (!d.relays.length) { list.textContent = 'Aucun point relais trouvé : vérifie le code postal et la ville.'; return; }
+    list.innerHTML = d.relays.map(r => `<label style="display:flex; gap:8px; margin:4px 0; cursor:pointer;">
+        <input type="radio" name="ship-relay-${id}" style="width:auto;" data-id="${esc(r.id)}" data-name="${esc(r.name)}" onchange="pickShipRelay(${id}, this)">
+        <span><strong>${esc(r.name)}</strong> · ${esc(r.address)}, ${esc(r.zip)} ${esc(r.city)} · ${(r.distance / 1000).toFixed(1).replace('.', ',')} km</span></label>`).join('');
+}
+
+function pickShipRelay(id, el) {
+    const box = shipBox(id);
+    box.relays[shipVal(id, 'option')] = {id: el.dataset.id, name: el.dataset.name};
+    box.querySelector('.ship-current').innerHTML = '✅ ' + esc(el.dataset.name);
+}
+
+async function createShip(id, btn) {
+    const box = shipBox(id), msg = box.querySelector('.ship-msg'), option = shipVal(id, 'option');
+    const payload = {option};
+    SHIP_FIELDS.forEach(([k]) => payload[k] = shipVal(id, k));
+    let where = DELIVERY[option].label;
+    if (DELIVERY[option].relay) {
+        const relay = box.relays[option];
+        if (!relay) { msg.textContent = 'Choisis d\'abord un point relais.'; return; }
+        payload.relay_id = relay.id; payload.relay_name = relay.name.replace(' (celui de la commande)', '');
+        where += ' : ' + payload.relay_name;
+    } else where += ` : ${payload.line1}, ${payload.zip} ${payload.city}`;
+    if (!confirm(`Créer la commande d'envoi de ${box.dataset.ref} dans Wing (compte principal) ?\n\n${payload.first_name} ${payload.last_name}\n${where}\n\nLe client ne reçoit aucun e-mail de l'assistant.`)) return;
+    btn.disabled = true; msg.textContent = '⏳ Création dans Wing…';
+    const d = await post(`/reparations/${id}/commande-wing`, payload);
+    if (d.success) { msg.textContent = `✅ Commande ${d.ref} créée dans Wing. La fiche passe dans « Vers le client ».`; setTimeout(() => location.href = '/reparations?onglet=client', 2500); }
+    else { msg.textContent = '❌ ' + d.error; btn.disabled = false; }
 }
 
 async function saveCase(id, btn) {

@@ -11,6 +11,7 @@ import os
 import secrets
 from datetime import datetime, timedelta
 
+import avoirs
 import database
 import gmail as gmail_helper
 import repair_catalog
@@ -74,8 +75,9 @@ def request_return(case):
     """Email the customer that the pair is ready, with the link to pick a relay.
 
     Sent once per file; changing the status back and forth does not resend it.
+    Never sent once the shipping order exists (Samuel created it from the file).
     """
-    if case.get("return_requested_at") or not case.get("customer_email"):
+    if case.get("return_requested_at") or case.get("return_order_ref") or not case.get("customer_email"):
         return case
     token = case.get("return_token") or secrets.token_urlsafe(16)
     case = database.update_repair_case(case["id"], {"return_token": token})
@@ -101,7 +103,7 @@ def _ship_to_order_address(case):
     d["email"] = d["email"] or case.get("customer_email") or ""
     d["option"] = "home"
     try:
-        confirm_return(case, d, by_customer=False)
+        confirm_return(case, d, source="no_answer")
     except ValueError as e:
         return None, f"Adresse de commande incomplète ({e})."
     return database.get_repair_case(case["id"]), None
@@ -190,6 +192,49 @@ def _phone(raw, country):
     return digits
 
 
+def _order_line(case, token):
+    """The pair as sold in the original order: its EAN and the Shopify stock of that size.
+
+    Read on the order's Shopify line, else on the original order of the main
+    Wing account (same EAN, checked on #13993 on 08/12/2026).
+    """
+    product = (case.get("product") or "").strip().lower()
+    try:
+        nodes = avoirs._gql("""query($q: String!) { orders(first: 1, query: $q) { nodes {
+              lineItems(first: 50) { nodes { name variant { barcode inventoryQuantity } } } } } }""",
+                            {"q": f"name:#{case['order_number']}"})["orders"]["nodes"]
+        for item in nodes[0]["lineItems"]["nodes"] if nodes else []:
+            variant = item.get("variant") or {}
+            if item["name"].strip().lower() == product and variant.get("barcode"):
+                return {"ean": variant["barcode"], "stock": variant.get("inventoryQuantity")}
+    except Exception as e:
+        print(f"[Returns] Shopify line unreadable for {case['wing_ref']}: {e}")
+    original = wing_repair._find_order(token, f"#{case['order_number']}") or {}
+    for op in original.get("orderProducts") or []:
+        if (op["product"].get("designation") or "").strip().lower() == product and op["product"].get("ean"):
+            return {"ean": op["product"]["ean"], "stock": None}
+    return None
+
+
+def _shipped_product(case, token):
+    """What SSL puts in the parcel.
+
+    A repaired pair is the customer's own, back from the workshop. An exchange
+    is a new identical pair from SSL's stock: the order says so and carries the
+    pair's EAN, so SSL picks the right size and its stock goes down.
+    """
+    price = (shopify_api.get_order_delivery(case["order_number"]) or {}).get("prices", {}).get(case.get("product"), 0) or 100
+    item = {"designation": f"{case.get('product') or 'Paire'} reparation", "price": price,
+            "quantity": 1, "weight": float(case.get("weight_kg") or 1.5)}
+    if case.get("decision") == "exchange":
+        line = _order_line(case, token)
+        if not line:
+            raise Exception(f"référence (EAN) de « {case.get('product')} » introuvable dans la commande "
+                            f"#{case['order_number']} : SSL ne saurait pas quelle paire neuve prendre")
+        item.update(designation=f"{case['product']} ECHANGE paire neuve du stock", ean=line["ean"])
+    return item
+
+
 def _create_main_order(case, d):
     """Shipping order on the main Wing account, ready for SSL to pick and label."""
     token = wing_repair._get_token("main")
@@ -199,12 +244,7 @@ def _create_main_order(case, d):
     if not ref:
         raise Exception(f"{base} existe déjà sur le compte principal")
     option = DELIVERY_OPTIONS[d["option"]]
-    price = (shopify_api.get_order_delivery(case["order_number"]) or {}).get("prices", {}).get(case.get("product"), 0) or 100
-    fulfillment = {
-        "service": option["service"],
-        "products": [{"designation": f"{case.get('product') or 'Paire'} reparation", "price": price,
-                      "quantity": 1, "weight": float(case.get("weight_kg") or 1.5)}],
-    }
+    fulfillment = {"service": option["service"], "products": [_shipped_product(case, token)]}
     if option["relay"]:
         fulfillment.update(carrierPickupId=d["relay_id"], carrierPickupName=d["relay_name"])
     recipient = {k: v for k, v in {
@@ -226,14 +266,16 @@ REQUIRED = {"first_name": "prénom", "last_name": "nom", "line1": "adresse", "zi
             "city": "ville", "country_code": "pays", "phone": "téléphone", "email": "e-mail"}
 
 
-def confirm_return(case, d, by_customer=True):
-    """Record the customer's choice, create the Wing order, tell Samuel.
+def confirm_return(case, d, source="customer"):
+    """Record where the pair goes, create the Wing order, tell Samuel.
 
-    by_customer is False when the pair goes to the order address because the
-    customer never answered the reminders.
+    source is "customer" (their page), "no_answer" (order address, after the
+    reminders) or "samuel" (the button on the file).
 
-    The choice is saved even if Wing refuses the order: Samuel is then asked
-    to create it by hand, and the customer still sees a confirmation.
+    The customer's choice is saved even if Wing refuses the order: Samuel is
+    then asked to create it from the file, and the customer still sees a
+    confirmation. From the button, a refusal saves nothing and is shown to
+    Samuel, who can correct and try again.
     """
     if d.get("option") not in DELIVERY_OPTIONS:
         raise ValueError("Choisissez un mode de livraison")
@@ -251,17 +293,25 @@ def confirm_return(case, d, by_customer=True):
         wing_note = f"Commande {fields['return_order_ref']} créée sur le compte Wing principal, à expédier par SSL."
     except Exception as e:
         print(f"[Returns] Wing order failed for {case['wing_ref']}: {e}")
-        wing_note = f"⚠️ La commande Wing n'a pas pu être créée ({e}). À créer à la main sur le compte principal."
-    case = database.update_repair_case(case["id"], fields)
-    repairs.push_to_sheet(case)
-
+        if source == "samuel":
+            raise RuntimeError(f"Wing a refusé la commande : {e}")
+        wing_note = f"⚠️ La commande Wing n'a pas pu être créée ({e}). À créer depuis la fiche (bouton « Créer la commande Wing »)."
     where = DELIVERY_OPTIONS[d["option"]]["label"]
     if d.get("relay_name"):
         where += f" : {d['relay_name']}"
+    if source == "samuel":
+        stamp = datetime.now().strftime("%d/%m/%Y")
+        fields["notes"] = (f"{(case.get('notes') or '').strip()}\n"
+                           f"{stamp} : commande Wing {fields['return_order_ref']} créée depuis la fiche ({where})").strip()
+    case = database.update_repair_case(case["id"], fields)
+    repairs.push_to_sheet(case)
+    if source == "samuel":
+        return case
+
     body = f"""{case['wing_ref']} · {case.get('customer_name') or ''}
 {case.get('product') or ''}
 
-{"Le client a confirmé" if by_customer else "Sans réponse après deux relances, envoi à l'adresse de la commande"} : {where}
+{"Le client a confirmé" if source == "customer" else "Sans réponse après deux relances, envoi à l'adresse de la commande"} : {where}
 {d['first_name']} {d['last_name']}, {d['line1']} {d.get('line2') or ''}, {d['zip']} {d['city']} ({d['country_code']})
 Tél. {d['phone']}
 
@@ -270,10 +320,63 @@ Tél. {d['phone']}
 {BASE_URL}/reparations"""
     try:
         gmail_helper.send_email(gmail_helper.get_gmail_service(), SAMUEL_EMAIL,
-                                f"[Réparation] {'Adresse confirmée' if by_customer else 'Envoi adresse de commande'} {case['wing_ref']}", body)
+                                f"[Réparation] {'Adresse confirmée' if source == 'customer' else 'Envoi adresse de commande'} {case['wing_ref']}", body)
     except Exception as e:
         print(f"[Returns] Notification failed: {e}")
     return case
+
+
+# --- Samuel creates the shipping order from the file ----------------------
+
+def can_create_order(case):
+    """A pair to send back without a shipping order yet.
+
+    A repaired pair must have left the customer; an exchange goes from stock,
+    whatever became of the old pair.
+    """
+    if case.get("return_order_ref") or case.get("decision") == "credit":
+        return False
+    if case["status"] in ("sent", "delivered_customer", "credit_received", "cancelled"):
+        return False
+    return case.get("decision") == "exchange" or case["status"] not in ("awaiting_customer", "received")
+
+
+def order_preview(case):
+    """What the button on the file fills in: the address the customer gave on
+    their page if any, else the order's, with the original order's relay; and
+    the pair SSL will ship (for an exchange, its EAN and Shopify stock)."""
+    if case.get("return_delivery"):
+        d = json.loads(case["return_delivery"])
+    else:
+        d = prefill(case)
+        d["email"] = d.get("email") or case.get("customer_email") or ""
+        d["option"] = "home"
+    token = wing_repair._get_token("main")
+    if not case.get("return_delivery"):
+        try:
+            original = wing_repair._find_order(token, f"#{case['order_number']}") or {}
+            fo = (original.get("fulfillmentOrders") or [{}])[0]
+            option = next((k for k, o in DELIVERY_OPTIONS.items() if o["relay"] and o["relay"] == fo.get("service")), None)
+            if option and fo.get("carrierPickupId"):
+                d.update(option=option, relay_id=fo["carrierPickupId"], relay_name=fo.get("carrierPickupName") or "",
+                         relay_from_order=True)
+        except Exception as e:
+            print(f"[Returns] Original order unreadable for {case['wing_ref']}: {e}")
+    product = {"designation": f"{case.get('product') or 'Paire'} reparation", "exchange": case.get("decision") == "exchange"}
+    if product["exchange"]:
+        line = _order_line(case, token)
+        product.update(designation=f"{case.get('product')} ECHANGE paire neuve du stock",
+                       ean=(line or {}).get("ean"), stock=(line or {}).get("stock"))
+    return {"delivery": d, "product": product}
+
+
+def create_order_by_samuel(case, d):
+    """The button « Créer la commande Wing »: no customer email, no waiting for their choice."""
+    if case.get("return_order_ref"):
+        raise ValueError(f"La commande {case['return_order_ref']} existe déjà dans Wing")
+    if not can_create_order(case):
+        raise ValueError("Pas de paire à renvoyer pour ce dossier")
+    return confirm_return(case, d, source="samuel")
 
 
 def refresh_outbound():
