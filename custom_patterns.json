@@ -2,6 +2,78 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "_sav__commande_13900",
+      "topic_label": "[SAV] Commande 13900",
+      "situation": "[SAV] Commande 13900",
+      "response_template": "Bonjour,\n\nNous acceptons la prise en charge de votre paire pour réparation.\n\nVoici la procédure :\n\n1. Imprimez l'étiquette de retour prépayée ci-dessous et collez-la sur le colis :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-08/LABEL-7aa8e8a9-3c32-44a6-b3eb-399cd2c08c62-1796752923826-6A08461314032.pdf\n\n2. Téléchargez et complétez le bon de retour disponible ici : https://maxsauveur.com/pages/livraison-et-retour\nIndiquez comme motif : \"réparation\".\nNotez également votre référence de réparation : #13900_REPARATION\n\n3. Glissez le bon de retour à l'intérieur du colis et expédiez-le à :\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nComptez 6 à 8 semaines maximum entre la réception de votre paire et son retour chez vous. Si la réparation n'est pas possible, nous procéderons à un échange directement avec notre atelier.\n\nN'hésitez pas si vous avez la moindre question.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__14044",
+      "topic_label": "Votre avoir pour la commande #14044",
+      "situation": "Votre avoir pour la commande #14044",
+      "response_template": "Bonjour Benoit,\n\nNous avons bien reçu votre retour (Deck - Chaussures Bateau Cuir Marron) et venons de générer votre avoir d'un montant de 335 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nHBEGA3SNHTYM\n\nConditions d'utilisation :\n- valable jusqu'au 08/06/2027,\n- utilisable sur nos chaussures et ceintures homme, en une seule commande,\n- réservé à votre adresse e-mail (benedictoandreo@gmail.com) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__14065",
+      "topic_label": "Votre retour pour la commande #14065",
+      "situation": "Votre retour pour la commande #14065",
+      "response_template": "Bonjour Sarah,\n\nNous avons bien reçu votre retour (Deck - Chaussures Bateau Cuir Grainé Noir, pointure 43) et votre demande de remboursement est enregistrée. On s'en occupe.\n\nPar simple curiosité, au-delà du problème de taille, est-ce qu'il y a un détail sur le modèle (le cuir, la forme ou le style) qui ne vous a pas totalement convaincu ?\n\nOn essaie de comprendre si une autre pièce de la collection pourrait mieux vous correspondre, que vous soyez plutôt dans une recherche d'esthétique précise ou de durabilité.\n\n=> Si une autre pointure ou un autre modèle vous tente, voici ce qu'on peut faire : nous vous envoyons un avoir de 360 €, soit le prix de votre paire (335 €) et 25 € offerts par la maison. Il est valable 6 mois sur toute la collection, chaussures et ceintures, et la livraison de votre nouvelle commande est offerte, à l'adresse de votre choix.\n\nAutrement dit, vous repartez avec une nouvelle pièce sans rien débourser, et 25 € de plus en poche.\n\nDites-moi simplement si vous préférez cette option ou si nous validons le remboursement initial sur votre compte. Sans réponse de votre part d'ici le mardi 15 décembre, nous procéderons au remboursement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__13990",
+      "topic_label": "Votre retour pour la commande #13990",
+      "situation": "Votre retour pour la commande #13990",
+      "response_template": "Bonjour Axel,\n\nNous avons bien reçu votre retour (Chelsea Chapman - Chaussures Boots Cuir Noir, pointure 43).\n\nAvant de lancer le remboursement, une proposition : votre commande a été passée pendant les Mad Max, avec 15 % de remise. Plutôt que de vous rembourser, nous pouvons vous envoyer gratuitement la pointure et le modèle de votre choix, et vous gardez votre remise de 15 %.\n\nSi le modèle choisi n'a pas le même prix, la même remise s'applique : nous vous remboursons la différence s'il est moins cher, et nous vous indiquons le complément s'il est plus cher.\n\nDites-moi simplement la pointure et le modèle que vous souhaitez. Sans réponse de votre part d'ici le mardi 15 décembre, nous procéderons au remboursement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__14079",
+      "topic_label": "Votre retour pour la commande #14079",
+      "situation": "Votre retour pour la commande #14079",
+      "response_template": "Bonjour Jean-Laurent,\n\nNous avons bien reçu votre retour (Brogues - Chaussures Derby Cuir Marron, pointure 41.5 et Brogues - Chaussures Derby Cuir Marron, pointure 41) et votre demande de remboursement est enregistrée. On s'en occupe.\n\nPar simple curiosité, est-ce qu'il y a un détail sur le modèle (le cuir, la forme ou le style) qui ne vous a pas totalement convaincu ?\n\nOn essaie de comprendre si une autre pièce de la collection pourrait mieux vous correspondre, que vous soyez plutôt dans une recherche d'esthétique précise ou de durabilité.\n\n=> Si une autre pointure ou un autre modèle vous tente, voici ce qu'on peut faire : nous vous envoyons un avoir de 670 €, soit le prix de vos articles (670 €) et 45 € offerts par la maison. Il est valable 6 mois sur toute la collection, chaussures et ceintures, et la livraison de votre nouvelle commande est offerte, à l'adresse de votre choix.\n\nAutrement dit, vous repartez avec une nouvelle pièce sans rien débourser, et -45 € de plus en poche.\n\nDites-moi simplement si vous préférez cette option ou si nous validons le remboursement initial sur votre compte. Sans réponse de votre part d'ici le mardi 15 décembre, nous procéderons au remboursement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__14080",
+      "topic_label": "Votre retour pour la commande #14080",
+      "situation": "Votre retour pour la commande #14080",
+      "response_template": "Bonjour Alexandre,\n\nNous avons bien reçu votre retour (Chelsea Chapman - Chaussures Boots Cuir Noir, pointure 44) et votre demande de remboursement est enregistrée. On s'en occupe.\n\nPar simple curiosité, est-ce qu'il y a un détail sur le modèle (le cuir, la forme ou le style) qui ne vous a pas totalement convaincu ?\n\nOn essaie de comprendre si une autre pièce de la collection pourrait mieux vous correspondre, que vous soyez plutôt dans une recherche d'esthétique précise ou de durabilité.\n\n=> Si une autre pointure ou un autre modèle vous tente, voici ce qu'on peut faire : nous vous envoyons un avoir de 324 €, soit le prix de votre paire (289 €) et 35 € offerts par la maison. Il est valable 6 mois sur toute la collection, chaussures et ceintures, et la livraison de votre nouvelle commande est offerte, à l'adresse de votre choix.\n\nAutrement dit, vous repartez avec une nouvelle pièce sans rien débourser, et 35 € de plus en poche.\n\nDites-moi simplement si vous préférez cette option ou si nous validons le remboursement initial sur votre compte. Sans réponse de votre part d'ici le mardi 15 décembre, nous procéderons au remboursement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__14097",
+      "topic_label": "Votre avoir pour la commande #14097",
+      "situation": "Votre avoir pour la commande #14097",
+      "response_template": "Bonjour Franck,\n\nNous avons bien reçu votre retour (Paul - Chaussures Mocassin Cuir Noir) et venons de générer votre avoir d'un montant de 335 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nKE3M4Z9NZNKW\n\nConditions d'utilisation :\n- valable jusqu'au 08/06/2027,\n- utilisable uniquement sur le modèle Paul - Chaussures Mocassin Cuir Noir, en une seule commande,\n- réservé à votre adresse e-mail (nadalrupert@gmail.com) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__13924",
+      "topic_label": "Votre retour pour la commande #13924",
+      "situation": "Votre retour pour la commande #13924",
+      "response_template": "Bonjour Langagne,\n\nNous avons bien reçu votre retour (Jonas - Ceinture Western en Cuir de veau Marron, taille 90).\n\nAvant de lancer le remboursement, une proposition : votre commande a été passée pendant les Mad Max, avec 15 % de remise. Plutôt que de vous rembourser, nous pouvons vous envoyer gratuitement la pointure et le modèle de votre choix, et vous gardez votre remise de 15 %. Vous conservez aussi votre carte cadeau Mad Max de 40 €, qu'un remboursement annulerait.\n\nSi le modèle choisi n'a pas le même prix, la même remise s'applique : nous vous remboursons la différence s'il est moins cher, et nous vous indiquons le complément s'il est plus cher.\n\nDites-moi simplement la pointure et le modèle que vous souhaitez. Sans réponse de votre part d'ici le mardi 15 décembre, nous procéderons au remboursement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__14150",
+      "topic_label": "Votre retour pour la commande #14150",
+      "situation": "Votre retour pour la commande #14150",
+      "response_template": "Bonjour Matthieu,\n\nNous avons bien reçu votre retour (Powell - Chaussures Boots Cuir Grainé Marron, pointure 44) et votre demande de remboursement est enregistrée. On s'en occupe.\n\nPar simple curiosité, au-delà du problème de taille, est-ce qu'il y a un détail sur le modèle (le cuir, la forme ou le style) qui ne vous a pas totalement convaincu ?\n\nOn essaie de comprendre si une autre pièce de la collection pourrait mieux vous correspondre, que vous soyez plutôt dans une recherche d'esthétique précise ou de durabilité.\n\n=> Si une autre pointure ou un autre modèle vous tente, voici ce qu'on peut faire : nous vous envoyons un avoir de 445 €, soit le prix de votre paire (410 €) et 35 € offerts par la maison. Il est valable 6 mois sur toute la collection, chaussures et ceintures, et la livraison de votre nouvelle commande est offerte, à l'adresse de votre choix.\n\nAutrement dit, vous repartez avec une nouvelle pièce sans rien débourser, et 35 € de plus en poche.\n\nDites-moi simplement si vous préférez cette option ou si nous validons le remboursement initial sur votre compte. Sans réponse de votre part d'ici le mardi 15 décembre, nous procéderons au remboursement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "votre_commande_max_sauveur___information_importante",
       "topic_label": "Votre commande Max Sauveur — information importante",
       "situation": "Votre commande Max Sauveur — information importante",
