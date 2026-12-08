@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__14128_confirm_e",
+      "topic_label": "Re: Commande #14128 confirmée",
+      "situation": "Re: Commande #14128 confirmée",
+      "response_template": "Bonjour Sébastien,\n\nLa carte cadeau digitale de 50 € sera envoyée automatiquement par email dès l'expédition de votre commande. Vous la recevrez donc en même temps que votre lien de suivi.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "remboursement_commande_13596",
       "topic_label": "REMBOURSEMENT Commande 13596",
       "situation": "REMBOURSEMENT Commande 13596",
@@ -128,14 +136,6 @@
       "response_template": "Bonjour Idriss,\n\nPar quelle pointure étiez-vous intéressé ?\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 6
-    },
-    {
-      "topic": "re__commande__14128_confirm_e",
-      "topic_label": "Re: Commande #14128 confirmée",
-      "situation": "Re: Commande #14128 confirmée",
-      "response_template": "Bonjour Sébastien,\n\nVotre commande #14128 est bien en cours de préparation et sera expédiée très prochainement. Vous recevrez automatiquement votre lien de suivi dès la prise en charge par le transporteur, avec une livraison estimée entre le 9 et le 11 décembre au point relais LE CHIQUITO.\n\nConcernant la carte cadeau de 50 €, elle est envoyée par email séparément le lendemain de la commande. Vérifiez vos indésirables (spam), elle a pu s'y glisser. Si vous ne la trouvez pas, revenez vers nous et nous ferons le nécessaire.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
     },
     {
       "topic": "re__bottines_wayne_bordeaux",
