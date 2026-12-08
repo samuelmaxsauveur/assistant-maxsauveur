@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_07_16_15_27",
+      "topic_label": "Form name Form submitted 2026-12-07 16:15:27",
+      "situation": "Form name Form submitted 2026-12-07 16:15:27",
+      "response_template": "Bonjour Roger,\n\nVous avez raison. Dans le cas d'un retour intégral de commande, les frais de livraison sont bien remboursés. Il nous reste 19 € à vous restituer sur votre Payplug.\n\nNous transmettons cela pour régularisation et revenons vers vous dès que c'est fait.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__14128_confirm_e",
       "topic_label": "Re: Commande #14128 confirmée",
       "situation": "Re: Commande #14128 confirmée",
