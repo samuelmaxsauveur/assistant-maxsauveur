@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_07_20_30_05",
+      "topic_label": "Form name Form submitted 2026-12-07 20:30:05",
+      "situation": "Form name Form submitted 2026-12-07 20:30:05",
+      "response_template": "Bonjour Cécile,\n\nPas de problème : nous étendons le délai de retour à 30 jours pour les cadeaux de Noël. Si la ceinture ne convient pas, le bénéficiaire pourra nous la retourner pour un avoir. En revanche, un remboursement ne sera pas possible dans ce cadre.\n\nBelles fêtes !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "mocassin_paul___recommandation_pointure",
       "topic_label": "Mocassin Paul - Recommandation Pointure",
       "situation": "Mocassin Paul - Recommandation Pointure",
