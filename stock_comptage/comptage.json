@@ -1,0 +1,273 @@
+{
+  "entrees": [
+    {
+      "modele": "Penny Loafer noir/blanc",
+      "pointures": {
+        "44": 1
+      },
+      "source": "",
+      "texte": "44",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Logger Boots bordeaux",
+      "pointures": {
+        "42": 1
+      },
+      "source": "",
+      "texte": "42",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Springsteen Boots cuir marron",
+      "pointures": {
+        "43": 1
+      },
+      "source": "",
+      "texte": "43",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Plento (?)",
+      "pointures": {
+        "43": 2,
+        "44": 1
+      },
+      "source": "",
+      "texte": "43 x2 44",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Springsteen cuir grainé marron",
+      "pointures": {
+        "42": 2,
+        "43": 3
+      },
+      "source": "",
+      "texte": "43 x3 42 x2",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Springsteen Boots daim beige",
+      "pointures": {
+        "40": 2,
+        "41": 2,
+        "41.5": 2,
+        "42.5": 1,
+        "43": 6,
+        "44": 6,
+        "45": 1
+      },
+      "source": "",
+      "texte": "41 41.5 40 41 43 43 42.5 43 43 43 44 44 44 44 44 40 41.5 45 44 43",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Paul cuir marron",
+      "pointures": {
+        "41": 1,
+        "42": 1,
+        "43": 1
+      },
+      "source": "",
+      "texte": "42 43 41",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Paul cuir grainé marron ❓",
+      "pointures": {
+        "40": 3,
+        "41": 3,
+        "41.5": 1,
+        "42": 7,
+        "42.5": 2,
+        "43": 7,
+        "44": 4,
+        "45": 1
+      },
+      "source": "",
+      "texte": "42 43 45 44 44 43 43 43 43 42 40 42 44 42.5 40 42 40 42 41 41 44 42 43 43 42 41 41.5 42.5",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Paul vache marron/noir",
+      "pointures": {
+        "42.5": 1,
+        "43": 1
+      },
+      "source": "",
+      "texte": "43 42.5",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Paul daim léopard",
+      "pointures": {
+        "40": 1
+      },
+      "source": "",
+      "texte": "40",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Paul cuir grainé noir",
+      "pointures": {
+        "41": 2,
+        "41.5": 2,
+        "42": 9,
+        "42.5": 2,
+        "43": 8,
+        "44": 4,
+        "45": 1
+      },
+      "source": "",
+      "texte": "42 41.5 42.5 42 42 44 44 42 44 43 43 42 41.5 42 42 42 43 43 42.5 42 43 41 41 43 43 43 45 44",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Mick Jagger cuir pony marron",
+      "pointures": {
+        "39": 1,
+        "40": 3,
+        "41": 2,
+        "43": 2
+      },
+      "source": "",
+      "texte": "43 40 40 43 41 40 41 39",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Mick Jagger cuir noir",
+      "pointures": {
+        "37": 2,
+        "41.5": 1
+      },
+      "source": "",
+      "texte": "37 41.5 37",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Wood cuir noir",
+      "pointures": {
+        "42": 3,
+        "43": 1,
+        "44": 3,
+        "44.5": 1
+      },
+      "source": "",
+      "texte": "42 44.5 43 44 44 44 42 42",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Wood cuir marron",
+      "pointures": {
+        "42": 1,
+        "44": 1
+      },
+      "source": "",
+      "texte": "44 42",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Brogues daim marron noisette",
+      "pointures": {
+        "43": 2,
+        "44": 1
+      },
+      "source": "",
+      "texte": "44 43 43",
+      "ajoute_le": "2026-12-08T11:51:20"
+    },
+    {
+      "modele": "Deck pony vache",
+      "pointures": {
+        "40": 1,
+        "41": 1,
+        "46": 1
+      },
+      "source": "",
+      "texte": "46 41 40",
+      "ajoute_le": "2026-12-08T11:51:21"
+    },
+    {
+      "modele": "Chelsea Chapman cuir grainé bordeaux",
+      "pointures": {
+        "41.5": 1,
+        "43": 1
+      },
+      "source": "",
+      "texte": "41.5 43",
+      "ajoute_le": "2026-12-08T11:51:21"
+    },
+    {
+      "modele": "Poel cuir grainé marron (= Paul ?)",
+      "pointures": {
+        "42": 2,
+        "43": 5,
+        "44": 2,
+        "45": 1
+      },
+      "source": "",
+      "texte": "44 43 43 44 43 43 43 45 42 42",
+      "ajoute_le": "2026-12-08T11:51:21"
+    },
+    {
+      "modele": "Chelsea Chapman cuir noir ❓",
+      "pointures": {
+        "42": 1,
+        "42.5": 1,
+        "43": 3
+      },
+      "source": "",
+      "texte": "42 43 42.5 43 43",
+      "ajoute_le": "2026-12-08T11:51:21"
+    },
+    {
+      "modele": "Deck cuir grainé noir",
+      "pointures": {
+        "41": 1,
+        "42": 2,
+        "43": 2,
+        "44": 3
+      },
+      "source": "",
+      "texte": "44 42 44 44 43 42 43 41",
+      "ajoute_le": "2026-12-08T11:51:21"
+    },
+    {
+      "modele": "Boots Miller",
+      "pointures": {
+        "41": 1,
+        "43": 1
+      },
+      "source": "",
+      "texte": "41 43",
+      "ajoute_le": "2026-12-08T11:51:21"
+    },
+    {
+      "modele": "Boots Poel cuir noir",
+      "pointures": {
+        "40": 1,
+        "41": 1,
+        "43": 3,
+        "43.5": 1
+      },
+      "source": "",
+      "texte": "40 43 43 43.5 41 43",
+      "ajoute_le": "2026-12-08T11:51:21"
+    },
+    {
+      "modele": "Boots Poel taupe",
+      "pointures": {
+        "41": 1,
+        "42": 1,
+        "43": 1,
+        "43.5": 1,
+        "44": 3,
+        "45": 1
+      },
+      "source": "",
+      "texte": "42 44 44 43 41 43.5 45 44",
+      "ajoute_le": "2026-12-08T11:51:21"
+    }
+  ]
+}
