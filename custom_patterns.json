@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "mocassin_paul___recommandation_pointure",
+      "topic_label": "Mocassin Paul - Recommandation Pointure",
+      "situation": "Mocassin Paul - Recommandation Pointure",
+      "response_template": "Bonjour Antoine,\n\nAvec 27,8 cm (ajout des 0,2 cm inclus), notre guide vous place en 43.\n\nSur le Paul, qui chausse serré au départ, le 43 est la bonne taille. Si vous avez un pied un peu plus fort ou un cou-de-pied développé, le 43,5 peut aussi convenir.\n\nUn point à anticiper sur ce modèle : la sensation sera un peu serrée au premier port, c'est tout à fait normal et nécessaire pour le maintien sans lacets. Le cuir et la semelle en liège se moulent progressivement au pied après quelques sorties.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande_14080",
       "topic_label": "Re: Commande 14080",
       "situation": "Re: Commande 14080",
