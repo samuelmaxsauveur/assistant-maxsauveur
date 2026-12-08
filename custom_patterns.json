@@ -2,6 +2,22 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__merci_pour_votre_message___quelques_informations_utiles_",
+      "topic_label": "Re: Merci pour votre message - Quelques informations utiles Re: Commande 13386",
+      "situation": "Re: Merci pour votre message - Quelques informations utiles Re: Commande 13386",
+      "response_template": "Bonjour Pierre-Louis,\n\nVotre Wico est en cours d'expédition via Chronopost : nous ne pouvons plus l'intercepter à ce stade.\n\nÀ réception, si vous souhaitez nous la retourner pour un remboursement, voici la procédure :\n\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « remboursement »)\n2. Glissez-le dans le colis et expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle de la paire, nous procéderons au remboursement de 258,75 € sur votre Visa.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 5
+    },
+    {
+      "topic": "retour_procedure",
+      "topic_label": "Procédure de retour",
+      "situation": "Client demande comment retourner un article, incluant retours partiels où certains articles sont gardés et d'autres retournés. Inclut modalités complètes, adresse, bon de retour, traitement des cartes cadeaux en cas de retour partiel.",
+      "response_template": "Bonjour [Prénom],\n\nPas de problème pour organiser ce retour. Voici la procédure complète :\n\n**Étape 1 : Téléchargez le bon de retour**\nRendez-vous sur : https://maxsauveur.com/pages/livraison-et-retour\n\n**Étape 2 : Remplissez le bon de retour**\nComplétez le formulaire avec :\n- Vos nom et prénom\n- Le numéro de votre commande\n- La raison du retour : « avoir », « remboursement », « défaut fabrication » ou « échange »\n\n**Étape 3 : Emballez soigneusement**\nMettez la paire (ou ceinture) dans sa boîte d'origine, glissez le bon de retour à l'intérieur du colis, et emballez l'ensemble.\n\n**Étape 4 : Expédiez à notre adresse logistique**\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace. Certains transporteurs rejettent le format « 13 170 ».\n\n**Frais de retour**\nLes frais de retour sont à votre charge, sauf en cas de défaut de fabrication avéré, erreur de notre part (mauvais article/taille expédié), ou échange de pointure pendant les promotions Mad Max.\n\n**Retours partiels**\nSi vous retournez uniquement certains articles, précisez clairement sur le bon de retour quels articles reviennent et lesquels restent chez vous. Les articles gardés ne seront pas remboursés. Les cartes cadeaux associées à la commande seront désactivées ou leur montant déduit du remboursement si elles ont déjà été utilisées.\n\n**Délais de traitement**\nDès réception et contrôle de la paire/ceinture en état neuf dans sa boîte, nous traitons votre demande sous 10 jours ouvrés. Le remboursement s'effectue sur votre moyen de paiement d'origine.",
+      "key_points": "Ton clair, rassurant, pratique. CRITIQUE : code postal 13170 SANS ESPACE. Bon de retour OBLIGATOIRE à l'intérieur avec motif précisé. Frais à charge du client sauf défaut/erreur/échange Mad Max. Pour retours partiels : préciser sur le bon quels articles reviennent. Cartes cadeaux : désactivation ou déduction du remboursement si utilisées. Délai 10 jours ouvrés après réception et contrôle.",
+      "example_count": 59
+    },
+    {
       "topic": "re__retour_commande__14116",
       "topic_label": "Re: Retour commande #14116",
       "situation": "Re: Retour commande #14116",
@@ -258,14 +274,6 @@
       "example_count": 77
     },
     {
-      "topic": "retour_procedure",
-      "topic_label": "Procédure de retour",
-      "situation": "Client demande comment retourner un article. Inclut modalités complètes de retour, frais à charge, adresse d'expédition, bon de retour à télécharger. Cas spécifique : erreur de préparation justifiant prise en charge ou étiquette prépayée. Inclut aussi les retours de ceintures.",
-      "response_template": "Bonjour [Prénom],\n\nPas de problème pour organiser ce retour. Voici la procédure complète :\n\n**Étape 1 : Téléchargez le bon de retour**\nRendez-vous sur : https://maxsauveur.com/pages/livraison-et-retour\n\n**Étape 2 : Remplissez le bon de retour**\nComplétez le formulaire avec :\n- Vos nom et prénom\n- Le numéro de votre commande\n- La raison du retour : « avoir », « remboursement », « défaut fabrication » ou « échange »\n\n**Étape 3 : Emballez soigneusement**\nMettez la paire (ou ceinture) dans sa boîte d'origine, glissez le bon de retour à l'intérieur du colis, et emballez l'ensemble.\n\n**Étape 4 : Expédiez à notre adresse logistique**\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace. Certains transporteurs rejettent le format « 13 170 ».\n\n**Frais de retour**\nLes frais de retour sont à votre charge, sauf en cas de défaut de fabrication avéré, erreur de notre part (mauvais article/taille expédié), ou échange de pointure pendant les promotions Mad Max.\n\n**Délais de traitement**\nDès réception et contrôle de la paire/ceinture en état neuf dans sa boîte, nous traitons votre demande sous 3-5 jours ouvrés.",
-      "key_points": "Ton clair, rassurant, pratique. CRITIQUE : code postal 13170 SANS ESPACE — certains transporteurs rejettent « 13 170 ». Bon de retour OBLIGATOIRE à l'intérieur du colis avec motif précisé. Frais TOUJOURS à charge du client sauf défaut, erreur de préparation, ou échange pointure Mad Max. Délai 3-5 jours ouvrés après réception et contrôle. Paire/ceinture doit être neuve et dans sa boîte.",
-      "example_count": 58
-    },
-    {
       "topic": "form_name_form_submitted_2026_12_05_12_04_34",
       "topic_label": "Form name Form submitted 2026-12-05 12:04:34",
       "situation": "Form name Form submitted 2026-12-05 12:04:34",
@@ -464,14 +472,6 @@
       "response_template": "Bonjour Franck,\n\nLe Paul Cuir Noir en 42,5 est épuisé pour le moment. Nous attendons un réassort, mais il ne devrait pas arriver avant fin décembre.\n\nSi vous êtes prêt à patienter jusqu'à cette date, dès que la pointure est disponible je vous préviens pour que vous puissiez commander.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__merci_pour_votre_message___quelques_informations_utiles_",
-      "topic_label": "Re: Merci pour votre message - Quelques informations utiles Re: Rétractation commande 13992",
-      "situation": "Re: Merci pour votre message - Quelques informations utiles Re: Rétractation commande 13992",
-      "response_template": "Bonjour Kévin,\n\nNous ne pouvons confirmer le traitement de votre rétractation qu'à la réception de la paire dans notre entrepôt.\n\nDès que nous l'avons reçue et contrôlée, nous revenons vers vous pour la suite.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 4
     },
     {
       "topic": "re__mise_en_demeure_de_remboursement___preuves_de_d_p_t_et_d",
