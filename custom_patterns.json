@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "votre_commande_max_sauveur___information_importante",
+      "topic_label": "Votre commande Max Sauveur — information importante",
+      "situation": "Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Manuela,\n\nVotre commande #14196 est bien enregistrée, mais nous ne sommes pas en mesure de vous expédier votre ceinture Liam Cuir Noir dans les délais habituels. Suite à une mauvaise synchronisation des stocks, le réassort arrive la semaine prochaine, ce qui va décaler un peu l'envoi.\n\nNous vous présentons nos excuses pour ce retard.\n\nDès réception du stock, votre commande est prioritaire et vous recevrez automatiquement votre lien de suivi par email.\n\nN'hésitez pas à revenir vers nous si vous avez la moindre question.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 5
+    },
+    {
       "topic": "re__peter_a____chaussures_mocassin_cuir_grain__blanc___45_es",
       "topic_label": "Re: Peter A. - Chaussures Mocassin Cuir Grainé Blanc - 45 est de retour en stock !",
       "situation": "Re: Peter A. - Chaussures Mocassin Cuir Grainé Blanc - 45 est de retour en stock !",
@@ -520,14 +528,6 @@
       "response_template": "Bonjour Delphine,\n\nPas besoin de sortir le mètre ruban en douce ! Avec ses derbies Bobbies en 44, on part sur du 44 sans prendre de risque. Si ça ne va pas à l'essayage, on fait l'échange rapidement.\n\nBonne commande et belles fêtes !\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "votre_commande_max_sauveur___information_importante",
-      "topic_label": "Votre commande Max Sauveur — information importante",
-      "situation": "Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Malory,\n\nVotre commande #14177 est bien enregistrée, mais nous avons un problème à vous signaler : suite à une mauvaise synchronisation des stocks, la Chelsea Chapman Cuir Noir en 42 n'est plus disponible à l'expédition.\n\nLa bonne nouvelle, c'est que nous avons le 42,5 en stock. Et sur ce modèle en particulier, ce n'est pas anodin : la Chapman chausse de façon assez ajustée, donc le 42,5 convient souvent très bien à des pieds qui font normalement du 42. Si vous êtes à l'aise avec cette idée, nous pouvons expédier le 42,5 sans délai.\n\nSi vous préférez ne pas prendre ce risque, nous procédons bien sûr à un remboursement intégral de votre commande.\n\nDites-nous ce que vous préférez et nous nous occupons du reste immédiatement.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 4
     },
     {
       "topic": "re__fwd__re__fwd__une_commande__14097_a__t__livr_e",
