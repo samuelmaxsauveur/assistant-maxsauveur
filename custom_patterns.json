@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__retour_commande__14116",
+      "topic_label": "Re: Retour commande #14116",
+      "situation": "Re: Retour commande #14116",
+      "response_template": "Bonjour Florian,\n\nVoici la procédure pour ce retour partiel.\n\nRenvoyez uniquement les boots Springsteen (42) et les embauchoirs. La ceinture Jesse reste chez vous. La carte cadeau de 50 € sera désactivée (ou ses 50 € déduits du remboursement si elle a déjà été utilisée).\n\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « remboursement »)\n2. Glissez-le dans le colis avec les boots et les embauchoirs\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous procéderons au remboursement sur votre moyen de paiement d'origine.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__fwd__re__re__une_commande__11763_est_en_transit",
       "topic_label": "Re: Fwd: Re: Re: Une commande #11763 est en transit",
       "situation": "Re: Fwd: Re: Re: Une commande #11763 est en transit",
