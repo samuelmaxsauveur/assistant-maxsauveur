@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__peter_a____chaussures_mocassin_cuir_grain__blanc___45_es",
+      "topic_label": "Re: Peter A. - Chaussures Mocassin Cuir Grainé Blanc - 45 est de retour en stock !",
+      "situation": "Re: Peter A. - Chaussures Mocassin Cuir Grainé Blanc - 45 est de retour en stock !",
+      "response_template": "Salut Thibaut,\n\nC'est tout à fait normal : le Peter A. Cuir Grainé Blanc est un tout nouveau modèle, les photos n'ont pas encore été mises en ligne. Elles arrivent très prochainement.\n\nEn attendant, si tu veux avoir un aperçu du style général, le Peter A. existe aussi en d'autres coloris sur le site, la forme est identique.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__re__max_sauveur___service_client",
       "topic_label": "Re: Re: Re: Re: Max Sauveur — Service Client",
       "situation": "Re: Re: Re: Re: Max Sauveur — Service Client",
