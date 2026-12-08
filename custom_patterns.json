@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "remboursement_commande_13596",
+      "topic_label": "REMBOURSEMENT Commande 13596",
+      "situation": "REMBOURSEMENT Commande 13596",
+      "response_template": "Bonjour Alexandre,\n\nVotre commande a bien été expédiée le 4 décembre via Chronopost. Voici votre lien de suivi pour suivre l'acheminement en temps réel :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR752945552TS\n\nN'hésitez pas à revenir vers nous si vous avez la moindre question.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande_14074",
       "topic_label": "Commande 14074",
       "situation": "Commande 14074",
