@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "taille_de_chaussures",
+      "topic_label": "Taille de chaussures",
+      "situation": "Taille de chaussures",
+      "response_template": "Bonjour Amandine,\n\nAvec 25,5 cm (mesure déjà ajustée), la Deck chaussant légèrement grand, je vous recommande le **40** pour votre conjoint.\n\nBonne nouvelle côté stock : le 40 est disponible en Bordeaux et en Marron. En revanche, il est épuisé en Noir Grainé.\n\nN'hésitez pas également à commander une semelle pour ajuster le chaussant et lui faire essayer si nécessaire.\n\nBonne journée !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__votre_commande_max_sauveur___information_importante",
       "topic_label": "Re: Votre commande Max Sauveur — information importante",
       "situation": "Re: Votre commande Max Sauveur — information importante",
