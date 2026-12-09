@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__votre_commande_max_sauveur___information_importante",
+      "topic_label": "Re: Votre commande Max Sauveur — information importante",
+      "situation": "Re: Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Christine,\n\nParfait, votre commande a bien été mise à jour : la Jamie Ceinture en Cuir Noir en 90 cm vous sera expédiée très prochainement.\n\nPour nous faire pardonner cet imprévu sur la marron, nous vous rembourserons les frais de port dès l'expédition de votre colis.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 5
+    },
+    {
       "topic": "ceintures",
       "topic_label": "Ceintures",
       "situation": "Ceintures",
@@ -32,14 +40,6 @@
       "response_template": "Bonjour Antoine,\n\nLe 43,5 n'est pas disponible dans le Paul marron, ce coloris ne se fait pas dans cette demi-pointure.\n\nLe 43 est bien en stock si vous souhaitez passer commande.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__votre_commande_max_sauveur___information_importante",
-      "topic_label": "Re: Votre commande Max Sauveur — information importante",
-      "situation": "Re: Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Lenny,\n\nAvec 26 cm, le 41,5 vous conviendra tout à fait.\n\nEn Chelsea Chapman bordeaux, il nous reste le 41,5 et du 43, 44 en noir.\n\nDites-nous comment vous souhaitez procéder !\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 4
     },
     {
       "topic": "re__re__re___14134_et__14135",
