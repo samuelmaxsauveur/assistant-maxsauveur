@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "ceintures",
+      "topic_label": "Ceintures",
+      "situation": "Ceintures",
+      "response_template": "Bonjour Chakir,\n\nVotre Morricone en cuir de veau noir (commande #13630) est bien en précommande, avec une livraison prévue pour mi-décembre 2026. Vous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nSur le Jonas, le modèle est toujours disponible en cuir noir et en daim marron sur le site, selon les tailles. Je vous invite à vérifier directement sur la fiche produit pour votre taille.\n\nEt oui, de nouveaux modèles arrivent, mais à partir de mars. Nos abonnés newsletter seront informés en priorité.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 7
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_09_10_30_03",
       "topic_label": "Form name Form submitted 2026-12-09 10:30:03",
       "situation": "Form name Form submitted 2026-12-09 10:30:03",
@@ -3600,14 +3608,6 @@
       "response_template": "Bonjour Guillaume,\n\nMerci pour votre message.\n\nNous ne pouvons pas modifier le prix d'une commande une fois passée et payée, quelle que soit la promotion lancée ensuite. C'est une règle que nous appliquons de façon uniforme.\n\nCe que vous avez eu en commandant en avance, c'est le choix et la priorité sur votre pointure : le Paul Grainé Marron en 45 est une taille rare, et elle était disponible pour vous à ce moment-là.\n\nPour la suite, nous vous offrons volontiers 10% sur votre prochaine commande. \n\nCordialement\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "ceintures",
-      "topic_label": "Spécificités ceintures et échanges",
-      "situation": "Client demande sa taille de ceinture, souhaite échanger pour une autre taille ou couleur, pose une question sur les spécificités (longueur, boucle, ajustement). Inclut vérifications de stock et caractéristiques de coupe.",
-      "response_template": "Bonjour [Prénom],\n\n**DÉTERMINER LA BONNE TAILLE**\n\nPour trouver votre taille de ceinture, la règle est simple : la taille correspond à la distance entre l'ardillon et le trou du milieu (sur 5 trous).\n\nEn pratique :\n- Pour un pantalon taille 40/42 → tour de taille ~85/90 cm → recommander 95 cm\n- Pour un pantalon taille 38 → tour de taille ~80/85 cm → recommander 90 cm\n\nChaque taille propose plusieurs trous, ce qui permet une marge des deux côtés pour un ajustement confortable.\n\n**CARACTÉRISTIQUES DE COUPE**\n\nCertains modèles présentent une largeur variable selon l'emplacement (exemple : la ceinture Jonas) :\n- 2 cm au niveau de la boucle et du bout\n- 2,5 cm sur la partie centrale\n\nC'est une caractéristique propre au style et qui lui donne ce galbe particulier. La description du site fait référence à la largeur aux extrémités.\n\n**POUR UN ÉCHANGE DE CEINTURE**\n\nPas de souci. Voici la procédure :\n1. Téléchargez et complétez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (indiquez « avoir »)\n2. Emballez soigneusement la ceinture avec le bon à l'intérieur\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous générons un avoir que vous pourrez utiliser pour commander la bonne taille ou la couleur souhaitée.",
-      "key_points": "Ton friendly et rassurant. Toujours expliquer la règle de mesure (ardillon-trou du milieu) plutôt que de demander la pointure. Pour les échanges : système d'avoir uniquement, même produit même couleur (sauf ajustement stock). Ne pas proposer de frais de retour gratuits sauf erreur de préparation.",
-      "example_count": 6
     },
     {
       "topic": "annuler_commande__13407",
