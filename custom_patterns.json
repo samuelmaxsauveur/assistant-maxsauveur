@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__votre_commande_max_sauveur___information_importante",
+      "topic_label": "Re: Votre commande Max Sauveur — information importante",
+      "situation": "Re: Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Lenny,\n\nAvec 26 cm, le 41,5 vous conviendra tout à fait.\n\nEn Chelsea Chapman bordeaux, il nous reste le 41,5 et du 43, 44 en noir.\n\nDites-nous comment vous souhaitez procéder !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 4
+    },
+    {
       "topic": "re__re__re___14134_et__14135",
       "topic_label": "Re: Re: Re: #14134 et #14135",
       "situation": "Re: Re: Re: #14134 et #14135",
@@ -328,14 +336,6 @@
       "response_template": "Bonjour Michel,\n\nVos Wico partent aujourd'hui ! Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nBonne réception,\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__votre_commande_max_sauveur___information_importante",
-      "topic_label": "Re: Votre commande Max Sauveur — information importante",
-      "situation": "Re: Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Malory,\n\nLa commande a bien été mise à jour avec le 42,5. Vous recevrez automatiquement un email avec votre lien de suivi dès l'expédition, prévue pour demain. La livraison est estimée entre le 11 et le 15 décembre.\n\nSi la pointure ne vous convient pas à la réception, n'hésitez pas à nous écrire.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 3
     },
     {
       "topic": "conseil_pointure_et_r_assort___mod_le_chapman",
