@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__mocassin_paul___recommandation_pointure",
+      "topic_label": "Re: Mocassin Paul - Recommandation Pointure",
+      "situation": "Re: Mocassin Paul - Recommandation Pointure",
+      "response_template": "Bonjour Antoine,\n\nLe 43,5 n'est pas disponible dans le Paul marron, ce coloris ne se fait pas dans cette demi-pointure.\n\nLe 43 est bien en stock si vous souhaitez passer commande.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__votre_commande_max_sauveur___information_importante",
       "topic_label": "Re: Votre commande Max Sauveur — information importante",
       "situation": "Re: Votre commande Max Sauveur — information importante",
