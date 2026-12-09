@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_09_10_30_03",
+      "topic_label": "Form name Form submitted 2026-12-09 10:30:03",
+      "situation": "Form name Form submitted 2026-12-09 10:30:03",
+      "response_template": "Bonjour Laura,\n\nOui, tout à fait. Nous étendons le délai de retour à 30 jours pour les cadeaux de Noël, ce qui vous laisse le temps de recevoir la paire, de l'essayer et de nous la retourner si la taille ne convient pas.\n\nDans ce cas, nous vous enverrons un avoir du montant de la paire, utilisable pour commander la bonne taille. En revanche, un remboursement ne sera possible que dans les 14 jours suivant la réception.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__une_commande__14112_est_en_transit",
       "topic_label": "RE: Re: RE: Une commande #14112 est en transit",
       "situation": "RE: Re: RE: Une commande #14112 est en transit",
