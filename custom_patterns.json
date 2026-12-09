@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__une_commande__14112_est_en_transit",
+      "topic_label": "RE: Re: RE: Une commande #14112 est en transit",
+      "situation": "RE: Re: RE: Une commande #14112 est en transit",
+      "response_template": "Bonjour Baptiste,\n\nNous avons eu une réponse de Chronopost : il n'est pas possible de changer de point relais une fois le colis livré en agence.\n\nDeux options s'offrent à vous :\n\n1. Appeler directement le point relais et leur demander de mettre le colis de côté pour que vous puissiez venir le récupérer.\n2. Leur demander de nous le retourner immédiatement, et nous vous réexpédions ensuite vers un point relais de votre choix.\n\nDites-nous quelle option vous préférez.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__mocassin_paul___recommandation_pointure",
       "topic_label": "Re: Mocassin Paul - Recommandation Pointure",
       "situation": "Re: Mocassin Paul - Recommandation Pointure",
