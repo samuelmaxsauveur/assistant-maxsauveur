@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "votre_commande_max_sauveur___information_importante",
+      "topic_label": "Votre commande Max Sauveur — information importante",
+      "situation": "Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Lenny,\n\nVotre commande de la Chelsea Chapman Cuir Grainé Bordeaux en 42 est bien enregistrée, mais nous venons de constater que cette pointure n'est plus disponible en stock. Nous ne sommes donc pas en mesure de vous l'expédier.\n\nNous avons en revanche la même paire en 41,5. Si vous pouvez nous donner la longueur de votre pied en cm (pied nu, talon contre un mur, en marquant le bout du gros orteil), nous pouvons vous dire si le 41,5 conviendra ou non.\n\nSi cette option ne vous convient pas, nous procédons bien sûr au remboursement intégral de votre commande.\n\nToutes nos excuses pour cet imprévu.\n\nCordialement\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 8
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_08_17_14_28",
       "topic_label": "Form name Form submitted 2026-12-08 17:14:28",
       "situation": "Form name Form submitted 2026-12-08 17:14:28",
@@ -80,14 +88,6 @@
       "response_template": "Bonjour Matthieu,\n\nNous avons bien reçu votre retour (Powell - Chaussures Boots Cuir Grainé Marron, pointure 44) et votre demande de remboursement est enregistrée. On s'en occupe.\n\nPar simple curiosité, au-delà du problème de taille, est-ce qu'il y a un détail sur le modèle (le cuir, la forme ou le style) qui ne vous a pas totalement convaincu ?\n\nOn essaie de comprendre si une autre pièce de la collection pourrait mieux vous correspondre, que vous soyez plutôt dans une recherche d'esthétique précise ou de durabilité.\n\n=> Si une autre pointure ou un autre modèle vous tente, voici ce qu'on peut faire : nous vous envoyons un avoir de 445 €, soit le prix de votre paire (410 €) et 35 € offerts par la maison. Il est valable 6 mois sur toute la collection, chaussures et ceintures, et la livraison de votre nouvelle commande est offerte, à l'adresse de votre choix.\n\nAutrement dit, vous repartez avec une nouvelle pièce sans rien débourser, et 35 € de plus en poche.\n\nDites-moi simplement si vous préférez cette option ou si nous validons le remboursement initial sur votre compte. Sans réponse de votre part d'ici le mardi 15 décembre, nous procéderons au remboursement.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "votre_commande_max_sauveur___information_importante",
-      "topic_label": "Votre commande Max Sauveur — information importante",
-      "situation": "Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Christine,\n\nVotre commande #14212 est bien enregistrée, et nous vous remercions pour votre confiance.\n\nMalheureusement, suite à une mauvaise synchronisation de nos stocks, la ceinture Jamie en marron n'est plus disponible et nous ne sommes pas en mesure de vous l'expédier. Nous en sommes vraiment navrés.\n\nDeux options s'offrent à vous :\n\n**Un produit de substitution** : si une autre ceinture de notre collection vous fait de l'œil, nous serions ravis de vous orienter. N'hésitez pas à nous indiquer vos préférences (coloris, style) et nous vous conseillons volontiers.\n\n**Un remboursement complet** : nous remboursons le montant de votre commande sur votre moyen de paiement d'origine, sous quelques jours ouvrés.\n\nDites-nous simplement quelle option vous convient et nous nous occupons du reste immédiatement.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 7
     },
     {
       "topic": "re__peter_a____chaussures_mocassin_cuir_grain__blanc___45_es",
