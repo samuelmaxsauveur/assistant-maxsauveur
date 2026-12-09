@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_08_17_14_28",
+      "topic_label": "Re: Form name Form submitted 2026-12-08 17:14:28",
+      "situation": "Re: Form name Form submitted 2026-12-08 17:14:28",
+      "response_template": "Bonjour Richard,\n\nMerci pour les photos.\n\nUne petite question de notre côté : comment étiez-vous dans la paire en 42 ? Pensez-vous que le 43 vous conviendra ?\n\nNous sommes en train de discuter avec notre atelier au Portugal pour voir s'il ne serait pas plus simple que vous leur retourniez la paire directement et qu'ils vous expédient la bonne pointure de leur côté. Nous revenons vers vous très rapidement avec la marche à suivre.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "taille_de_chaussures",
       "topic_label": "Taille de chaussures",
       "situation": "Taille de chaussures",
