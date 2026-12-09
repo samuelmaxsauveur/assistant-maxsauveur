@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re___14134_et__14135",
+      "topic_label": "Re: Re: Re: #14134 et #14135",
+      "situation": "Re: Re: Re: #14134 et #14135",
+      "response_template": "Bonjour Jordan,\n\nPour le retour de la commande #14134, vous n'envoyez que la Wayne (45) puisque c'est la paire que vous souhaitez retourner. La ceinture Jesse et les embauchoirs peuvent rester chez vous.\n\nPetit point important toutefois : la ceinture Jesse et les embauchoirs vous ont été offerts dans le cadre de l'offre Black Friday, liée à l'achat des boots. Si vous retournez la Wayne pour un **remboursement**, ces deux articles devront revenir avec la paire dans leur état d'origine (non utilisés), sinon leur valeur (169 € + 29 €) sera déduite du remboursement. La carte cadeau de 50 € sera également désactivée, ou ses 50 € déduits si elle a déjà été utilisée.\n\nEn revanche, si vous optez pour un **avoir**, vous conservez vos trois cadeaux.\n\nDites-moi ce que vous préférez, et je vous confirme la marche à suivre.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
