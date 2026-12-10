@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__re___14134_et__14135",
+      "topic_label": "Re: Re: Re: Re: #14134 et #14135",
+      "situation": "Re: Re: Re: Re: #14134 et #14135",
+      "response_template": "Bonjour Jordan,\n\nVotre Wico (#14135) vient d'être expédié ce matin, vous pouvez suivre votre colis ici : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR759171812TS\n\nSur le délai de retour pour la Wayne : malheureusement, nous ne pouvons pas aller au-delà de 14 jours. Ce sont des modèles très demandés et le stock est limité, ce qui ne nous permet pas de bloquer un article plus longtemps.\n\nSi vous souhaitez retourner la Wayne (45), il faudra initier le retour maintenant sans attendre la réception du Wico.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__re__re__une_commande__14112_est_en_transit",
       "topic_label": "RE: Re: RE: Re: RE: Une commande #14112 est en transit",
       "situation": "RE: Re: RE: Re: RE: Une commande #14112 est en transit",
