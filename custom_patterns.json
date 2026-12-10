@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__re__re__une_commande__14112_est_en_transit",
+      "topic_label": "RE: Re: RE: Re: RE: Une commande #14112 est en transit",
+      "situation": "RE: Re: RE: Re: RE: Une commande #14112 est en transit",
+      "response_template": "Bonjour Baptiste,\n\nMerci pour ces précisions. Nous ouvrons une réclamation auprès de Chronopost en tant qu'expéditeur, comme ils vous l'ont indiqué.\n\nNous revenons vers vous dès que nous avons une réponse de leur part.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "info_wico",
       "topic_label": "Info wico",
       "situation": "Info wico",
