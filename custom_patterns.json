@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "info_wico",
+      "topic_label": "Info wico",
+      "situation": "Info wico",
+      "response_template": "Bonjour Alain,\n\nMerci pour ces précisions utiles.\n\nAvant de vous conseiller, j'aurais besoin d'une information : votre Powell en 45, est-il trop grand en longueur ou surtout en largeur ?\n\nLa réponse va orienter la recommandation sur le Wico, qui a un chaussant souple et convient bien aux pieds larges.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "votre_commande_max_sauveur___information_importante",
       "topic_label": "Votre commande Max Sauveur — information importante",
       "situation": "Votre commande Max Sauveur — information importante",
