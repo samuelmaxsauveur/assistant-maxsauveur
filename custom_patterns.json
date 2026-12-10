@@ -2,6 +2,38 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "votre_commande_max_sauveur___information_importante",
+      "topic_label": "Votre commande Max Sauveur — information importante",
+      "situation": "Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Héloïse,\n\nVotre commande #14263 (Jonas - Ceinture Western en Daim Marron - 90) est bien enregistrée, mais nous ne sommes pas en mesure de vous l'expédier : cette taille n'est plus disponible en stock suite à une mauvaise synchronisation de notre côté.\n\nNous avons deux options à vous proposer :\n\nLa taille 85 est disponible. Elle va jusqu'au trou 90 (dernier trou), donc si vous portez habituellement la 90 sur le trou central, le 85 peut tout à fait vous convenir. Si vous souhaitez qu'on vous l'envoie, dites-le nous et on s'en occupe immédiatement.\n\nSi la 85 ne vous convient pas, nous procédons au remboursement intégral de votre commande, sans délai.\n\nDites-nous simplement quelle option vous préférez.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 9
+    },
+    {
+      "topic": "wood___chaussures_derby_golf_cuir_noir",
+      "topic_label": "Wood - Chaussures Derby Golf Cuir Noir",
+      "situation": "Wood - Chaussures Derby Golf Cuir Noir",
+      "response_template": "Bonjour Arthur,\n\nLe Wood Derby Golf Cuir Noir est bien disponible en 43 et en 44, et les deux tailles seront présentes au pop-up.\n\nUn point à garder à l'esprit : le stock n'est pas réservé pour le pop-up. Si l'une des deux tailles est achetée en ligne avant l'événement, elle ne sera plus disponible sur place.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "retour_commande__13882",
+      "topic_label": "Retour commande #13882",
+      "situation": "Retour commande #13882",
+      "response_template": "Bonjour Geoffrey,\n\nMerci pour ces précisions et pour le numéro de suivi.\n\nAvant de faire avancer le dossier, une question : avez-vous bien glissé un bon de retour à l'intérieur du colis ? C'est ce qui permet à notre équipe logistique d'identifier votre retour et de traiter la demande.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_09_19_48_49",
+      "topic_label": "Form name Form submitted 2026-12-09 19:48:49",
+      "situation": "Form name Form submitted 2026-12-09 19:48:49",
+      "response_template": "Bonjour Thomas,\n\nNous avons bien reçu votre colis retour. Le traitement sera effectué la semaine prochaine, dans un délai maximum de 14 jours à compter de la réception en entrepôt. Vous recevrez un email de confirmation dès que c'est fait.\n\nPour la taille de ceinture : avec 70 cm de tour de taille, le 75 était effectivement un peu juste. Je vous conseille le 85, le 80 étant épuisé en ce moment. Le 85 vous donnera un confort supplémentaire avec de la marge pour ajuster selon votre tenue.\n\nBonne journée !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
@@ -120,14 +152,6 @@
       "response_template": "Bonjour [Prénom],\n\n**Situation de stock :**\nLe [MODÈLE] en [VARIANTE] taille [TAILLE] [est bien disponible sur notre site / n'est malheureusement pas disponible actuellement].\n\n[SI DISPONIBLE]\nVous pouvez passer commande directement. Votre colis partira en livraison selon notre calendrier habituel. Vous recevrez un lien de suivi dès l'expédition.\n\n[SI INDISPONIBLE ET ALTERNATIVE DISPONIBLE]\nNous avons en revanche la même paire en [TAILLE ALTERNATIVE]. Si vous pouvez nous donner la longueur de votre pied en cm (pied nu, talon contre un mur, en marquant le bout du gros orteil), nous pouvons vous dire si cette taille conviendra ou non.\n\n[SI INDISPONIBLE ET RÉASSORT PRÉVU]\nNous prévoyons un réassort en [PÉRIODE : mi-janvier, fin janvier, etc.]. Je vous recommande d'activer l'alerte pointure directement sur la fiche produit : vous serez notifié dès que votre taille revient en stock.\n\n[SI INDISPONIBLE ET RUPTURE DÉFINITIVE / FIN DE SÉRIE]\nMalheureusement, ce modèle en [VARIANTE] [COULEUR] est en fin de série : il n'y aura pas de réassort.\n\n[SI REMBOURSEMENT PROPOSÉ]\nSi cette option ne vous convient pas, nous procédons bien sûr au remboursement intégral de votre commande. Toutes nos excuses pour cet imprévu.\n\nCordialement,\nJohn – Service Client – Max Sauveur",
       "key_points": "Ton : transparent et pratique. Ne JAMAIS s'engager sur date de réassort incertaine — dire « pas de date ferme » ou « mi-janvier » plutôt que de décevoir. Toujours proposer l'alerte pointure comme solution prioritaire. Fins de série = aucun réassort. Accepter qu'une taille ne revienne jamais, expliquer les collections limitées. AVANT de proposer un remboursement, diagnostiquer si une autre taille pourrait convenir en demandant la longueur du pied en cm.",
       "example_count": 59
-    },
-    {
-      "topic": "votre_commande_max_sauveur___information_importante",
-      "topic_label": "Votre commande Max Sauveur — information importante",
-      "situation": "Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Lenny,\n\nVotre commande de la Chelsea Chapman Cuir Grainé Bordeaux en 42 est bien enregistrée, mais nous venons de constater que cette pointure n'est plus disponible en stock. Nous ne sommes donc pas en mesure de vous l'expédier.\n\nNous avons en revanche la même paire en 41,5. Si vous pouvez nous donner la longueur de votre pied en cm (pied nu, talon contre un mur, en marquant le bout du gros orteil), nous pouvons vous dire si le 41,5 conviendra ou non.\n\nSi cette option ne vous convient pas, nous procédons bien sûr au remboursement intégral de votre commande.\n\nToutes nos excuses pour cet imprévu.\n\nCordialement\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 8
     },
     {
       "topic": "form_name_form_submitted_2026_12_08_17_14_28",
@@ -1550,14 +1574,6 @@
       "topic_label": "Demande d’échange – Commande n°13934",
       "situation": "Demande d’échange – Commande n°13934",
       "response_template": "Bonjour Léandre,\n\nMerci pour la photo. Renvoyez-nous la paire pour que nous puissions constater le problème sur le zip. Voici la procédure :\n\n1. Téléchargez et remplissez le bon de retour sur maxsauveur.com/pages/livraison-et-retour (motif : « défaut fabrication »).\n2. Glissez-le dans le colis et expédiez-le à :\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nDès réception et vérification de la paire, nous vous proposerons selon le cas un échange ou un avoir.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "retour_commande__13882",
-      "topic_label": "Retour commande #13882",
-      "situation": "Retour commande #13882",
-      "response_template": "Bonjour Geoffrey,\n\nNous avons fait le point avec notre équipe logistique : votre retour n'a pas encore été réceptionné de notre côté, nous n'en avons aucune trace pour l'instant.\n\nAvez-vous un numéro de suivi pour ce colis ? Cela nous permettra de localiser le retour et de faire avancer le dossier.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
