@@ -2,18 +2,18 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_08_17_14_28",
+      "topic_label": "Re: Form name Form submitted 2026-12-08 17:14:28",
+      "situation": "Re: Form name Form submitted 2026-12-08 17:14:28",
+      "response_template": "Bonjour Richard,\n\nAvec 28 cm de pied, le 43 est effectivement la bonne pointure pour vous.\n\nPour la suite, voici la marche à suivre :\n\nLa Chelsea Chapman en 42,5 (commande #14068) doit nous être retournée en France. Téléchargez le bon de retour sur maxsauveur.com/pages/livraison-et-retour, glissez-le dans le colis et expédiez la paire à :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nPour le modèle dépareillé (commande #14183), nous revenons vers vous dès que nous avons la confirmation de notre atelier. Attendez notre retour avant de faire quoi que ce soit avec cette paire.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "demande_de_remplacement___boots_wico_cuir_grain__noir___comm",
       "topic_label": "Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
       "situation": "Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
       "response_template": "Bonjour Suthagar,\n\nBonjour Suthagar,\n\nVous avez tout à fait raison, et nous sommes navrés : ce que vous décrivez ne reflète pas notre travail ni les exigences que nous imposons à notre atelier.\n\nNous contactons notre atelier immédiatement pour faire le nécessaire, et nous vous revenons la semaine prochaine avec une solution.\n\nEn attendant, nous prenons en charge le retour de la paire. Vous trouverez ci-joint une étiquette prépayée. Emballez soigneusement les boots et déposez le colis à La Poste. Pas besoin de bon de retour supplémentaire.\n\nUne précision importante : merci de ne pas déposer la paire directement au pop-up. Notre centre logistique et notre boutique éphémère fonctionnent de façon indépendante, et pour que votre dossier soit traité correctement, la paire doit transiter par notre entrepôt via l'étiquette jointe.\n\nDès réception et retour de l'atelier, nous vous proposons la suite.\n\n\nVoici la procédure :\n\n1. Imprimez l'étiquette de retour prépayée ci-dessous et collez-la sur le colis :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-09/LABEL-0e43668e-1fc8-46ba-bf5d-27dd2233d410-1796845982957-6A08476197620.pdf\n\n2. Téléchargez et complétez le bon de retour disponible ici : https://maxsauveur.com/pages/livraison-et-retour\nIndiquez comme motif : \"réparation\".\nNotez également votre référence de réparation : #13943_REPARATION\n\n3. Glissez le bon de retour à l'intérieur du colis et expédiez-le à :\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nN'hésitez pas si vous avez la moindre question.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__form_name_form_submitted_2026_12_08_17_14_28",
-      "topic_label": "Re: Form name Form submitted 2026-12-08 17:14:28",
-      "situation": "Re: Form name Form submitted 2026-12-08 17:14:28",
-      "response_template": "Bonjour Richard,\n\nMerci pour les photos.\n\nUne petite question de notre côté : comment étiez-vous dans la paire en 42 ? Pensez-vous que le 43 vous conviendra ?\n\nNous sommes en train de discuter avec notre atelier au Portugal pour voir s'il ne serait pas plus simple que vous leur retourniez la paire directement et qu'ils vous expédient la bonne pointure de leur côté. Nous revenons vers vous très rapidement avec la marche à suivre.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
