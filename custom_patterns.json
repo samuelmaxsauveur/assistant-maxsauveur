@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__14089_confirm_e",
+      "topic_label": "Re: Commande #14089 confirmée",
+      "situation": "Re: Commande #14089 confirmée",
+      "response_template": "Hi Slaven,\n\nThank you for following up. Our logistics team investigated your order today and we just found out the situation, which is why you're only hearing from us now. We're genuinely sorry for the late notice.\n\nUnfortunately, the Brogues Derby Cuir Noir in size 45 is no longer available, and your order has not been shipped as a result.\n\nWe have two options for you:\n\n1. Wait for the restock, expected at the end of January\n2. Switch to the Brogues Derby Cuir Grainé Noir, also available in size 45, which we can ship right away\n\nJust let us know which you prefer and we'll take it from there.\n\nJohn – Customer Care – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__re___14134_et__14135",
       "topic_label": "Re: Re: Re: Re: #14134 et #14135",
       "situation": "Re: Re: Re: Re: #14134 et #14135",
