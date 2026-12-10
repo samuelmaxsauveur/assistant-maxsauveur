@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__10789___bottines_dakota_noires___d_collement_d",
+      "topic_label": "Re: Commande #10789 – Bottines Dakota noires : décollement de la trépointe",
+      "situation": "Re: Commande #10789 – Bottines Dakota noires : décollement de la trépointe",
+      "response_template": "Bonjour Jean-Baptiste,\n\nVotre paire neuve partira dès réception de notre production, prévu mi-janvier. Nous ne sommes pas en mesure de vous donner une date ferme à ce stade, l'arrivée pouvant varier d'une semaine dans un sens ou dans l'autre, mais vous recevrez votre lien de suivi dès l'expédition.\n\nPour les frais de talonnettes et le délai d'attente, nous vous offrons un bon d'achat de 10 % sur votre prochaine commande. \n\nCordialement \n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__commande__14089_confirm_e",
       "topic_label": "Re: Commande #14089 confirmée",
       "situation": "Re: Commande #14089 confirmée",
@@ -1342,14 +1350,6 @@
       "topic_label": "Re: Re: Commande #13394",
       "situation": "Re: Re: Commande #13394",
       "response_template": "Bonjour Gabriel,\n\nNous venons de modifier un paramètre sur votre code, il devrait maintenant fonctionner sans problème.\n\nN'hésitez pas si vous avez le moindre souci.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__commande__10789___bottines_dakota_noires___d_collement_d",
-      "topic_label": "Re: Commande #10789 – Bottines Dakota noires : décollement de la trépointe",
-      "situation": "Re: Commande #10789 – Bottines Dakota noires : décollement de la trépointe",
-      "response_template": "Bonjour Jean-Baptiste,\n\nVotre paire est bien entre les mains de notre cordonnier. Comptez environ un mois avant qu'elle vous soit renvoyée.\n\nBon week-end à vous,\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
