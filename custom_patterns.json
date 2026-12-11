@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande_13720",
+      "topic_label": "Commande 13720",
+      "situation": "Commande 13720",
+      "response_template": "Bonjour Justine,\n\nVotre commande #13720 (La Gigi Ceinture Cuir Lézard Noir, taille 105) est bien enregistrée et le paiement est confirmé. Il s'agit d'une précommande : la ceinture n'a pas encore été expédiée, l'email que vous avez reçu ne correspond donc pas à une livraison de votre commande.\n\nLa livraison est prévue pour mi-décembre 2026. Vous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
