@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__info_wico",
+      "topic_label": "Re: Info wico",
+      "situation": "Re: Info wico",
+      "response_template": "Bonjour Alain,\n\nMerci pour ces précisions. Si la largeur est parfaite en 45 et que c'est seulement la longueur qui est un peu juste, le mieux est de rester sur votre 45 et d'ajouter une semelle d'ajustement fine pour caler le pied vers l'avant. C'est la solution la plus adaptée à votre morphologie, et descendre au 44 risquerait d'être trop juste en largeur.\n\nLe Wico en 45 est disponible sur le site si vous souhaitez passer commande.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande_13596",
       "topic_label": "Commande 13596",
       "situation": "Commande 13596",
