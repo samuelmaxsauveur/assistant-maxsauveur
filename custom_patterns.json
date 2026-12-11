@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande_13596",
+      "topic_label": "Commande 13596",
+      "situation": "Commande 13596",
+      "response_template": "Bonjour Alexandre,\n\nVotre commande #13596 a bien été expédiée le 4 décembre. Vous pouvez suivre votre colis en temps réel ici :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR752945552TS\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 4
+    },
+    {
       "topic": "re__re__commande_n_13637_non_exp_di_e",
       "topic_label": "Re: Re: Commande n°13637 non expédiée",
       "situation": "Re: Re: Commande n°13637 non expédiée",
@@ -1216,14 +1224,6 @@
       "response_template": "Bonjour Pierre-Louis,\n\nMerci de votre message. Votre commande sera expédiée cette semaine, les paires arrivent mercredi en entrepôt. Vous recevrez automatiquement votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 2
-    },
-    {
-      "topic": "commande_13596",
-      "topic_label": "Commande 13596",
-      "situation": "Commande 13596",
-      "response_template": "Bonjour Alexandre,\n\nVotre commande #13596 (Wico Cuir Grainé Noir, 43) n'est effectivement pas encore expédiée. Un retard sur l'arrivée des semelles en atelier a décalé l'envoi de votre commande, et c'est nous qui en sommes responsables.\n\nVoici les deux options que nous vous proposons :\n\n1. Un remboursement intégral de 299 €, sur votre moyen de paiement d'origine.\n\n2. L'expédition de votre paire dès cette semaine, avec un imperméabilisant glissé dans le colis en guise de compensation.\n\nDites-moi simplement quelle option vous convient et nous traitons cela immédiatement.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 3
     },
     {
       "topic": "form_name_form_submitted_2026_11_28_15_24_59",
