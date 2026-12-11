@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__commande_n_13637_non_exp_di_e",
+      "topic_label": "Re: Re: Commande n°13637 non expédiée",
+      "situation": "Re: Re: Commande n°13637 non expédiée",
+      "response_template": "Bonjour Timothé,\n\nMi-novembre était une erreur dans cet email, et je m'en excuse. La date de livraison annoncée pour la Gigi a toujours été mi-décembre 2026, aussi bien dans les newsletters que sur la fiche produit au moment de votre commande.\n\nVotre commande #13637 est bien enregistrée, le paiement est confirmé, et l'expédition est en cours de préparation. Vous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande_13720",
       "topic_label": "Commande 13720",
       "situation": "Commande 13720",
