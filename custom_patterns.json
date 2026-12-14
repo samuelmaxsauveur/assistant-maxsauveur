@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande__13688",
+      "topic_label": "Commande #13688",
+      "situation": "Commande #13688",
+      "response_template": "Bonjour Léo,\n\nVotre commande #13688 (La Gigi Ceinture Cuir Lézard Noir, taille 90) est bien enregistrée et le paiement est confirmé. Il s'agit d'une précommande, avec une livraison prévue pour mi-décembre 2026. Vous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__d_lai_d__change_ou_de_remboursement___no_l",
       "topic_label": "Re: Délai d’échange ou de remboursement - Noël",
       "situation": "Re: Délai d’échange ou de remboursement - Noël",
