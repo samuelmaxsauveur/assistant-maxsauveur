@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "renseignement_pointure_dakota",
+      "topic_label": "renseignement pointure Dakota",
+      "situation": "renseignement pointure Dakota",
+      "response_template": "Bonjour Romain,\n\nAvec 28 cm, les pieds larges et un cou-de-pied fort, je vous recommande le **44** sur la Dakota.\n\nLa Dakota chausse légèrement grand, mais avec votre morphologie de pied, prendre un 44 est la bonne décision : vous aurez l'aisance nécessaire en largeur et le confort au cou-de-pied sans risquer que le petit orteil soit à l'étroit.\n\nN'hésitez pas si vous avez d'autres questions avant de passer commande.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__votre_commande_max_sauveur___information_importante",
       "topic_label": "Re: Re: Votre commande Max Sauveur — information importante",
       "situation": "Re: Re: Votre commande Max Sauveur — information importante",
