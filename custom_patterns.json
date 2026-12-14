@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_10_26_11_14_16",
+      "topic_label": "Re: Form name Form submitted 2026-10-26 11:14:16",
+      "situation": "Re: Form name Form submitted 2026-10-26 11:14:16",
+      "response_template": "Bonjour Cryos,\n\nVotre commande #13754 est bien en cours de préparation. La livraison est prévue pour la semaine prochaine, dans les délais annoncés.\n\nVous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
