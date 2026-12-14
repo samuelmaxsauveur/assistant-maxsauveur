@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_14_11_07_56",
+      "topic_label": "Form name Form submitted 2026-12-14 11:07:56",
+      "situation": "Form name Form submitted 2026-12-14 11:07:56",
+      "response_template": "Bonjour Thibaud,\n\nAvec 24,7 cm sur votre pied le plus long, pied nu et mesuré correctement, vous êtes en 38 sur notre guide. Mais le Moc Jagger chausse grand, ce qui rend le 37 tout à fait cohérent pour vous.\n\nIl nous reste 2 exemplaires en 37 Cuir Noir. C'est la seule taille disponible sur ce modèle, et aucun réassort n'est prévu.\n\nAvez-vous la possibilité de passer à notre pop-up à Paris le 18 décembre ? Ce serait le moyen le plus sûr d'essayer avant de vous décider. Si vous ne pouvez pas vous déplacer, le 37 reste le choix logique compte tenu de votre mesure et du chaussant du modèle.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_14_11_23_44",
       "topic_label": "Form name Form submitted 2026-12-14 11:23:44",
       "situation": "Form name Form submitted 2026-12-14 11:23:44",
