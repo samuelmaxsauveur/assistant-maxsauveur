@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_14_11_23_44",
+      "topic_label": "Form name Form submitted 2026-12-14 11:23:44",
+      "situation": "Form name Form submitted 2026-12-14 11:23:44",
+      "response_template": "Bonjour Anne-Sophie,\n\nVotre ceinture est en cours de rapatriement depuis notre atelier et arrive chez nous cette semaine. Elle partira dans la foulée, ce qui vous laisse une bonne marge pour la recevoir avant Noël.\n\nVous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_10_26_11_14_16",
       "topic_label": "Re: Form name Form submitted 2026-10-26 11:14:16",
       "situation": "Re: Form name Form submitted 2026-10-26 11:14:16",
