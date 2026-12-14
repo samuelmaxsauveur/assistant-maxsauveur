@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__ceinture_carter_daim_marron_80",
+      "topic_label": "Re: Ceinture carter daim marron 80",
+      "situation": "Re: Ceinture carter daim marron 80",
+      "response_template": "Hello Paul-Aymeric,\n\nMerci pour le lien ! Ce sondage concernait l'ancienne date du pop-up en novembre, c'est pour ça que nous n'avions pas su de quoi vous parliez.\n\nEn espérant que la ceinture sera encore là vendredi. À vendredi !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_14_11_07_56",
       "topic_label": "Form name Form submitted 2026-12-14 11:07:56",
       "situation": "Form name Form submitted 2026-12-14 11:07:56",
