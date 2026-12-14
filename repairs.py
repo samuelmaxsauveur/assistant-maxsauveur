@@ -168,6 +168,16 @@ def update_case(case_id, **fields):
     return case, synced
 
 
+def mark_received(case_id):
+    """Samuel saw the pair arrive at SSL before Wing did: "réceptionnée", parcel delivered.
+
+    Wing often keeps a used return label at « créée » or « en route » for days,
+    so the hourly check alone leaves received pairs waiting.
+    """
+    database.update_repair_case(case_id, {"parcel_status": "DELIVERED"})
+    return update_case(case_id, status="received")
+
+
 def can_cancel_label(case):
     """The label sent to the customer can still be voided: ours, and not used yet."""
     ref = (case.get("wing_ref") or "").upper()

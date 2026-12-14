@@ -307,7 +307,10 @@ def batch_status():
     ids = [int(i) for i in data.get('case_ids') or []]
     notes = []
     for case_id in ids:
-        case, _ = repairs.update_case(case_id, status=status)
+        if status == 'received':
+            case, _ = repairs.mark_received(case_id)
+        else:
+            case, _ = repairs.update_case(case_id, status=status)
         note = _after_status_change(case)
         if note:
             notes.append(f"{case['wing_ref']} : {note}")

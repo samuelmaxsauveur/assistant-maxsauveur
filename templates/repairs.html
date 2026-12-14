@@ -131,6 +131,7 @@
         <div class="group-head">
             <div>
                 <div class="card-title">{{ wname }} · {{ group | length }} paire{{ 's' if group | length > 1 }}</div>
+                {% if tab == 'attente' %}<div class="meta">Paire arrivée chez SSL mais pas encore vue par Wing : coche-la et passe-la toi-même dans « À traiter ».</div>{% endif %}
                 {% if tab == 'a-traiter' %}<div class="meta">Coche les paires qui partent dans le prochain colis.</div>{% endif %}
                 {% if tab == 'etiquette' %}<div class="meta">Étiquette UPS demandée : quand le carton part, coche les paires et indique le n° de suivi. Avoir demandé sans renvoi : l'avoir sera rangé dès qu'il arrive par e-mail. S'il tarde, coche la paire et relance l'atelier.</div>{% endif %}
                 {% if tab == 'atelier' %}<div class="meta">{{ 'Le suivi UPS fait passer les paires en réparation dès la livraison à l\'atelier.' if ups_auto else 'Passe les paires « en réparation » quand l\'atelier a reçu le colis.' }}</div>{% endif %}
@@ -226,7 +227,9 @@
         </div>
 
         <div class="actions">
-            {% if tab == 'a-traiter' %}
+            {% if tab == 'attente' %}
+                <button class="btn btn-green" onclick="groupStatus(this, 'received', 'Les paires cochées sont bien arrivées chez SSL ? Elles passent dans « À traiter ».')">📦 Reçues chez SSL : passer dans « À traiter »</button>
+            {% elif tab == 'a-traiter' %}
                 {% if wkey %}
                 {% if workshops[wkey].exchange_agreed %}
                 <div class="meta" style="flex-basis:100%; color:#5b21b6;">💡 {{ workshops[wkey].exchange_agreed }}</div>
@@ -305,7 +308,7 @@ async function groupStatus(btn, status, question, decision) {
     if (question && !confirm(question)) return;
     btn.disabled = true; msg.textContent = '⏳ ...';
     const d = await post('/reparations/statut-groupe', {status, case_ids: ids});
-    const next = {sent_workshop: 'atelier', in_repair: 'atelier', back_logistics: 'retour', credit_received: 'clos'}[status];
+    const next = {received: 'a-traiter', sent_workshop: 'atelier', in_repair: 'atelier', back_logistics: 'retour', credit_received: 'clos'}[status];
     if (d.success) { msg.innerHTML = '✅ ' + (d.notes.length ? d.notes.join('<br>') : `${d.count} paire(s) déplacée(s)`); setTimeout(() => location.href = next ? '/reparations?onglet=' + next : location.href, 2000); }
     else { msg.textContent = '❌ ' + d.error; btn.disabled = false; }
 }
