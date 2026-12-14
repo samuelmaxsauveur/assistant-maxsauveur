@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__votre_commande_max_sauveur___information_importante",
+      "topic_label": "Re: Re: Votre commande Max Sauveur — information importante",
+      "situation": "Re: Re: Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Héloïse,\n\nLe remboursement initial de 169 € correspondait au prix de la ceinture. Le solde restant de 9,75 € (frais de livraison) vient d'être émis ce jour sur votre Visa se terminant en 2308. Comptez quelques jours ouvrés selon votre banque.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "commande__13688",
       "topic_label": "Commande #13688",
       "situation": "Commande #13688",
@@ -6046,14 +6054,6 @@
       "topic_label": "Mocassin Cuir Noir - Paul",
       "situation": "Mocassin Cuir Noir - Paul",
       "response_template": "Bonjour Paul,\n\nLe Paul en taille 46 ne fait pas partie de nos réassorts habituels, cette pointure n'est pas prévue en stock.\n\nCela dit, nous pouvons réaliser une commande sur mesure dans cette taille. C'est la solution que nous proposons pour les grandes pointures hors gamme standard.\n\nUne précision importante avant de vous lancer : une paire fabriquée sur mesure ne peut pas faire l'objet d'un retour ou d'un échange. C'est une commande spécifique, produite uniquement pour vous.\n\nSi cela vous intéresse, revenez vers moi et je vous communique les détails (délai, tarif, modalités).\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__re__votre_commande_max_sauveur___information_importante",
-      "topic_label": "Re: Re: Votre commande Max Sauveur — information importante",
-      "situation": "Re: Re: Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Jérémie,\n\nLes photos sont claires : la doublure du talon droit est décollée et effilochée dès réception. C'est un défaut de fabrication, on le reconnaît sans hésitation. Nous prenons en charge le retour et la réparation intégralement, sans frais de votre côté.\n\n**Procédure pour les mocassins :**\n\n1. Téléchargez et complétez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « défaut fabrication »)\n2. Emballez la paire avec le bon à l'intérieur\n3. Expédiez à notre adresse logistique :\n\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/52d660c3-ca88-4c89-8407-47cb6498562c/LABEL/2026-10-05/LABEL-5e29ad27-6e9e-492b-a3e2-2a9c1227efa7-1791192021702-8R50325658998.pdf\n\n**SSL – Solutions & Services Logistiques**\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nComptez 6 à 8 semaines pour le passage en atelier, puis votre paire vous sera renvoyée avec un numéro de suivi.\n\n**Sur le remboursement de la différence de prix pour la ceinture :** je remonte ce point en interne pour m'assurer qu'il est bien traité et reviens vers vous rapidement avec une confirmation.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
