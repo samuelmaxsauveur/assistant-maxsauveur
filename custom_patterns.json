@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__r_clamation_d_faut_et__change",
+      "topic_label": "Re: Réclamation défaut et échange",
+      "situation": "Re: Réclamation défaut et échange",
+      "response_template": "Bonjour,\n\nPas de contrainte de délai de votre côté : puisqu'il s'agit d'un défaut de fabrication, vous pouvez nous renvoyer la paire après les fêtes sans problème.\n\nConcernant la paire de remplacement pendant la durée de réparation : le Cody Derby Montagne Cuir Marron est actuellement en fin de série, toutes tailles épuisées. Si la réparation s'avère impossible à l'atelier, nous vous proposerons une production spéciale pour cette paire. Pour le moment, c'est la réparation qui est prévue, avec un délai de 6 à 8 semaines en atelier.\n\nL'étiquette de retour prépayée reste valide. Dès que vous êtes prêt, utilisez-la et déposez le colis.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande_13596",
       "topic_label": "Commande 13596",
       "situation": "Commande 13596",
