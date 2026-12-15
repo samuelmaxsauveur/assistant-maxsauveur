@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande___14228",
+      "topic_label": "Commande # 14228",
+      "situation": "Commande # 14228",
+      "response_template": "Bonjour Annie,\n\nVotre ceinture a bien été expédiée le 7 décembre, mais votre colis est actuellement bloqué par Chronopost. Le réseau est saturé dans le sud de la France en ce moment, ce qui entraîne quelques jours de retard.\n\nNous avons ouvert une réclamation de notre côté pour débloquer la situation au plus vite. Pour accélérer les choses, je vous invite à contacter Chronopost directement en leur citant votre numéro de suivi : XR755519939TS\n\nVous pouvez également suivre votre colis ici : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR755519939TS\n\nNous espérons que la livraison pourra intervenir avant Noël.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "d_lais_de_livraison",
       "topic_label": "Délais de livraison",
       "situation": "Délais de livraison",
