@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_15_11_40_41",
+      "topic_label": "Re: Form name Form submitted 2026-12-15 11:40:41",
+      "situation": "Re: Form name Form submitted 2026-12-15 11:40:41",
+      "response_template": "Bonjour Camille,\n\nLe Jonas en cuir de veau noir taille 95 est actuellement épuisé. Un réassort est prévu fin février.\n\nEn attendant, vous pouvez activer l'alerte sur la fiche produit (cliquez sur la taille barrée, puis \"Prévenez-moi quand disponible\") pour être notifiée dès qu'elle revient en stock.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande___14228",
       "topic_label": "Commande # 14228",
       "situation": "Commande # 14228",
