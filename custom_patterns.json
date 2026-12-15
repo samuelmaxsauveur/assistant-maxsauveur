@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_15_11_40_41",
+      "topic_label": "Form name Form submitted 2026-12-15 11:40:41",
+      "situation": "Form name Form submitted 2026-12-15 11:40:41",
+      "response_template": "Bonjour Camille,\n\nPourriez-vous me préciser le modèle qui vous intéresse ? Nous avons plusieurs ceintures western en cuir de veau noir et je veux m'assurer de vous donner la bonne information sur le stock et les délais.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_15_13_18_41",
       "topic_label": "Form name Form submitted 2026-12-15 13:18:41",
       "situation": "Form name Form submitted 2026-12-15 13:18:41",
