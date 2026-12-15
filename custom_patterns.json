@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_15_08_37_53",
+      "topic_label": "Form name Form submitted 2026-12-15 08:37:53",
+      "situation": "Form name Form submitted 2026-12-15 08:37:53",
+      "response_template": "Bonjour Ben,\n\nLa Dakota ne sera pas disponible à l'achat lors du pop-up des 18-20 décembre. En revanche, vous pourrez essayer en boutique un modèle à la forme similaire, ce qui vous permettra de trouver votre pointure et de passer commande en ligne ensuite.\n\nN'hésitez pas si vous avez des questions d'ici là.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande_14239",
       "topic_label": "Commande 14239",
       "situation": "Commande 14239",
