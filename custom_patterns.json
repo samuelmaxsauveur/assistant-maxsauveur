@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "d_lais_de_livraison",
+      "topic_label": "Délais de livraison",
+      "situation": "Délais de livraison",
+      "response_template": "Bonjour Lucas,\n\nVotre colis a été expédié ce matin via Chrono2Shop. Voici votre lien de suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR763917800TS\n\nLa livraison est estimée entre le 17 et le 19 décembre à La Poste de Saint-Leu-la-Forêt, largement avant Noël.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_14_23_42_09",
       "topic_label": "Form name Form submitted 2026-12-14 23:42:09",
       "situation": "Form name Form submitted 2026-12-14 23:42:09",
