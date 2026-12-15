@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande_14239",
+      "topic_label": "Commande 14239",
+      "situation": "Commande 14239",
+      "response_template": "Bonjour Amélina,\n\nVotre ceinture a bien été expédiée le 9 décembre au Tabac des Champs. Voici votre lien de suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR757910246TS\n\nLe colis ne semblant pas avoir été livré comme prévu, nous ouvrons une réclamation auprès de Chronopost de notre côté. Nous vous invitons également à les contacter directement au 09 69 391 391 (lundi au samedi, 8h à 20h) avec votre numéro de suivi XR757910246TS, cela accélère généralement le traitement.\n\nNous revenons vers vous dès que nous avons des éléments.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_15_11_40_41",
       "topic_label": "Form name Form submitted 2026-12-15 11:40:41",
       "situation": "Form name Form submitted 2026-12-15 11:40:41",
