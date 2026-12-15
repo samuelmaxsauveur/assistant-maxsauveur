@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "retour_14188",
+      "topic_label": "retour 14188",
+      "situation": "retour 14188",
+      "response_template": "Hi Graziano,\n\nThank you for following up. We're checking with our logistics team to confirm that your return has been received and recorded on their end. We'll come back to you as soon as we have their confirmation, which should be very shortly.\n\nOnce the return is confirmed as received, Alma will be notified and will cancel the remaining instalments and refund any amounts already collected. That process takes up to 14 days from the date of reception.\n\nJohn – Customer Care – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__r_clamation_d_faut_et__change",
       "topic_label": "Re: Réclamation défaut et échange",
       "situation": "Re: Réclamation défaut et échange",
