@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_15_10_35_50",
+      "topic_label": "Form name Form submitted 2026-12-15 10:35:50",
+      "situation": "Form name Form submitted 2026-12-15 10:35:50",
+      "response_template": "Bonjour Mehdi,\n\nAvec 27,7 cm, vous êtes en **43** sur notre guide de tailles. \n\nLes deux coloris sont disponibles en 43 (Cuir Noir et Cuir Marron), vous pouvez commander directement sur le site.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_15_08_37_53",
       "topic_label": "Form name Form submitted 2026-12-15 08:37:53",
       "situation": "Form name Form submitted 2026-12-15 08:37:53",
