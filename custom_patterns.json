@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_14_23_42_09",
+      "topic_label": "Form name Form submitted 2026-12-14 23:42:09",
+      "situation": "Form name Form submitted 2026-12-14 23:42:09",
+      "response_template": "Bonjour Paul,\n\nOui, les Blucher Marron seront bien disponibles à l'essai lors du pop-up ce week-end. C'est l'occasion idéale pour les mettre aux pieds avant de vous décider.\n\nÀ très bientôt !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_15_10_35_50",
       "topic_label": "Form name Form submitted 2026-12-15 10:35:50",
       "situation": "Form name Form submitted 2026-12-15 10:35:50",
