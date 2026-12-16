@@ -634,6 +634,11 @@ def start():
         id="madmax_collection"
     )
 
+    # Braderie du pop-up (accord de Sam le 16/12/2026) : jeudi 17/12 20h prix braderie + non répertoriés,
+    # lundi 21/12 00h retour aux prix et statuts d'origine. Voir braderie_programmee.py.
+    import braderie_programmee
+    braderie_programmee.programmer(scheduler, paris_tz)
+
     scheduler.start()
     print(f"[{datetime.now()}] Scheduler started ({len(scheduler.get_jobs())} jobs).")
     return scheduler

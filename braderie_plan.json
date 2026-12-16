@@ -1,0 +1,628 @@
+{
+ "demande": "Sam, 16/12/2026 : prix braderie (prix seul, pas de prix barré) + statut Non répertorié jeudi 17/12 à 20h ; retour aux prix et statuts d'origine dimanche 20/12 à minuit.",
+ "debut": "2026-12-17 20:00",
+ "fin": "2026-12-21 00:00",
+ "fuseau": "Europe/Paris",
+ "sauvegarde": "sauvegarde_avant_braderie_20261216_1724.json",
+ "produits": [
+  {
+   "id": "gid://shopify/Product/7569555063030",
+   "titre": "Brogues - Chaussures Derby Cuir Gras Marron",
+   "url": "https://maxsauveur.com/products/la-brogue-waxy-beige-sable",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "199.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/42577299898614",
+     "pointure": "39",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42577299931382",
+     "pointure": "40",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42577299964150",
+     "pointure": "41",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/52923494760788",
+     "pointure": "41.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42577300029686",
+     "pointure": "42",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/52923494793556",
+     "pointure": "42.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42577300095222",
+     "pointure": "43",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42577300127990",
+     "pointure": "44",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42577300160758",
+     "pointure": "45",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42577300193526",
+     "pointure": "46",
+     "prix_origine": "335.00"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/7982796341494",
+   "titre": "Penny Loafer - Chaussures Mocassin Cuir Noir et Blanc",
+   "url": "https://maxsauveur.com/products/penny-loafer-chaussures-mocassin-cuir-noir-et-blanc",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "199.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/44951416209654",
+     "pointure": "39",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/44951416242422",
+     "pointure": "40",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/44951416275190",
+     "pointure": "41",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/44951416307958",
+     "pointure": "41,5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/44951416340726",
+     "pointure": "42",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/44951416373494",
+     "pointure": "42.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/44951416406262",
+     "pointure": "43",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/44951416439030",
+     "pointure": "44",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/44951416471798",
+     "pointure": "45",
+     "prix_origine": "335.00"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/9959963525460",
+   "titre": "Logger Boots - Chaussures Work Boots Cuir Bordeaux/Taupe",
+   "url": "https://maxsauveur.com/products/logger-boots-chaussures-work-boots-cuir-bordeaux-taupe",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "249.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/50911199265108",
+     "pointure": "40",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50911199297876",
+     "pointure": "41",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50911199330644",
+     "pointure": "42",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50911199363412",
+     "pointure": "43",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50911199396180",
+     "pointure": "44",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50911199428948",
+     "pointure": "45",
+     "prix_origine": "410.00"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/9961008365908",
+   "titre": "Springsteen - Chaussures Boots Cuir Marron",
+   "url": "https://maxsauveur.com/products/springsteen-chaussures-boots-cuir-marron",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "249.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/50915135521108",
+     "pointure": "40",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50915135553876",
+     "pointure": "41",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50915135586644",
+     "pointure": "41.5",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50915135619412",
+     "pointure": "42",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50915135652180",
+     "pointure": "42.5",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50915135684948",
+     "pointure": "43",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50934191456596",
+     "pointure": "43.5",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50915135717716",
+     "pointure": "44",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50934191489364",
+     "pointure": "44.5",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50915135750484",
+     "pointure": "45",
+     "prix_origine": "410.00"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/9960617476436",
+   "titre": "Plain Toe - Chaussures Boots Daim Cognac",
+   "url": "https://maxsauveur.com/products/plain-toe-chaussures-boots-daim-cognac",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "249.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/50914133737812",
+     "pointure": "40",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50914133770580",
+     "pointure": "41",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50914133803348",
+     "pointure": "42",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50914133836116",
+     "pointure": "43",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50914133868884",
+     "pointure": "44",
+     "prix_origine": "410.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/50914133901652",
+     "pointure": "45",
+     "prix_origine": "410.00"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/11983860269396",
+   "titre": "Paul - Chaussures Mocassin Cuir Pony Vache Marron Noir",
+   "url": "https://maxsauveur.com/products/paul-chaussures-mocassin-cuir-pony-vache-marron-noir",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "199.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/51805053223252",
+     "pointure": "40",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51805053256020",
+     "pointure": "41",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51805053288788",
+     "pointure": "41.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51805053321556",
+     "pointure": "42",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51805053354324",
+     "pointure": "42.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51805053387092",
+     "pointure": "43",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/52337145086292",
+     "pointure": "43.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51805053452628",
+     "pointure": "44",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/52337175724372",
+     "pointure": "44.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51805053485396",
+     "pointure": "45",
+     "prix_origine": "335.00"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/9024858456404",
+   "titre": "Paul - Chaussures Mocassin Daim Léopard",
+   "url": "https://maxsauveur.com/products/paul-chaussures-mocassin-daim-leopard",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "199.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/47921269244244",
+     "pointure": "40",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/47921269277012",
+     "pointure": "41",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/47921269309780",
+     "pointure": "41.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/47921269342548",
+     "pointure": "42",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/47921269375316",
+     "pointure": "42.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/47921269408084",
+     "pointure": "43",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/47921269440852",
+     "pointure": "44",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/47921269473620",
+     "pointure": "45",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/47921269506388",
+     "pointure": "46",
+     "prix_origine": "335.00"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/12515435479380",
+   "titre": "Le Moc Jagger - Chaussures Mocassin Cuir Pony Marron",
+   "url": "https://maxsauveur.com/products/le-moc-jagger-chaussures-mocassin-cuir-pony-marron",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "199.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/53759077155156",
+     "pointure": "37",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077187924",
+     "pointure": "38",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077220692",
+     "pointure": "39",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077253460",
+     "pointure": "40",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077286228",
+     "pointure": "41",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077318996",
+     "pointure": "41,5",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077351764",
+     "pointure": "42",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077384532",
+     "pointure": "42.5",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077417300",
+     "pointure": "43",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53815979966804",
+     "pointure": "43,5",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077450068",
+     "pointure": "44",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077482836",
+     "pointure": "45",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53759077515604",
+     "pointure": "46",
+     "prix_origine": "289.00"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/12515164422484",
+   "titre": "Le Moc Jagger - Chaussures Mocassin Cuir Noir",
+   "url": "https://maxsauveur.com/products/le-moc-jagger-chaussures-mocassin-cuir-noir",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "199.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/53757657022804",
+     "pointure": "37",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757657055572",
+     "pointure": "38",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757654991188",
+     "pointure": "39",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757655023956",
+     "pointure": "40",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757655056724",
+     "pointure": "41",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757655089492",
+     "pointure": "41.5",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757655122260",
+     "pointure": "42",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757655155028",
+     "pointure": "42.5",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757655187796",
+     "pointure": "43",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53815980523860",
+     "pointure": "43.5",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757655220564",
+     "pointure": "44",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757655253332",
+     "pointure": "45",
+     "prix_origine": "289.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53757655286100",
+     "pointure": "46",
+     "prix_origine": "289.00"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/7569786896630",
+   "titre": "Brogues - Chaussures Derby Daim Marron Noisette",
+   "url": "https://maxsauveur.com/products/la-brogue-suede-noisette",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "199.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/46986907255124",
+     "pointure": "38",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42578137055478",
+     "pointure": "39",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42578137088246",
+     "pointure": "40",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42578137121014",
+     "pointure": "41",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42578137219318",
+     "pointure": "42",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42578137284854",
+     "pointure": "43",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42578137317622",
+     "pointure": "44",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42578137350390",
+     "pointure": "45",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/42578137383158",
+     "pointure": "46",
+     "prix_origine": "335.00"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/11974103630164",
+   "titre": "Deck - Chaussures Bateau Cuir Pony Vache Marron et Crème",
+   "url": "https://maxsauveur.com/products/deck-chaussures-bateau-cuir-pony-vache-marron-et-creme",
+   "statut_origine": "ACTIVE",
+   "prix_braderie": "199.00",
+   "variantes": [
+    {
+     "id": "gid://shopify/ProductVariant/51774566302036",
+     "pointure": "40",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51774566334804",
+     "pointure": "41",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51774566367572",
+     "pointure": "41.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51774566400340",
+     "pointure": "42",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51774566433108",
+     "pointure": "42.5",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51774566465876",
+     "pointure": "43",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51774566498644",
+     "pointure": "44",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/51774566531412",
+     "pointure": "45",
+     "prix_origine": "335.00"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/53362163679572",
+     "pointure": "46",
+     "prix_origine": "335.00"
+    }
+   ]
+  }
+ ]
+}
