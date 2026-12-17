@@ -48,7 +48,7 @@ def charger_plan():
 def executer(sens, simulation=False):
     """sens = 'braderie' (prix braderie + non répertorié) ou 'retour' (prix et statut d'origine)."""
     plan = charger_plan()
-    lignes, ok, alertes = [], 0, 0
+    lignes, ok, alertes, modifs = [], 0, 0, 0
     for p in plan["produits"]:
         actuel = _gql(Q_PRODUIT, {"id": p["id"]})["product"]
         prix_actuels = {e["node"]["id"]: e["node"]["price"] for e in actuel["variants"]["edges"]}
@@ -65,6 +65,7 @@ def executer(sens, simulation=False):
             else:
                 touches.append(f"{v['pointure']} à {cour} € (modifié entre-temps, laissé tel quel)")
         statut_cible = "UNLISTED" if sens == "braderie" else p["statut_origine"]
+        modifs += len(a_changer) + (actuel["status"] != statut_cible)
         erreurs = []
         if not simulation:
             if a_changer:
@@ -87,6 +88,11 @@ def executer(sens, simulation=False):
     corps = (f"{titre} ({datetime.now(PARIS):%d/%m/%Y %H:%M}).\n\n{ok} produit(s) ok, {alertes} à vérifier.\n\n"
              + "\n".join(lignes) + "\n\nMessage automatique de ton assistant (braderie programmée du 16/12).")
     print(("[SIMULATION] " if simulation else "") + corps)
+    # 17/12 : un redémarrage du serveur (redéploiement) dans les 6 h relançait l'opération, déjà faite :
+    # aucun prix ne changeait, mais un 2e mail partait. On n'écrit à Sam que s'il s'est passé quelque chose.
+    if not simulation and not modifs and not alertes:
+        print("[braderie] déjà fait, rien de changé : pas de mail")
+        return corps
     if not simulation:
         try:
             import gmail as gmail_helper
