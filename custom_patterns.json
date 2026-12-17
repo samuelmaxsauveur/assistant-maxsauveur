@@ -2,6 +2,134 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande_ceinture_gigi_et_morricone",
+      "topic_label": "Commande ceinture gigi et morricone",
+      "situation": "Commande ceinture gigi et morricone",
+      "response_template": "Bonjour Pauline,\n\nVotre commande est bien localisée : il s'agit de la Gigi Ceinture Cuir Lézard Noir en taille 85, commande passée le 6 octobre avec l'adresse pauline.seche@kedgebs.com. La livraison est prévue pour mi-décembre, et l'expédition est imminente.\n\nPour modifier l'adresse email associée à votre commande, je transmets votre demande en interne et reviens vers vous dès que c'est fait. Vous pourrez ainsi recevoir le lien de suivi sur votre nouvelle adresse.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "notification_de_remboursement",
+      "topic_label": "Notification de remboursement",
+      "situation": "Notification de remboursement",
+      "response_template": "Bonjour Camille,\n\nLa ceinture Jesse vous a bien été offerte dans le cadre de l'offre Black Friday, mais cette offre est conditionnelle : si vous retournez les boots pour un remboursement, les cadeaux (ceinture, embauchoirs, carte cadeau) doivent revenir avec la paire dans leur état d'origine. C'est ce que prévoient nos CGV, article 21, et les conditions de l'offre. La ceinture n'ayant pas été retournée, sa valeur (169 €) a été déduite du remboursement des boots (289 €), d'où les 120 €.\n\nPar ailleurs, votre commande a été livrée le 2 décembre. Nous sommes aujourd'hui le 17 décembre, soit bien au-delà du délai légal de 14 jours. Un retour n'est donc plus possible à ce stade.\n\nCordialement,\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__14095",
+      "topic_label": "Votre avoir pour la commande #14095",
+      "situation": "Votre avoir pour la commande #14095",
+      "response_template": "Bonjour Jean-Baptiste,\n\nNous avons bien reçu votre retour (Embauchoirs bois de cèdre + Wayne - Chaussures Boots Cuir Bordeaux) et venons de générer votre avoir d'un montant de 439 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nQ5JP9DYPM2CP\n\nConditions d'utilisation :\n- valable jusqu'au 17/06/2027,\n- utilisable sur nos chaussures et ceintures homme, en une seule commande,\n- réservé à votre adresse e-mail (jbtissot@hotmail.fr) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "pointure_echange",
+      "topic_label": "Échange de pointure – Diagnostic avant retour",
+      "situation": "Client a reçu une paire dans une mauvaise pointure et souhaite l'échanger. Diagnostic pointure avant retour pour éviter aller-retours inutiles. Conseil basé sur comparaison de modèles Max Sauveur et autres marques comme repères valides. Cas particulier des mocassins : sensation serrée au cou-de-pied au premier essayage (normal).",
+      "response_template": "Bonjour [Prénom],\n\nMerci pour votre retour – on comprend tout à fait la situation.\n\n**AVANT DE RETOURNER : Une question importante sur la pointure**\n\nSur un mocassin notamment, une légère tension au cou-de-pied au premier essayage est souvent trompeur. Le cuir et la semelle en liège s'assouplissent avec le port et se moulent au pied après quelques sorties. Avant de retourner la paire, pouvez-vous me confirmer :\n- Avez-vous essayé la paire à l'intérieur pendant quelques minutes ?\n- Le problème persiste-t-il à la marche, ou était-ce juste la première impression ?\n- À quel endroit exactement trouvez-vous la paire trop grande ou trop serrée ? (en longueur, au cou-de-pied, au talon ?)\n- Comment se comportent vos orteils ? Touchez-vous sur le côté avec le gros orteil ?\n- Le talon « claque »-t-il à la marche (et pas seulement au test statique) ?\n\n**SUR LE FLOTTEMENT AU TALON**\n\nSur certains modèles comme le Powell qui chaussent légèrement grand, 5 à 10 mm de libre au talon sur votre pointure, c'est dans la fourchette attendue et normal.\n\n**Validation pointure par mesure**\nSi vous mesurez votre pied : talon contre un mur, marquer le bout du gros orteil, ajouter 0,2 cm à la mesure obtenue.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton : friendly et patient. CRITIQUE : poser diagnostic AVANT accepter retour — une tension au cou-de-pied et un flottement au talon au premier essayage peuvent être normaux selon le modèle. Flottement 5-10 mm au talon sur Powell/modèles chaussant grand = fourchette attendue, pas erreur. Évaluer si le problème persiste à la marche (différent du test statique). Ne jamais accepter d'échange sans cette analyse préalable.",
+      "example_count": 132
+    },
+    {
+      "topic": "ceintures",
+      "topic_label": "Ceintures – Taille, boucle, longueur, ajustement",
+      "situation": "Questions sur ceintures : taille, boucle, longueur, ajustement, réassorts. Client demande sa taille de ceinture selon son tour de taille.",
+      "response_template": "Bonjour [Prénom],\n\n**SUR LA TAILLE DE CEINTURE**\n\nAvec un tour de taille de [MESURE] cm, je vous recommande la taille [TAILLE_RECOMMANDÉE]. Voici pourquoi :\n\n- Si la taille précédente vous semblait juste, la nouvelle taille vous donnera un confort supplémentaire avec de la marge pour ajuster selon votre tenue.\n- Chaque modèle dispose de plusieurs trous pour l'ajustement. Vérifiez que vous n'utilisez pas le dernier trou en permanence (signe que la ceinture est trop grande).\n- Exemple : une ceinture en taille 85 va jusqu'au trou 90 (dernier trou). Si vous portez habituellement du 90 sur le trou central, le 85 peut tout à fait vous convenir.\n\n**SUR LES RETOURS/ÉCHANGES**\n\nPour les ceintures : un avoir = même produit, même couleur (sauf ajustement stock).\n\n**SUR LES RÉASSORTS**\n\nSi le modèle n'est pas disponible actuellement, nous vous conseillons de vous abonner à l'alerte pointure/taille directement sur la fiche produit pour être notifié en priorité d'un réassort.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton informatif et pratique. Tour de taille + 5-10 cm = bon ajustement avec marge. Ne pas utiliser le dernier trou en permanence = signe de mauvaise taille. Comparaison par nombre de trous valide. Avoir ceinture : même produit, même couleur strictement. Alerte taille pour réassorts.",
+      "example_count": 12
+    },
+    {
+      "topic": "remboursement_avoir",
+      "topic_label": "Remboursement et avoir – Délais, montants, statut",
+      "situation": "Client demande confirmation d'un remboursement déjà traité, vérifie le statut d'une transaction bancaire, ou interroge sur un montant différent de ce qu'il attendait.",
+      "response_template": "Bonjour [Prénom],\n\n**REMBOURSEMENT ENREGISTRÉ**\nVotre remboursement de [MONTANT]€ a bien été traité sur [MOYEN DE PAIEMENT : Visa se terminant par XXXX / Alma / PayPal] [LE DATE].\n\nIl peut prendre 2 à 5 jours ouvrés pour apparaître sur votre compte bancaire selon votre établissement. Si après ce délai vous ne voyez toujours rien, contactez votre banque avec la date du remboursement que nous vous confirmons ci-dessus.\n\n**PAIEMENT ALMA**\nPour les paiements en plusieurs échéances Alma : c'est Alma qui rembourse le client (échéances déjà payées remboursées, échéances à venir annulées). Le client peut le vérifier dans son espace client Alma.\n\n**RETOUR INCOMPLET**\nUn remboursement ne peut être traité que lorsque la totalité du colis est reçue et contrôlée en entrepôt.\n\n**MONTANT PARTIEL**\n[SI REMBOURSEMENT PARTIEL : Le remboursement initial de [MONTANT1] € correspondait au prix de [ARTICLE]. Le solde restant de [MONTANT2] € (frais de livraison) vient d'être émis [DATE] sur votre [MOYEN]. Comptez quelques jours ouvrés selon votre banque.]\n\nCordialement,\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton : informatif, rassurant, transparent. CRITIQUE : lire l'historique Shopify qui fait foi — ne jamais annoncer un délai futur (« sous 3-5 jours ») pour un remboursement déjà traité. Si remboursement enregistré : donner date et montant exacts, préciser le moyen (carte, Alma, PayPal). Pour les remboursements partiels (retour incomplet), clarifier quel montant correspond à quel article et pourquoi.",
+      "example_count": 182
+    },
+    {
+      "topic": "suivi_livraison",
+      "topic_label": "Suivi de colis – Statut, retard, blocage Chronopost",
+      "situation": "Client demande où est son colis, vérifie le statut d'expédition, ou signale que son colis est en transit depuis plusieurs jours ou semble bloqué. Inclut les colis perdus et les retards Chronopost/logistique en période chargée.",
+      "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] a bien été expédiée [le DATE]. Vous pouvez suivre votre colis en temps réel ici :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=[NUMÉRO_SUIVI]\n\nLa livraison est estimée entre le [DATE_DEBUT] et le [DATE_FIN] à votre [point relais / adresse].\n\n**SI RETARD LOGISTIQUE SIGNALÉ**\n\nLe colis est effectivement en retard en transit suite aux flux importants de cette période. Nous relançons [Chronopost / le transporteur] aujourd'hui de notre côté, et nous vous invitons à les contacter directement au **09 69 391 391** (du lundi au samedi de 8h à 20h), avec votre numéro de suivi **[NUMÉRO_SUIVI]**. Cela accélère généralement le traitement.\n\nNous revenons vers vous dès que nous avons des éléments de réponse.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton : rassurant, transparent. Engagements : enquête ouverte de notre côté + invitation au client de contacter le transporteur en parallèle. CRITIQUE : fournir toujours le lien de suivi direct et le numéro Chronopost (09 69 391 391, gratuit, lundi-samedi 8h-20h). Réclamation bilatérale = standard pour retards. Mentionner saturation réseau si applicable. Ne jamais s'engager sur délai exact. Proposer alternative (retrait boutique si applicable) si retard prolongé.",
+      "example_count": 105
+    },
+    {
+      "topic": "defaut_fabrication",
+      "topic_label": "Défaut de fabrication – Prise en charge intégrale",
+      "situation": "Client signale un défaut avéré (semelle décollée, couture lâchée, cuir fendu, languette décollée, talon endommagé, mauvais modèle reçu). Max Sauveur prend en charge intégralement retour, réparation et renvoi sans frais. Dossier de réparation ouvert en attente de réception.",
+      "response_template": "Bonjour [Prénom],\n\n[Décrire les photos : la doublure du talon droit est décollée et effilochée / la semelle avant est décollée / l'article reçu est un modèle différent de celui commandé / une fente visible dans le cuir / etc.] confirme bien [un défaut de fabrication / une erreur de notre part]. Nous prenons cela en charge intégralement : retour, réparation et renvoi, sans frais pour vous.\n\n**Procédure pour retourner votre paire :**\n1. Téléchargez et complétez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « défaut fabrication »)\n2. Emballez soigneusement votre paire avec le bon à l'intérieur\n3. Expédiez à :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace.\n\n**Dossier de réparation ouvert**\n\nVotre paire a bien été réceptionnée chez nous le [DATE] et est actuellement en cours de traitement avec notre atelier. Comptez 6 à 8 semaines à partir de cette date pour un retour prévu [DATE ESTIMÉE]. Vous recevrez un email avec un lien de suivi dès que la paire repart.\n\nJohn de Max Sauveur",
+      "key_points": "Ton : assumer le défaut/erreur clairement, sans hésitation. Humain, transparent sur délais. Jamais d'excuses excessives. Engagements : prise en charge 100% (retour, réparation, renvoi sans frais). Délai standard 6-8 semaines. Demander toujours photos avant confirmer. Code postal 13170 SANS ESPACE. Ne pas proposer lacets gratuits. Tenir client informé dès réception avec date précise.",
+      "example_count": 84
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_15_21_11_44",
+      "topic_label": "Form name Form submitted 2026-12-15 21:11:44",
+      "situation": "Form name Form submitted 2026-12-15 21:11:44",
+      "response_template": "Bonjour Quentin,\n\nVos références cuir sont bien plus fiables que la basket pour nous guider : un Tod's en 42 qui vous va parfaitement, c'est exactement ce qu'il nous faut.\n\nAvec une semelle de 28 cm, vous êtes sur un 44 chez nous à taille pleine. La Dakota chaussant légèrement grand, je vous conseille le 43.\n\nLe 43 est bien disponible sur le site.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_15_10_35_50",
+      "topic_label": "Form name Form submitted 2026-12-15 10:35:50",
+      "situation": "Form name Form submitted 2026-12-15 10:35:50",
+      "response_template": "Bonjour Mehdi,\n\nConfirmation : avec 27,4 cm (soit 27,6 cm en ajoutant les 0,2 cm de marge), le 43 est bien la taille correspondante sur notre guide standard.\n\nCela dit, la forme du pied joue beaucoup, et si vous avez d'autres chaussures en cuir comme références (mocassins, derbies, boots d'une autre marque), dites-moi ce que vous portez habituellement. Cela permettrait d'affiner la recommandation plutôt que de se fier uniquement à la mesure brute.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "commande_14239",
+      "topic_label": "Commande 14239",
+      "situation": "Commande 14239",
+      "response_template": "Bonjour Amélina,\n\nNous relançons Chronopost aujourd'hui. Le retard est lié aux flux importants de cette fin d'année, mais nous faisons tout pour débloquer la situation.\n\nSi le colis n'est toujours pas en route début de semaine et que vous êtes sur Paris, vous pouvez passer directement récupérer votre ceinture chez nous, sous réserve de disponibilité en stock. Dans ce cas, revenez vers nous lundi et nous confirmons.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "votre_paire_max_sauveur_est_pr_te",
+      "topic_label": "Votre paire Max Sauveur est prête",
+      "situation": "Votre paire Max Sauveur est prête",
+      "response_template": "Bonjour Jérémie,\n\nVotre paire a bien été expédiée la semaine dernière. Voici votre numéro de suivi Colissimo : 6A08493868640\n\nVous pouvez suivre votre colis directement sur le site de La Poste.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande__9564",
+      "topic_label": "Commande #9564",
+      "situation": "Commande #9564",
+      "response_template": "Bonjour Maxime,\n\nPour la ceinture, vous avez raison : c'est bien un échange. Le traitement sera plus rapide qu'une réparation.\n\nPour les mocassins, nous pouvons effectivement vous les renvoyer aux États-Unis à l'issue de la réparation. Les frais de port sont de 45 € à votre charge pour cet envoi international.\n\nDites-nous dès que vous êtes en France et nous lançons la procédure pour la ceinture. Pour les mocassins, vous pouvez dès maintenant nous les envoyer selon la procédure déjà communiquée.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_16_15_17_42",
+      "topic_label": "Form name Form submitted 2026-12-16 15:17:42",
+      "situation": "Form name Form submitted 2026-12-16 15:17:42",
+      "response_template": "Bonjour Guillaume,\n\nRavi que les boots vous plaisent !\n\nPas besoin de nous renvoyer quoi que ce soit : nous allons vous envoyer le complément du kit daim/nubuck directement cette semaine, considérez ça comme un petit cadeau de Noël de notre part.\n\nBonne continuation,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "fwd__commande__13378_confirm_e",
+      "topic_label": "Fwd: Commande #13378 confirmée",
+      "situation": "Fwd: Commande #13378 confirmée",
+      "response_template": "Bonjour Gilles,\n\nQuel plaisir de lire ça ! Toute l'équipe est ravie que les Wico vous aient conquis dès le premier port.\n\nMagnifiques fêtes de fin d'année depuis la Suisse !\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_02_18_26_34___retour_comman",
+      "topic_label": "Form name Form submitted 2026-12-02 18:26:34 – Retour commande #14141",
+      "situation": "Form name Form submitted 2026-12-02 18:26:34 – Retour commande #14141",
+      "response_template": "Bonjour Fahd,\n\nMerci pour le suivi. Nous confirmons la réception de votre colis et allons vérifier côté logistique. Comptez jusqu'à 10 jours ouvrés pour le traitement, la période étant particulièrement chargée en ce moment. Vous recevrez l'avoir par email dès que c'est traité.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
@@ -10,28 +138,12 @@
       "example_count": 237
     },
     {
-      "topic": "defaut_fabrication",
-      "topic_label": "Défaut de fabrication",
-      "situation": "Client signale un défaut avéré (semelle décollée, couture lâchée, cuir fendu, languette décollée, talon endommagé, mauvais modèle reçu). Max Sauveur prend en charge intégralement retour, réparation et renvoi sans frais. Dossier de réparation ouvert en attente de réception.",
-      "response_template": "Bonjour [Prénom],\n\n[Décrire les photos : la doublure du talon droit est décollée et effilochée / la semelle avant est décollée / l'article reçu est un modèle différent de celui commandé / une fente visible dans le cuir / etc.] confirme bien [un défaut de fabrication / une erreur de notre part]. Nous prenons cela en charge intégralement : retour, réparation et renvoi, sans frais pour vous.\n\n**Procédure pour retourner votre paire :**\n1. Téléchargez et complétez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « défaut fabrication »)\n2. Emballez soigneusement votre paire avec le bon à l'intérieur\n3. Expédiez à :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace.\n\n**Dossier de réparation ouvert**\n\nVotre paire a bien été réceptionnée chez nous le [DATE] et est actuellement en cours de traitement avec notre atelier. Comptez 6 à 8 semaines à partir de cette date pour un retour prévu [DATE ESTIMÉE]. Vous recevrez un email avec un lien de suivi dès que la paire repart.\n\nUne fois qu'il sera arrivé chez nous, nous vous confirmons la réception et vous tenons informé de la suite avec l'atelier.\n\n**Délai atelier : 6 à 8 semaines**\n\nVotre paire sera réparée ou remplacée, puis vous sera renvoyée gratuitement.",
-      "key_points": "Ton : assumer le défaut/erreur clairement, sans hésitation. Humain, transparent sur délais. Jamais d'excuses excessives. Engagements : prise en charge 100% (retour, réparation, renvoi sans frais). Délai standard 6-8 semaines. Demander toujours photos avant confirmer. Code postal 13170 SANS ESPACE. Ne pas proposer lacets gratuits. Tenir client informé dès réception. Mentionner la date de réception réelle et les délais estimés de retour (fin décembre, février, etc.).",
-      "example_count": 83
-    },
-    {
       "topic": "re__re__demande_de_remplacement___boots_wico_cuir_grain__noi",
       "topic_label": "Re: Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
       "situation": "Re: Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
       "response_template": "Bonjour Suthagar,\n\nVotre paire a bien été réceptionnée chez nous le 14 décembre et est actuellement en cours de traitement avec notre atelier. Comptez 6 à 8 semaines à partir de cette date, soit un retour prévu courant février (ou fin décembre si c'est un échange direct). Vous recevrez un email avec un lien de suivi dès que la paire repart.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "ceintures",
-      "topic_label": "Questions sur ceintures",
-      "situation": "Questions sur ceintures : taille, boucle, longueur, ajustement, réassorts. Client demande sa taille de ceinture selon son tour de taille.",
-      "response_template": "Bonjour [Prénom],\n\n**SUR LA TAILLE DE CEINTURE**\n\nAvec un tour de taille de [MESURE] cm, je vous recommande la taille [TAILLE_RECOMMANDÉE]. Voici pourquoi :\n\n- Si la taille précédente vous semblait juste, la nouvelle taille vous donnera un confort supplémentaire avec de la marge pour ajuster selon votre tenue.\n- Chaque modèle dispose de plusieurs trous pour l'ajustement. Vérifiez que vous n'utilisez pas le dernier trou en permanence (signe que la ceinture est trop grande).\n- Exemple : une ceinture en taille 85 va jusqu'au trou 90 (dernier trou). Si vous portez habituellement du 90 sur le trou central, le 85 peut tout à fait vous convenir.\n\n**SUR LES RETOURS/ÉCHANGES**\n\nPour les ceintures : un avoir = même produit, même couleur (sauf ajustement stock).\n\n**SUR LES RÉASSORTS**\n\nSi le modèle n'est pas disponible actuellement, nous vous conseillons de vous abonner à l'alerte pointure/taille directement sur la fiche produit pour être notifié en priorité d'un réassort.",
-      "key_points": "Ton informatif et pratique. Tour de taille + 5-10 cm = bon ajustement avec marge. Ne pas utiliser le dernier trou en permanence = signe de mauvaise taille. Comparaison par nombre de trous valide. Avoir ceinture : même produit, même couleur. Alerte pointure pour réassorts.",
-      "example_count": 11
     },
     {
       "topic": "retour_procedure",
@@ -64,14 +176,6 @@
       "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] ([PRODUIT], [VARIANTE]) est bien enregistrée et le paiement est confirmé. Il s'agit d'une précommande, avec une livraison prévue pour [DATE : mi-décembre 2026, mi-janvier, etc.].\n\nCette date a été communiquée aussi bien dans les newsletters que sur la fiche produit au moment de votre commande. [SI CORRECTION : Une erreur de communication antérieure mentionnait une date différente, et je m'en excuse.]\n\n**Important à savoir :** Un statut de livraison vide sur Shopify est normal pour une précommande, ce n'est pas un incident. Votre commande est bien enregistrée et en cours de fabrication ou de réception auprès de nos fournisseurs.\n\nDès que votre colis est pris en charge par le transporteur, vous recevrez automatiquement un email avec votre lien de suivi et une livraison estimée en 3-5 jours ouvrés selon le transporteur choisi.",
       "key_points": "Ton empathique mais honnête. POINT CRITIQUE : un statut Shopify vide sur précommande = NORMAL, ne JAMAIS alarmer le client ni dire 'on va vérifier pourquoi ça ne part pas'. Jamais de fausse promesse sur délai serré. Confirmation paiement + date estimée + processus clair (fabrication → réception → expédition) = rassurant. Si discordance avec date précédente : reconnaître l'erreur, clarifier la vraie date.",
       "example_count": 94
-    },
-    {
-      "topic": "suivi_livraison",
-      "topic_label": "Suivi de colis et litige de livraison",
-      "situation": "Client demande où est son colis, vérifie le statut d'expédition, ou signale que son colis est en transit depuis plusieurs jours ou semble bloqué. Inclut les colis perdus et les retards Chronopost.",
-      "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] a bien été expédiée [le DATE]. Vous pouvez suivre votre colis en temps réel ici :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=[NUMÉRO_SUIVI]\n\nLa livraison est estimée entre le [DATE_DEBUT] et le [DATE_FIN] à votre [point relais / adresse].\n\n**SI BLOCAGE SIGNALÉ**\n\nLe colis est effectivement bloqué en transit depuis plusieurs jours. Nous ouvrons une réclamation auprès de Chronopost de notre côté, et nous vous invitons à faire de même en les contactant au **09 69 391 391** (du lundi au samedi de 8h à 20h), avec votre numéro de suivi **[NUMÉRO_SUIVI]**. Cela accélère généralement le traitement.\n\nNous revenons vers vous dès que nous avons des éléments de réponse.",
-      "key_points": "Ton : rassurant, transparent. Engagements : enquête ouverte de notre côté + invitation au client de faire de même auprès de Chronopost. CRITIQUE : fournir toujours le lien de suivi direct et le numéro de téléphone Chronopost (09 69 391 391, gratuit, lundi-samedi 8h-20h). Réclamation bilatérale = standard pour blocages. Mentionner saturation réseau du sud si applicable. Ne jamais s'engager sur délai d'enquête, donner des nouvelles dès que possible.",
-      "example_count": 104
     },
     {
       "topic": "stock_disponibilite",
@@ -146,26 +250,10 @@
       "example_count": 1
     },
     {
-      "topic": "form_name_form_submitted_2026_12_15_10_35_50",
-      "topic_label": "Form name Form submitted 2026-12-15 10:35:50",
-      "situation": "Form name Form submitted 2026-12-15 10:35:50",
-      "response_template": "Bonjour Mehdi,\n\nAvec 27,7 cm, vous êtes en **43** sur notre guide de tailles. \n\nLes deux coloris sont disponibles en 43 (Cuir Noir et Cuir Marron), vous pouvez commander directement sur le site.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
       "topic": "form_name_form_submitted_2026_12_15_08_37_53",
       "topic_label": "Form name Form submitted 2026-12-15 08:37:53",
       "situation": "Form name Form submitted 2026-12-15 08:37:53",
       "response_template": "Bonjour Ben,\n\nLa Dakota ne sera pas disponible à l'achat lors du pop-up des 18-20 décembre. En revanche, vous pourrez essayer en boutique un modèle à la forme similaire, ce qui vous permettra de trouver votre pointure et de passer commande en ligne ensuite.\n\nN'hésitez pas si vous avez des questions d'ici là.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "commande_14239",
-      "topic_label": "Commande 14239",
-      "situation": "Commande 14239",
-      "response_template": "Bonjour Amélina,\n\nVotre ceinture a bien été expédiée le 9 décembre au Tabac des Champs. Voici votre lien de suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR757910246TS\n\nLe colis ne semblant pas avoir été livré comme prévu, nous ouvrons une réclamation auprès de Chronopost de notre côté. Nous vous invitons également à les contacter directement au 09 69 391 391 (lundi au samedi, 8h à 20h) avec votre numéro de suivi XR757910246TS, cela accélère généralement le traitement.\n\nNous revenons vers vous dès que nous avons des éléments.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
@@ -200,14 +288,6 @@
       "response_template": "Bonjour Johann,\n\nVotre colis retour est bien arrivé chez nous, merci.\n\nLa bonne paire, Embauchoirs bois de cèdre en 42, est prête à partir. Pour la recevoir, il vous reste à choisir le point relais Chronopost (Shop2Shop) où vous souhaitez la recevoir sur cette page :\nhttps://assistant-maxsauveur-production.up.railway.app/erreur/Qgqfj6P3uPxuYRxqFA_RHg\n\nElle partira dès votre confirmation.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 3
-    },
-    {
-      "topic": "remboursement_avoir",
-      "topic_label": "Remboursements et avoirs",
-      "situation": "Client demande confirmation d'un remboursement déjà traité, vérifie le statut d'une transaction bancaire, ou interroge sur un montant différent de ce qu'il attendait.",
-      "response_template": "Bonjour [Prénom],\n\n**REMBOURSEMENT ENREGISTRÉ**\nVotre remboursement de [MONTANT]€ a bien été traité sur [MOYEN DE PAIEMENT : Visa se terminant par XXXX / Alma / PayPal] [LE DATE].\n\nIl peut prendre 2 à 5 jours ouvrés pour apparaître sur votre compte bancaire selon votre établissement. Si après ce délai vous ne voyez toujours rien, contactez votre banque avec la date du remboursement que nous vous confirmons ci-dessus.\n\n**PAIEMENT ALMA**\nPour les paiements en plusieurs échéances Alma : c'est Alma qui rembourse le client (échéances déjà payées remboursées, échéances à venir annulées). Le client peut le vérifier dans son espace client Alma.\n\n**RETOUR INCOMPLET**\nUn remboursement ne peut être traité que lorsque la totalité du colis est reçue et contrôlée en entrepôt.\n\n**MONTANT PARTIEL**\n[SI REMBOURSEMENT PARTIEL : Le remboursement initial de [MONTANT1] € correspondait au prix de [ARTICLE]. Le solde restant de [MONTANT2] € (frais de livraison) vient d'être émis [DATE] sur votre [MOYEN]. Comptez quelques jours ouvrés selon votre banque.]\n\nCordialement,\nJohn – Service Client – Max Sauveur",
-      "key_points": "Ton : informatif, rassurant, transparent. CRITIQUE : lire l'historique Shopify qui fait foi — ne jamais annoncer un délai futur (« sous 3-5 jours ») pour un remboursement déjà traité. Si remboursement enregistré : donner date et montant exacts, préciser le moyen (carte, Alma, PayPal). Pour les remboursements partiels (retour incomplet), clarifier quel montant correspond à quel article. Délai légal remboursement = 14 jours après réception du retour.",
-      "example_count": 181
     },
     {
       "topic": "pointure_conseil",
@@ -288,14 +368,6 @@
       "response_template": "Bonjour Cryos,\n\nVotre commande #13754 est bien en cours de préparation. La livraison est prévue pour la semaine prochaine, dans les délais annoncés.\n\nVous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "pointure_echange",
-      "topic_label": "Échange de pointure après réception",
-      "situation": "Client a reçu une paire dans une mauvaise pointure et souhaite l'échanger. Diagnostic pointure avant retour pour éviter aller-retours inutiles. Conseil basé sur comparaison de modèles Max Sauveur et autres marques comme repères valides. Cas particulier des mocassins : sensation serrée au cou-de-pied au premier essayage (normal). Cas du Powell et modèles qui chaussent légèrement grand : flottement au talon normal.",
-      "response_template": "Bonjour [Prénom],\n\nMerci pour votre retour – on comprend tout à fait la situation.\n\n**AVANT DE RETOURNER : Une question importante sur la pointure**\n\nSur un mocassin notamment, une légère tension au cou-de-pied au premier essayage est souvent trompeur. Le cuir et la semelle en liège s'assouplissent avec le port et se moulent au pied après quelques sorties. Avant de retourner la paire, pouvez-vous me confirmer :\n- Avez-vous essayé la paire à l'intérieur pendant quelques minutes ?\n- Le problème persiste-t-il à la marche, ou était-ce juste la première impression ?\n- À quel endroit exactement trouvez-vous la paire trop grande ou trop serrée ? (en longueur, au cou-de-pied, au talon ?)\n- Comment se comportent vos orteils ? Touchez-vous sur le côté avec le gros orteil ?\n- Le talon « claque »-t-il à la marche (et pas seulement au test statique) ?\n\n**SUR LE FLOTTEMENT AU TALON**\n\nSur certains modèles comme le Powell qui chaussent légèrement grand, 5 à 10 mm de libre au talon sur votre pointure, c'est dans la fourchette attendue et normal.\n\n**Validation pointure par mesure**\nSi vous mesurez votre pied : talon contre un mur, marquer le bout du gros orteil, ajouter 0,2 cm à la mesure obtenue.",
-      "key_points": "Ton : friendly et patient. CRITIQUE : poser diagnostic AVANT accepter retour — une tension au cou-de-pied et un flottement au talon au premier essayage peuvent être normaux selon le modèle. Flottement 5-10 mm au talon sur Powell = fourchette attendue, pas erreur. Évaluer si le problème persiste à la marche (différent du test statique). Ne jamais accepter d'échange sans cette analyse préalable.",
-      "example_count": 131
     },
     {
       "topic": "re__form_name_form_submitted_2026_11_20_05_39_26",
@@ -4974,14 +5046,6 @@
       "topic_label": "RE: RE: Commande #13425 confirmée",
       "situation": "RE: RE: Commande #13425 confirmée",
       "response_template": "Bonjour Florian,\n\nVos Deck Cuir Marron 44 partent cette semaine. Vous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "fwd__commande__13378_confirm_e",
-      "topic_label": "Fwd: Commande #13378 confirmée",
-      "situation": "Fwd: Commande #13378 confirmée",
-      "response_template": "Bonjour Gilles,\n\nC'est bien noté. Votre adresse de livraison pour la commande #13378 (Wico Cuir Grainé Noir, 43) a été mise à jour :\n\nGilles Ketterer\nLe Bourg 9\n2042 Valangin-NE\nSuisse\n\nIl s'agit d'une précommande, dont la livraison est prévue pour mi-novembre 2026. Vous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
