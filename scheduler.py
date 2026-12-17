@@ -16,6 +16,7 @@ import ups_tracking
 import workshop_mail
 import madmax
 import form_autoreply
+import popup_mail7
 import retours
 import erreurs
 import avis
@@ -616,6 +617,15 @@ def start():
         "interval",
         minutes=5,
         id="form_autoreply"
+    )
+
+    # December pop-up: mail 7 gets the remaining stock on Saturday 19 Dec 2026 from 19:30,
+    # once (asked by Samuel on 17 Dec). Before that time, and once done, the job does nothing.
+    scheduler.add_job(
+        popup_mail7.run,
+        "interval",
+        minutes=5,
+        id="popup_mail7"
     )
 
     # Mad Max gift cards: links on 6 Nov, reminders on the 1st of each month.
