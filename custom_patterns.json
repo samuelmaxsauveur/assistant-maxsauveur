@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_18_13_01_40",
+      "topic_label": "Form name Form submitted 2026-12-18 13:01:40",
+      "situation": "Form name Form submitted 2026-12-18 13:01:40",
+      "response_template": "Bonjour Aurélien,\n\nVotre ceinture #14345 sera expédiée lundi 22 décembre. Avec 3 à 5 jours ouvrés de transport, nous ne pouvons pas vous garantir une livraison avant le 25.\n\nNous garantissons les livraisons avant Noël pour les commandes passées jusqu'au 11 décembre.\n\nVous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commander_la_carter",
       "topic_label": "Commander la Carter",
       "situation": "Commander la Carter",
