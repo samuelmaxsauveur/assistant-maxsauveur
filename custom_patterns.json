@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_18_10_11_09",
+      "topic_label": "Form name Form submitted 2026-12-18 10:11:09",
+      "situation": "Form name Form submitted 2026-12-18 10:11:09",
+      "response_template": "Bonjour Thomas,\n\nMerci pour votre message. Pour regarder ça de près, pourriez-vous nous envoyer quelques photos de la semelle ? Idéalement :\n\n- Une vue d'ensemble de la botte (côté extérieur et semelle)\n- Un gros plan sur la zone où la semelle s'arrache\n- Un gros plan sur les clous visibles\n\nDès que nous avons les photos, nous revenons vers vous rapidement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_18_13_01_40",
       "topic_label": "Form name Form submitted 2026-12-18 13:01:40",
       "situation": "Form name Form submitted 2026-12-18 13:01:40",
