@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commander_la_carter",
+      "topic_label": "Commander la Carter",
+      "situation": "Commander la Carter",
+      "response_template": "Bonjour Valentin,\n\nLes ceintures sont en ce moment toutes disponibles au pop-up à Paris, ce qui explique pourquoi le site ne permet pas de les commander en ligne.\n\nElles seront de nouveau disponibles à la commande sur le site dès lundi prochain.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
