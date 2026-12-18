@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__une_commande__14278_est_en_transit",
+      "topic_label": "Re: Une commande #14278 est en transit",
+      "situation": "Re: Une commande #14278 est en transit",
+      "response_template": "Bonjour Lisa,\n\nVotre commande #14278 a bien été expédiée le 14 décembre via Colissimo. Voici votre lien de suivi : https://www.laposte.fr/outils/suivre-vos-envois?code=CB617243657FR\n\nLa livraison est estimée entre le 21 et le 31 décembre à votre adresse en Belgique.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_18_10_11_09",
       "topic_label": "Form name Form submitted 2026-12-18 10:11:09",
       "situation": "Form name Form submitted 2026-12-18 10:11:09",
