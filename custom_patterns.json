@@ -2,6 +2,30 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_19_15_53_04",
+      "topic_label": "Form name Form submitted 2026-12-19 15:53:04",
+      "situation": "Form name Form submitted 2026-12-19 15:53:04",
+      "response_template": "Bonjour,\n\nLa procédure d'échange est identique à celle d'une commande classique : il n'y a pas de règle spécifique aux précommandes.\n\nVoici comment procéder :\n\n1. Téléchargez et remplissez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « avoir »)\n2. Glissez-le dans le colis et expédiez la ceinture à :\n   SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n3. Dès réception et contrôle, nous vous enverrons un avoir de 124 € pour repasser commande en taille 85.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "demande_commande_en_cours",
+      "topic_label": "Demande commande en cours",
+      "situation": "Demande commande en cours",
+      "response_template": "Bonjour David,\n\nVotre ceinture Jonas Marron (taille 75) sera expédiée ce lundi 22 décembre. Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_19_19_22_10",
+      "topic_label": "Form name Form submitted 2026-12-19 19:22:10",
+      "situation": "Form name Form submitted 2026-12-19 19:22:10",
+      "response_template": "Bonjour Matéo,\n\nMerci pour votre message.\n\nPour vérifier ce qui s'est passé à la préparation de votre commande #13770, pouvez-vous nous envoyer deux photos en réponse à ce mail :\n1. l'étiquette collée sur la ceinture \n2. la ceinture reçue.\n\nDès réception, nous revenons vers vous très rapidement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
