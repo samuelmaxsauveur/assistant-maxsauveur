@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__demande_de_remplacement___boots_wico_cuir_grain__noi",
+      "topic_label": "Re: Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
+      "situation": "Re: Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
+      "response_template": "Bonjour Suthagar,\n\nMerci pour vos mots, c'est un plaisir.\n\nTrès bonnes fêtes de fin d'année à vous également.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__demande_de_remplacement___boots_wico_cuir_grain__noir___",
       "topic_label": "Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
       "situation": "Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
@@ -302,14 +310,6 @@
       "topic_label": "Form name Form submitted 2026-12-02 18:26:34 – Retour commande #14141",
       "situation": "Form name Form submitted 2026-12-02 18:26:34 – Retour commande #14141",
       "response_template": "Bonjour Fahd,\n\nMerci pour le suivi. Nous confirmons la réception de votre colis et allons vérifier côté logistique. Comptez jusqu'à 10 jours ouvrés pour le traitement, la période étant particulièrement chargée en ce moment. Vous recevrez l'avoir par email dès que c'est traité.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__re__demande_de_remplacement___boots_wico_cuir_grain__noi",
-      "topic_label": "Re: Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
-      "situation": "Re: Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
-      "response_template": "Bonjour Suthagar,\n\nVotre paire a bien été réceptionnée chez nous le 14 décembre et est actuellement en cours de traitement avec notre atelier. Comptez 6 à 8 semaines à partir de cette date, soit un retour prévu courant février (ou fin décembre si c'est un échange direct). Vous recevrez un email avec un lien de suivi dès que la paire repart.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
