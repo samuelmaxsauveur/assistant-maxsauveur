@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_19_11_32_55",
+      "topic_label": "Re: Form name Form submitted 2026-12-19 11:32:55",
+      "situation": "Re: Form name Form submitted 2026-12-19 11:32:55",
+      "response_template": "Bonjour Blandine,\n\nLa commande est bien passée, vous recevrez un email avec votre lien de suivi dès l'expédition.\n\nBonnes fêtes !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_19_15_53_04",
       "topic_label": "Re: Form name Form submitted 2026-12-19 15:53:04",
       "situation": "Re: Form name Form submitted 2026-12-19 15:53:04",
