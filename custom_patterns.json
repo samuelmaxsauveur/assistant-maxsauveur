@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_19_15_53_04",
+      "topic_label": "Re: Form name Form submitted 2026-12-19 15:53:04",
+      "situation": "Re: Form name Form submitted 2026-12-19 15:53:04",
+      "response_template": "Bonjour Matys,\n\nLe Morricone va revenir en ligne, il faut juste patienter quelques semaines, le temps que le stock soit mis à jour.\n\nLe plus simple : activez l'alerte directement sur la fiche produit en cliquant sur la taille barrée, puis « Prévenez-moi quand disponible ». Vous serez notifié dès qu'il sera de nouveau commandable.\n\nBelles fêtes à vous aussi !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__demande_de_remplacement___boots_wico_cuir_grain__noi",
       "topic_label": "Re: Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
       "situation": "Re: Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
