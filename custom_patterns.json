@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__demande_de_remplacement___boots_wico_cuir_grain__noir___",
+      "topic_label": "Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
+      "situation": "Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
+      "response_template": "Bonjour Suthagar,\n\nVotre remboursement de 254,15 € a bien été traité ce matin sur votre moyen de paiement d'origine via Payplug. Comptez 2 à 5 jours ouvrés pour qu'il apparaisse sur votre compte selon votre banque.\n\nUn point important : votre carte cadeau Mad Max (code MADMAX-2B3KEA, 30 €) est annulée suite à ce remboursement, conformément aux conditions de l'opération.\n\nBonne continuation,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_19_11_32_55",
       "topic_label": "Form name Form submitted 2026-12-19 11:32:55",
       "situation": "Form name Form submitted 2026-12-19 11:32:55",
@@ -598,14 +606,6 @@
       "topic_label": "Re: Commande n°13637 non expédiée",
       "situation": "Re: Commande n°13637 non expédiée",
       "response_template": "Bonjour Timothé,\n\nLa livraison de la Gigi Ceinture Cuir Lézard Noir n'a jamais été prévue pour mi-novembre : il s'agit d'une précommande Gigi/Morricone dont la date annoncée a toujours été mi-décembre 2026, aussi bien dans les newsletters que sur la fiche produit. Selon la date de commande, certaines livraisons peuvent même s'étaler jusqu'à mi-janvier.\n\nVotre commande #13637 est bien enregistrée et le paiement est confirmé. L'expédition est en cours de préparation et vous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__demande_de_remplacement___boots_wico_cuir_grain__noir___",
-      "topic_label": "Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
-      "situation": "Re: Demande de remplacement – Boots Wico cuir grainé noir – Commande n° #13943 – Produit non conforme",
-      "response_template": "Bonjour Suthagar,\n\nLe colis a bien été pris en charge, et notre dossier de réparation est ouvert en attente de sa réception par notre entrepôt.\n\nUne fois qu'il sera arrivé chez nous, nous vous confirmons la réception et vous tenons informé de la suite avec l'atelier.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
