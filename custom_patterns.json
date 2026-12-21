@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commander_la_carter",
+      "topic_label": "Re: Commander la Carter",
+      "situation": "Re: Commander la Carter",
+      "response_template": "Bonjour Valentin,\n\nComme précisé dans l'e-mail que vous avez reçu, ce code était valable jusqu'au 30 juin 2026. C'est la raison pour laquelle il ne fonctionne pas.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_21_14_24_50",
       "topic_label": "Form name Form submitted 2026-12-21 14:24:50",
       "situation": "Form name Form submitted 2026-12-21 14:24:50",
