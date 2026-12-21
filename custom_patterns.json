@@ -2,6 +2,22 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_15_10_35_50",
+      "topic_label": "Re: Form name Form submitted 2026-12-15 10:35:50",
+      "situation": "Re: Form name Form submitted 2026-12-15 10:35:50",
+      "response_template": "Bonjour Mehdi,\n\nPardon ! Le principe est le même sur le Blucher : il chausse légèrement petit, donc avec votre mesure de 27,4 cm, je vous recommande le 42.\n\nLe 42 et le 43 sont tous deux disponibles en stock.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_19_19_22_10",
+      "topic_label": "Form name Form submitted 2026-12-19 19:22:10",
+      "situation": "Form name Form submitted 2026-12-19 19:22:10",
+      "response_template": "Bonjour Matéo,\n\nMerci pour les photos. Vous avez bien reçu La Gigi Ceinture Cuir Marron taille 90 à la place de Morricone Ceinture Western Cuir de veau Noir taille 90 au lieu de Morricone (ceinture western en cuir de veau noir) en 90 : l'erreur vient de notre préparation, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-21/LABEL-212909a5-41aa-4718-b747-754af4a82c28-1797863995077-6A08556012836.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_21_14_24_50",
       "topic_label": "Re: Form name Form submitted 2026-12-21 14:24:50",
       "situation": "Re: Form name Form submitted 2026-12-21 14:24:50",
@@ -22,14 +38,6 @@
       "topic_label": "Fwd: Commande #13561 confirmée",
       "situation": "Fwd: Commande #13561 confirmée",
       "response_template": "Bonjour Louis,\n\nVotre Gigi Ceinture Cuir Lézard Noir (commande #13561) part aujourd'hui même. Nous en sommes désolés, elle n'a pas été traitée la semaine dernière.\n\nVous pourrez suivre votre colis via ce lien dès sa prise en charge par le transporteur :\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR767962897TS\n\nBonne journée,\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__form_name_form_submitted_2026_12_15_10_35_50",
-      "topic_label": "Re: Form name Form submitted 2026-12-15 10:35:50",
-      "situation": "Re: Form name Form submitted 2026-12-15 10:35:50",
-      "response_template": "Bonjour Mehdi,\n\nParaboot Columbia en 7.5 UK et Ghbass Weejuns en 8 US, c'est respectivement du 42 et du 42 EU également, ce qui correspond bien à votre taille habituelle.\n\nLe Paul est un mocassin qui chausse serré, notamment au cou-de-pied, avec un maintien qui repose entièrement sur la pression du cuir (pas de lacets). Avec un talon fin, ce chaussant peut parfois sembler moins naturel au premier essai.\n\nVoici ma recommandation : avec votre mesure de 27,4 cm, le 43 reste techniquement juste selon notre guide. Cela dit, si vous portez du 42 sur vos Paraboots et Weejuns et que vous vous y sentez bien, le 42 peut fonctionner sur le Paul, en sachant que ce sera serré au début et que le cuir se détend avec le port.\n\nSi vous préférez avoir un peu plus d'aisance dès le départ, notamment avec un talon fin qui pourrait créer du jeu en 42, le 43 reste le choix le plus sûr.\n\nLe 42 et le 43 sont tous deux disponibles en stock.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
@@ -206,14 +214,6 @@
       "topic_label": "Demande commande en cours",
       "situation": "Demande commande en cours",
       "response_template": "Bonjour David,\n\nVotre ceinture Jonas Marron (taille 75) sera expédiée ce lundi 22 décembre. Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "form_name_form_submitted_2026_12_19_19_22_10",
-      "topic_label": "Form name Form submitted 2026-12-19 19:22:10",
-      "situation": "Form name Form submitted 2026-12-19 19:22:10",
-      "response_template": "Bonjour Matéo,\n\nMerci pour votre message.\n\nPour vérifier ce qui s'est passé à la préparation de votre commande #13770, pouvez-vous nous envoyer deux photos en réponse à ce mail :\n1. l'étiquette collée sur la ceinture \n2. la ceinture reçue.\n\nDès réception, nous revenons vers vous très rapidement.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
