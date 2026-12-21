@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__form_name_form_submitted_2026_11_20_05_39_26",
+      "topic_label": "Re: Re: Form name Form submitted 2026-11-20 05:39:26",
+      "situation": "Re: Re: Form name Form submitted 2026-11-20 05:39:26",
+      "response_template": "Bonjour Matthieu,\n\nNous communiquerons sur cette offre dès la semaine prochaine, avec toutes les informations pour en profiter.\n\nRestez attentif à nos prochains messages !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_21_10_17_34",
       "topic_label": "Form name Form submitted 2026-12-21 10:17:34",
       "situation": "Form name Form submitted 2026-12-21 10:17:34",
