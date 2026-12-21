@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_21_14_24_50",
+      "topic_label": "Re: Form name Form submitted 2026-12-21 14:24:50",
+      "situation": "Re: Form name Form submitted 2026-12-21 14:24:50",
+      "response_template": "Bonjour Valérie,\n\nC'est fait, nous venons de mettre à jour le point relais de livraison avec La Poste de Châtelaillon-Plage. Vous recevrez votre lien de suivi dès l'expédition.\n\nBonnes vacances !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__pop_up___informations_importantes",
       "topic_label": "Re: Pop-up : informations importantes",
       "situation": "Re: Pop-up : informations importantes",
