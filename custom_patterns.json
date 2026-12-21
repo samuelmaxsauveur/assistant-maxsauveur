@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_21_10_17_34",
+      "topic_label": "Form name Form submitted 2026-12-21 10:17:34",
+      "situation": "Form name Form submitted 2026-12-21 10:17:34",
+      "response_template": "Bonjour Sophie,\n\nMerci pour vos retours sur nos produits !\n\nPour l'échange, voici ce que je vous propose : retournez la ceinture en taille 90 et nous vous enverrons un avoir incluant la remise dont vous avez bénéficié lors de votre commande. Vous pourrez l'utiliser pour commander la bonne taille dès qu'elle sera disponible.\n\nPour la procédure de retour :\n1. Téléchargez et remplissez le bon de retour (motif : « avoir ») : https://maxsauveur.com/pages/livraison-et-retour\n2. Glissez-le dans le colis et expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nConcernant les tailles 95 et 100, elles sont malheureusement épuisées en ce moment. Je vous invite à activer l'alerte sur la fiche produit (cliquez sur la taille barrée, puis « Prévenez-moi quand disponible ») pour être notifiée dès le réassort.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commander_la_carter",
       "topic_label": "Re: Commander la Carter",
       "situation": "Re: Commander la Carter",
