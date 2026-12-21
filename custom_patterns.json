@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__pop_up___informations_importantes",
+      "topic_label": "Re: Pop-up : informations importantes",
+      "situation": "Re: Pop-up : informations importantes",
+      "response_template": "Bonjour Christelle,\n\nNous avons bien ouvert une réclamation auprès de Chronopost et attendons leur retour. Le colis XR757906198TS est disponible pour suivi ici : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR757906198TS\n\nNous revenons vers vous dès que nous avons une réponse de leur part.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "fwd__commande__13561_confirm_e",
       "topic_label": "Fwd: Commande #13561 confirmée",
       "situation": "Fwd: Commande #13561 confirmée",
