@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_20_20_03_30",
+      "topic_label": "Form name Form submitted 2026-12-20 20:03:30",
+      "situation": "Form name Form submitted 2026-12-20 20:03:30",
+      "response_template": "Bonjour Fanny,\n\nVotre commande #14344 est bien enregistrée et le paiement est confirmé. Votre colis part demain matin.\n\nCela dit, notre garantie livraison avant Noël s'appliquait aux commandes passées jusqu'au 13 décembre. Passé cette date, nous ne pouvons malheureusement pas garantir la réception avant le 25. Votre colis devrait arriver dans les tout premiers jours après les fêtes.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "votre_commande_max_sauveur___information_importante",
       "topic_label": "Votre commande Max Sauveur — information importante",
       "situation": "Votre commande Max Sauveur — information importante",
