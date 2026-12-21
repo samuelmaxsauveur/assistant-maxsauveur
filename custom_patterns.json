@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_21_14_24_50",
+      "topic_label": "Form name Form submitted 2026-12-21 14:24:50",
+      "situation": "Form name Form submitted 2026-12-21 14:24:50",
+      "response_template": "Bonjour Valérie,\n\nPas de problème, la ceinture n'est pas encore expédiée. Votre commande est actuellement orientée vers un point relais Chrono2Shop, nous ne pouvons donc modifier que vers un autre point relais Chrono2Shop.\n\nPour trouver le relais qui vous convient, rendez-vous ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\nDès que vous avez le nom et l'adresse complète du point relais souhaité, répondez-nous et nous faisons la modification.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__14436_confirm_e",
       "topic_label": "Re: Commande #14436 confirmée",
       "situation": "Re: Commande #14436 confirmée",
