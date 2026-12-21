@@ -2,6 +2,54 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__une_commande__13677_a__t__livr_e",
+      "topic_label": "Re: Une commande #13677 a été livrée",
+      "situation": "Re: Une commande #13677 a été livrée",
+      "response_template": "Bonjour Guillaume,\n\nFermer au deuxième cran, c'est en réalité une bonne position : ça laisse de la marge pour serrer quand le cuir s'assouplit légèrement avec le temps. Ce n'est pas forcément signe que la taille est trop petite.\n\nCela dit, l'aisance peut varier selon l'épaisseur du denim et la hauteur de vos pantalons. Si vous portez des jeans épais ou des pantalons taille haute, passer au 90 peut effectivement apporter plus de confort. C'est vraiment une question de préférence personnelle.\n\nSi vous souhaitez tout de même tenter le 90, sachez que les deux modèles sont actuellement épuisés dans cette taille. Je vous invite à activer l'alerte directement sur la fiche produit en cliquant sur la taille barrée : vous serez prévenu dès un éventuel retour en stock.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_18_19_42_05",
+      "topic_label": "Form name Form submitted 2026-12-18 19:42:05",
+      "situation": "Form name Form submitted 2026-12-18 19:42:05",
+      "response_template": "Bonjour Marion,\n\nMerci pour votre commande #14304.\n\nLa Dakota Cuir Noir est une précommande, avec une livraison prévue mi-janvier 2026, comme indiqué sur la fiche produit au moment de l'achat. Elle n'est donc pas encore expédiée à ce stade.\n\nVous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_19_10_18_15",
+      "topic_label": "Form name Form submitted 2026-12-19 10:18:15",
+      "situation": "Form name Form submitted 2026-12-19 10:18:15",
+      "response_template": "Bonjour David,\n\nLe suivi indique que votre colis a bien été livré le 16 décembre au point relais MARCHE D A COTE, à Aulnay-sous-Bois.\n\nNous ouvrons une réclamation auprès de Chronopost de notre côté. Je vous invite à les contacter également directement au **09 69 391 391** (lundi-samedi, 8h-20h) avec votre numéro de suivi **XR762449853TS** : un double signalement accélère généralement la résolution.\n\nNous revenons vers vous dès que nous avons des éléments.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "14348_commande_ceinture",
+      "topic_label": "14348 commande ceinture",
+      "situation": "14348 commande ceinture",
+      "response_template": "Bonjour Valérie,\n\nMême en expédiant votre ceinture dès demain matin, Chronopost ne peut malheureusement pas garantir une livraison avant Noël à cette période de l'année. Le délai est trop court.\n\nVotre commande #14348 partira dans les prochains jours et vous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "au",
+      "topic_label": "Au",
+      "situation": "Au",
+      "response_template": "Bonjour Stéphane,\n\nAucune fermeture de prévue. Le 45 est simplement une pointure dont les stocks sont naturellement plus limités que les tailles intermédiaires, et qui part vite.\n\nEn ce moment, nous avons 22 modèles disponibles en 45. En voici la liste :\n\nPaul Cuir noir (9 paires)\nPaul Cuir marron (3 paires)\nPaul Cuir grainé marron (1 paire)\nPaul Cuir grainé noir (1 paire)\nPenny Loafer Cuir noir (4 paires)\nPenny Loafer Cuir marron (3 paires)\nPenny Loafer Cuir bordeaux (1 paire)\nHorsebit Loafer Cuir noir (1 paire)\nBlucher Cuir noir (3 paires)\nBlucher Cuir marron (3 paires)\nBrogues Cuir marron (3 paires)\nBrogues Cuir bordeaux (1 paire)\nBrogues Cuir grainé noir (2 paires)\nBrogues Cuir grainé bordeaux (2 paires)\nDeck Cuir bordeaux (1 paire)\nDeck Cuir marron (1 paire)\nWayne Cuir noir (3 paires)\nPowell Daim suède taupe (1 paire)\nPowell Cuir grainé marron (1 paire)\nWico Cuir grainé noir (2 paires)\nWico Veau velours chocolat (2 paires)\n\nVotre avoir de 287 € (code Q32J84YPAWLE) est toujours actif jusqu'au 19 mai 2027, utilisable sur ces modèles et bien d'autres.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "commande__14342_confirm_e",
+      "topic_label": "Commande #14342 confirmée",
+      "situation": "Commande #14342 confirmée",
+      "response_template": "Bonjour Marianne,\n\nVotre ceinture Jamie partira ce lundi 22 décembre. La livraison est estimée entre le 28 et le 30 décembre à votre point relais.\n\nVous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_20_20_03_30",
       "topic_label": "Form name Form submitted 2026-12-20 20:03:30",
       "situation": "Form name Form submitted 2026-12-20 20:03:30",
@@ -5318,14 +5366,6 @@
       "topic_label": "Re: Demande de remboursement - Commande n°9249 - Colis non livré",
       "situation": "Re: Demande de remboursement - Commande n°9249 - Colis non livré",
       "response_template": "Bonjour Taranis,\n\nNous sommes toujours en attente d'une réponse de Chronopost, qui doit nous confirmer la destination exacte du colis. De notre côté, nous n'avons pas retrouvé votre paire en entrepôt, ce qui nous amène à approfondir l'enquête avec le transporteur avant de pouvoir vous apporter une réponse claire.\n\nDès que nous avons leurs retours, nous revenons vers vous sans attendre.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "au",
-      "topic_label": "Au",
-      "situation": "Au",
-      "response_template": "Bonjour Stéphane,\n\nMerci pour ce retour détaillé et pour la qualité de votre démarche.\n\nAvant de nous prononcer, nous souhaitons pouvoir évaluer l'état de la paire de notre côté. Pourriez-vous nous envoyer quelques photos des semelles extérieures ? Cela nous permettra de vérifier si la paire est en état de remise en vente.\n\nSi c'est le cas, nous vous ferons un avoir et vous pourrez recommander le modèle de votre choix sur le site.\n\nCordialement,\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
