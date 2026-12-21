@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "votre_commande_max_sauveur___information_importante",
+      "topic_label": "Votre commande Max Sauveur — information importante",
+      "situation": "Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Florent,\n\nVotre commande #14359 est bien enregistrée, mais nous devons vous informer que les Deck Cuir Marron en 40 ne sont plus disponibles en stock au moment de sa préparation. Nous ne pouvons donc pas vous les expédier.\n\nDeux options s'offrent à vous :\n\n**Un produit de substitution** : si un autre modèle ou coloris vous intéresse, nous pouvons orienter votre commande dans ce sens. N'hésitez pas à nous indiquer vos préférences et nous ferons le nécessaire.\n\n**Un remboursement partiel** : nous remboursons le montant des Deck directement sur votre moyen de paiement, et expédions le lait nettoyant séparément.\n\nDites-nous simplement quelle option vous convient le mieux et nous prenons en charge la suite immédiatement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 11
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_19_11_32_55",
       "topic_label": "Re: Form name Form submitted 2026-12-19 11:32:55",
       "situation": "Re: Form name Form submitted 2026-12-19 11:32:55",
@@ -440,14 +448,6 @@
       "response_template": "Bonjour Malcolm,\n\nLe Jonas en Cuir de veau Noir taille 80 est actuellement épuisé. Un réassort est prévu en février.\n\nVous pouvez activer l'alerte directement sur la fiche produit (cliquez sur la taille barrée, puis \"Prévenez-moi quand disponible\") pour être notifié dès sa remise en stock.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "votre_commande_max_sauveur___information_importante",
-      "topic_label": "Votre commande Max Sauveur — information importante",
-      "situation": "Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Charlène,\n\nVotre commande de la ceinture Liam en cuir Python Noir (95) est bien enregistrée, mais suite à une mauvaise synchronisation de nos stocks, nous ne sommes malheureusement pas en mesure de vous l'expédier.\n\nNous avons plusieurs autres modèles disponibles qui pourraient vous plaire. Je serais ravi de vous orienter vers l'un d'eux selon vos goûts et préférences, si vous me dites ce que vous recherchez (style, coloris, occasion). Vous pouvez également parcourir notre sélection directement sur le site.\n\nSi aucune alternative ne vous convient, nous procéderons bien sûr à un remboursement intégral de votre commande.\n\nDites-moi ce que vous préférez et je m'occupe de la suite.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 10
     },
     {
       "topic": "commande__13247",
