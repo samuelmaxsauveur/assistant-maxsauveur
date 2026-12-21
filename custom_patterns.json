@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "probl_me_retour_suite_offre_black_friday",
+      "topic_label": "Problème retour suite offre black Friday",
+      "situation": "Problème retour suite offre black Friday",
+      "response_template": "Bonjour Camille,\n\nPas d'inquiétude. Nous allons vous envoyer un avoir valable sur toute la collection, pour que vous puissiez commander autre chose maintenant ou sur les prochaines collections. Il sera valable un an.\n\nNous revenons vers vous dès qu'il est créé, avec le montant et le code.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_15_10_35_50",
       "topic_label": "Re: Form name Form submitted 2026-12-15 10:35:50",
       "situation": "Re: Form name Form submitted 2026-12-15 10:35:50",
