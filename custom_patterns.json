@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "fwd__commande__13561_confirm_e",
+      "topic_label": "Fwd: Commande #13561 confirmée",
+      "situation": "Fwd: Commande #13561 confirmée",
+      "response_template": "Bonjour Louis,\n\nVotre Gigi Ceinture Cuir Lézard Noir (commande #13561) part aujourd'hui même. Nous en sommes désolés, elle n'a pas été traitée la semaine dernière.\n\nVous pourrez suivre votre colis via ce lien dès sa prise en charge par le transporteur :\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR767962897TS\n\nBonne journée,\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_15_10_35_50",
       "topic_label": "Re: Form name Form submitted 2026-12-15 10:35:50",
       "situation": "Re: Form name Form submitted 2026-12-15 10:35:50",
