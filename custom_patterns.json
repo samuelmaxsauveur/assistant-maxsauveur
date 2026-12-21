@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "votre_commande_max_sauveur___information_importante",
+      "topic_label": "Votre commande Max Sauveur — information importante",
+      "situation": "Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Mélanie,\n\nVotre commande #14341 est bien enregistrée, mais nous devons vous informer que la ceinture Carter Daim Marron Cognac en taille 90 n'est malheureusement plus disponible en stock au moment de la préparation de votre colis. Nous aurions dû vous prévenir plus tôt, et nous en sommes sincèrement navrés.\n\nDeux options s'offrent à vous :\n\n**Un produit de substitution** : si une autre couleur ou un autre modèle de la collection vous intéresse, dites-le nous et nous ferons notre possible pour vous le proposer dans les mêmes conditions.\n\n**Un remboursement complet** de votre commande : nous procédons au virement sur votre moyen de paiement d'origine dès votre confirmation, avec un délai de 2 à 5 jours ouvrés selon votre banque.\n\nDites-nous simplement quelle option vous convient le mieux et nous nous occupons du reste immédiatement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 12
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
@@ -16,14 +24,6 @@
       "response_template": "Bonjour [Prénom],\n\n**SITUATION DE STOCK**\n\nVotre commande #[NUM] ([PRODUIT], [VARIANTE]) ne peut pas être expédiée en totalité : la taille [TAILLE] n'est plus disponible en stock suite à une mauvaise synchronisation de notre côté. Nous sommes navrés de cette situation.\n\n**NOUS VOUS PROPOSONS DEUX OPTIONS**\n\n**Option 1 : Accepter une taille alternative**\nLa taille [TAILLE_ALTERNATIVE] est disponible. Si vous mesurez [MESURE] cm de pied, cette taille peut tout à fait vous convenir [expliquer pourquoi].\n\n**Option 2 : Remboursement partiel**\nNous remboursons le montant des [ARTICLE INDISPONIBLE] directement sur votre moyen de paiement, et expédions [RESTE DE COMMANDE : ex. lait nettoyant] séparément.\n\n**POUR L'AVENIR**\n\nNous vous invitons à activer l'alerte directement sur la fiche produit : vous serez notifié en priorité d'un réassort.\n\nDites-nous simplement quelle option vous convient le mieux et nous prenons en charge la suite immédiatement.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "Ton transparent, rassurant. Proposer alternative AVANT remboursement. Toujours donner les deux options (taille alternative + remboursement partiel). Clarifier quel article est indisponible et comment le reste sera traité (expédition sépaissée du reste). Ne pas s'engager sur réassort incertain. CRITIQUE : ne jamais laisser une commande bloquée longtemps — résoudre rapidement avec le client. Promouvoir alerte taille comme solution.",
       "example_count": 68
-    },
-    {
-      "topic": "votre_commande_max_sauveur___information_importante",
-      "topic_label": "Votre commande Max Sauveur — information importante",
-      "situation": "Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Florent,\n\nVotre commande #14359 est bien enregistrée, mais nous devons vous informer que les Deck Cuir Marron en 40 ne sont plus disponibles en stock au moment de sa préparation. Nous ne pouvons donc pas vous les expédier.\n\nDeux options s'offrent à vous :\n\n**Un produit de substitution** : si un autre modèle ou coloris vous intéresse, nous pouvons orienter votre commande dans ce sens. N'hésitez pas à nous indiquer vos préférences et nous ferons le nécessaire.\n\n**Un remboursement partiel** : nous remboursons le montant des Deck directement sur votre moyen de paiement, et expédions le lait nettoyant séparément.\n\nDites-nous simplement quelle option vous convient le mieux et nous prenons en charge la suite immédiatement.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 11
     },
     {
       "topic": "re__form_name_form_submitted_2026_12_19_11_32_55",
