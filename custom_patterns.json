@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande__13761",
+      "topic_label": "Commande #13761",
+      "situation": "Commande #13761",
+      "response_template": "Bonjour Maxime,\n\nMerci pour votre message. Pourriez-vous nous envoyer quelques photos de la ceinture reçue, notamment de l'article dans son ensemble et de l'étiquette sur la ceinture ? Cela nous permettra de vérifier et de revenir vers vous rapidement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_15_10_35_50",
       "topic_label": "Re: Form name Form submitted 2026-12-15 10:35:50",
       "situation": "Re: Form name Form submitted 2026-12-15 10:35:50",
