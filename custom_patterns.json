@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_22_12_52_19",
+      "topic_label": "Form name Form submitted 2026-12-22 12:52:19",
+      "situation": "Form name Form submitted 2026-12-22 12:52:19",
+      "response_template": "Bonjour Vi,\n\nLa Chelsea Chapman Cuir Noir ne sera pas réassortie. C'est un modèle en fin de série.\n\nLe 43 en noir est encore disponible sur le site si jamais c'est votre taille.\n\nBonne journée,\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__14196_confirm_e",
       "topic_label": "Re: Commande #14196 confirmée",
       "situation": "Re: Commande #14196 confirmée",
