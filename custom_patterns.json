@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "_change",
+      "topic_label": "Échange",
+      "situation": "Échange",
+      "response_template": "Bonjour,\n\nMerci pour votre message.\n\nPour les achats réalisés lors de l'événement du 18 décembre, les échanges ne sont normalement pas possibles. Pourriez-vous me préciser quel article vous souhaiteriez échanger et pour quelle raison ? Cela nous permettra d'examiner votre situation.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__une_commande__13668_est_en_transit",
       "topic_label": "Re: Re: Une commande #13668 est en transit",
       "situation": "Re: Re: Une commande #13668 est en transit",
