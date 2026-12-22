@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__13603_confirm_e",
+      "topic_label": "Re: Commande #13603 confirmée",
+      "situation": "Re: Commande #13603 confirmée",
+      "response_template": "Bonjour Harmonie,\n\nMerci pour votre retour ! Pour que nous puissions traiter votre dossier, nous avons besoin de trois photos :\n\n1. L'étiquette fixée sur la ceinture reçue\n2. Une photo de la ceinture elle-même\n3. Une photo de la taille indiquée\n\nDès réception, nous revenons vers vous rapidement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_18_10_11_09",
       "topic_label": "Re: Form name Form submitted 2026-12-18 10:11:09",
       "situation": "Re: Form name Form submitted 2026-12-18 10:11:09",
