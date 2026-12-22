@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_15_10_35_50",
+      "topic_label": "Re: Form name Form submitted 2026-12-15 10:35:50",
+      "situation": "Re: Form name Form submitted 2026-12-15 10:35:50",
+      "response_template": "Bonjour Mehdi,\n\nLe 42,5 est effectivement disponible sur le Blucher Cuir Noir. C'est une option tout à fait raisonnable si vous préférez un peu plus de jeu.\n\nPour être précis : avec 27,4 cm de pied, le 42 est la taille qui correspond au guide pour ce modèle qui chausse légèrement petit. Votre 42 de ville (Columbia, Weejuns) vous va bien, ce qui conforte cette recommandation. Le 42,5 sera légèrement plus confortable dès le premier port, mais le 42 s'assouplira aussi rapidement avec le cuir.\n\nLes deux tailles sont disponibles, le choix vous appartient.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_19_10_18_15",
       "topic_label": "Re: Form name Form submitted 2026-12-19 10:18:15",
       "situation": "Re: Form name Form submitted 2026-12-19 10:18:15",
@@ -184,14 +192,6 @@
       "response_template": "Bonjour Camille,\n\nPas d'inquiétude. Nous allons vous envoyer un avoir valable sur toute la collection, pour que vous puissiez commander autre chose maintenant ou sur les prochaines collections. Il sera valable un an.\n\nNous revenons vers vous dès qu'il est créé, avec le montant et le code.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__form_name_form_submitted_2026_12_15_10_35_50",
-      "topic_label": "Re: Form name Form submitted 2026-12-15 10:35:50",
-      "situation": "Re: Form name Form submitted 2026-12-15 10:35:50",
-      "response_template": "Bonjour Mehdi,\n\nPardon ! Le principe est le même sur le Blucher : il chausse légèrement petit, donc avec votre mesure de 27,4 cm, je vous recommande le 42.\n\nLe 42 et le 43 sont tous deux disponibles en stock.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "form_name_form_submitted_2026_12_19_19_22_10",
