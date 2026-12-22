@@ -1,6 +1,9 @@
 [build]
 builder = "nixpacks"
 buildCommand = "pip install -r requirements.txt && playwright install chromium && playwright install-deps chromium || true"
+# custom_patterns.json est la sauvegarde des réponses types, réécrite sur GitHub après
+# chaque mail envoyé. La base sur /data fait foi : ce fichier ne redéploie plus le site.
+watchPatterns = ["**", "!/custom_patterns.json"]
 
 [deploy]
 startCommand = "gunicorn app:app -c gunicorn.conf.py"
