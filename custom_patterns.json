@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__14196_confirm_e",
+      "topic_label": "Re: Commande #14196 confirmée",
+      "situation": "Re: Commande #14196 confirmée",
+      "response_template": "Bonjour Manuela,\n\nVotre ceinture Liam Cuir Noir a bien été expédiée le 17 décembre. Vous pouvez suivre votre colis ici :\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR765605402TS\n\nLa livraison est prévue au point relais Le Glou-Glou.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "demande_d__change_de_taille___ceinture_gigi___cuir_l_zard_no",
       "topic_label": "Demande d’échange de taille – ceinture Gigi - cuir lézard noir 90",
       "situation": "Demande d’échange de taille – ceinture Gigi - cuir lézard noir 90",
