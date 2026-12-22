@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__une_commande__13407_a__t__livr_e",
+      "topic_label": "Re: Une commande #13407 a été livrée",
+      "situation": "Re: Une commande #13407 a été livrée",
+      "response_template": "Bonjour Steve,\n\nMerci pour votre suivi. Si notre entrepôt a bien réceptionné votre colis, comme l'indique votre suivi Colissimo, comptez 14 jours ouvrables à compter de la date de réception chez nous pour que nous procédions au remboursement ou à l'échange.\n\nVous recevrez un email de confirmation dès que le colis sera pris en charge par notre équipe logistique.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__13603_confirm_e",
       "topic_label": "Re: Commande #13603 confirmée",
       "situation": "Re: Commande #13603 confirmée",
