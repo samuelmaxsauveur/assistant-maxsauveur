@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_19_10_18_15",
+      "topic_label": "Re: Form name Form submitted 2026-12-19 10:18:15",
+      "situation": "Re: Form name Form submitted 2026-12-19 10:18:15",
+      "response_template": "Bonjour David,\n\nMerci pour ces précisions. Nous avons bien ouvert une réclamation auprès de Chronopost avec les éléments que vous nous avez transmis, et nous revenons vers vous dès que nous avons une réponse de leur part.\n\nBonne soirée,\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_change",
       "topic_label": "Échange",
       "situation": "Échange",
