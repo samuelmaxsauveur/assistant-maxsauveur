@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__retour_14188",
+      "topic_label": "Re: retour 14188",
+      "situation": "Re: retour 14188",
+      "response_template": "Hi Graziano,\n\nWe don't have confirmation that your return has been received by our logistics team yet. Without that confirmation, we're not able to trigger the refund process on Alma's side.\n\nCould you share your return tracking number? That will allow us to locate the parcel and move things forward.\n\nJohn – Customer Care – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__une_commande__13668_est_en_transit",
       "topic_label": "Re: Une commande #13668 est en transit",
       "situation": "Re: Une commande #13668 est en transit",
