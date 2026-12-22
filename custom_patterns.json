@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__une_commande__13668_est_en_transit",
+      "topic_label": "Re: Re: Re: Une commande #13668 est en transit",
+      "situation": "Re: Re: Re: Une commande #13668 est en transit",
+      "response_template": "Bonjour Jérémy,\n\nPas de problème, nous attendrons le retour du colis en janvier pour réexpédier vers le Suwarna Supermarché au 23 rue Berthollet, 75005 Paris.\n\nBonnes fêtes !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande__13761",
       "topic_label": "Commande #13761",
       "situation": "Commande #13761",
