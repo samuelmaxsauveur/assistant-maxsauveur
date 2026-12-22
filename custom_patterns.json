@@ -2,6 +2,22 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__une_commande__13668_est_en_transit",
+      "topic_label": "Re: Re: Une commande #13668 est en transit",
+      "situation": "Re: Re: Une commande #13668 est en transit",
+      "response_template": "Bonjour Jérémy,\n\nMerci pour votre compréhension, et très bonnes fêtes à vous aussi.\n\nAvant de réexpédier, une question : êtes-vous sûr de vouloir que l'on renvoie à ce même point relais (Journey super market) ? Nous voulons être certains que la situation ne se reproduit pas.\n\nSi vous préférez un autre point relais Chrono2Shop, vous pouvez en trouver un près de chez vous ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\nDites-nous simplement et nous réexpédions dès que le colis est de retour chez nous.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande__13603_confirm_e",
+      "topic_label": "Commande #13603 confirmée",
+      "situation": "Commande #13603 confirmée",
+      "response_template": "Bonjour Harmonie,\n\nMerci pour les photos. Vous avez bien reçu Morricone - Ceinture Western en Cuir de veau Noir, taille 95 au lieu de Morricone (ceinture pony imprimé vache, boucle western) en 95 : l'erreur vient de notre préparation, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-22/LABEL-bbcf5ed2-f1d6-479f-8492-1ae15ff64135-1797962148148-6A08549424288.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__une_commande__13407_a__t__livr_e",
       "topic_label": "Re: Une commande #13407 a été livrée",
       "situation": "Re: Une commande #13407 a été livrée",
