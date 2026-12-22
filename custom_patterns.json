@@ -2,6 +2,62 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande_13551",
+      "topic_label": "Commande 13551",
+      "situation": "Commande 13551",
+      "response_template": "Bonjour Fabrice,\n\nVotre commande #13551 a bien été expédiée le 16 décembre, avec livraison prévue à la Consigne Pickup Gare Les Grésillerons. Voici votre suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR765176442TS\n\nJe vous invite à consulter le lien pour voir où en est le colis en temps réel. Si vous constatez un blocage, revenez vers nous et nous intervenons immédiatement.\n\nBonnes fêtes,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande__13696___mauvaise_taille",
+      "topic_label": "Commande #13696 - Mauvaise Taille",
+      "situation": "Commande #13696 - Mauvaise Taille",
+      "response_template": "Bonjour Floriane,\n\nMerci pour les photos. Vous avez bien reçu La Gigi - Ceinture Cuir Marron en taille 70 au lieu de La Gigi (ceinture cuir marron) en 75 : l'erreur vient de notre préparation, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-22/LABEL-595a1371-b96a-4dea-bf10-f189101a3594-1797960153815-6A08560093968.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "ceintures",
+      "topic_label": "Questions sur ceintures : taille, boucle, longueur, ajustement",
+      "situation": "Questions sur ceintures : taille, boucle, longueur, ajustement, réassorts. Client demande sa taille de ceinture selon son tour de taille.",
+      "response_template": "Bonjour [Prénom],\n\n**SUR LA TAILLE DE CEINTURE**\n\nAvec un tour de taille de [MESURE] cm, je vous recommande la taille [TAILLE_RECOMMANDÉE]. Voici pourquoi :\n\n- Si la taille précédente vous semblait juste, la nouvelle taille vous donnera un confort supplémentaire avec de la marge pour ajuster selon votre tenue.\n- Chaque modèle dispose de plusieurs trous pour l'ajustement. Vérifiez que vous n'utilisez pas le dernier trou en permanence (signe que la ceinture est trop grande).\n- Exemple : une ceinture en taille 85 va jusqu'au trou 90 (dernier trou). Si vous portez habituellement du 90 sur le trou central, le 85 peut tout à fait vous convenir.\n\n**SUR LES RETOURS/ÉCHANGES**\n\nPour les ceintures : un avoir = même produit, même couleur (sauf ajustement stock).\n\n**SUR LES RÉASSORTS**\n\nSi le modèle n'est pas disponible actuellement, nous vous conseillons de vous abonner à l'alerte pointure/taille directement sur la fiche produit pour être notifié en priorité d'un réassort.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton informatif et pratique. Tour de taille + 5-10 cm = bon ajustement avec marge. Ne pas utiliser le dernier trou en permanence = signe de mauvaise taille. Comparaison par nombre de trous valide. Avoir ceinture : même produit, même couleur strictement. Alerte taille pour réassorts.",
+      "example_count": 13
+    },
+    {
+      "topic": "precommande_delai",
+      "topic_label": "Précommandes et délais de livraison",
+      "situation": "Client en précommande demande le statut, la date de livraison estimée, s'inquiète d'un délai. Articles en cours de fabrication ou de réception auprès de fournisseurs.",
+      "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] ([PRODUIT], [VARIANTE]) est bien enregistrée et le paiement est confirmé. Il s'agit d'une précommande, avec une livraison prévue pour [DATE : mi-décembre 2026, mi-janvier, etc.].\n\nCette date a été communiquée aussi bien dans les newsletters que sur la fiche produit au moment de votre commande. [SI CORRECTION : Une erreur de communication antérieure mentionnait une date différente, et je m'en excuse.]\n\n**Important à savoir :** Un statut de livraison vide sur Shopify est normal pour une précommande, ce n'est pas un incident. Votre commande est bien enregistrée et en cours de fabrication ou de réception auprès de nos fournisseurs.\n\nDès que votre colis est pris en charge par le transporteur, vous recevrez automatiquement un email avec votre lien de suivi et une livraison estimée en 3-5 jours ouvrés selon le transporteur choisi.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton empathique mais honnête. POINT CRITIQUE : un statut Shopify vide sur précommande = NORMAL, ne JAMAIS alarmer le client ni dire 'on va vérifier pourquoi ça ne part pas'. Jamais de fausse promesse sur délai serré. Confirmation paiement + date estimée + processus clair (fabrication → réception → expédition) = rassurant. Si discordance avec date précédente : reconnaître l'erreur, clarifier la vraie date.",
+      "example_count": 95
+    },
+    {
+      "topic": "commande_modification",
+      "topic_label": "Modifier une commande avant expédition",
+      "situation": "Client souhaite modifier une commande passée avant expédition : changement de pointure, modèle, adresse ou point relais. Solutions varient selon le statut. Inclut les précommandes en production. Client demande changement de point relais Chrono2Shop ou adresse avant expédition.",
+      "response_template": "Bonjour [Prénom],\n\n**MODIFICATION DE POINTURE OU MODÈLE (avant expédition)**\n\nSi la commande n'a pas encore quitté l'entrepôt, pas de souci. Nous venons de modifier votre commande : [Modèle] sera bien expédiée en taille [Nouvelle taille].\n\nVotre colis partira en livraison [Type] à votre adresse. Vous recevrez un lien de suivi dès l'expédition.\n\n[SI SURCOÛT : Nous attendons votre paiement pour l'ajustement de pointure, puis nous expédions votre [Modèle]. À très vite !]\n\n**MODIFICATION D'ADRESSE OU POINT RELAIS (avant expédition)**\n\nC'est noté ! Nous venons de mettre à jour [l'adresse / le point relais] avec :\n[Nom du point relais / Adresse complète]\n[Code postal] [Ville]\n\nVos articles sont prêts à partir. Vous recevrez un email avec votre lien de suivi dès que le colis sera pris en charge.\n\n**Note importante** : Si vous modifiez un point relais Chrono2Shop, le nouveau point doit également être un point Chronopost. Cette modification n'apparaîtra pas dans votre email de confirmation initial, mais elle est bien prise en compte dans votre lien de suivi.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton : bienveillant, proactif, pratique. Proposer des solutions plutôt que d'énumérer les obstacles. Modifications AVANT expédition gratuites et toujours possibles. Changement point relais = doit rester sur même transporteur (Chrono2Shop → Chrono2Shop). Rappeler que la modification n'apparaît pas dans l'email de confirmation initial = NORMAL, elle sera visible dans le lien de suivi. Jamais de modification après expédition.",
+      "example_count": 42
+    },
+    {
+      "topic": "suivi_livraison",
+      "topic_label": "Suivi de colis, transporteur, retards",
+      "situation": "Client demande où est son colis, vérifie le statut d'expédition, ou signale que son colis est en transit depuis plusieurs jours ou semble bloqué. Inclut les colis perdus et les retards Chronopost/logistique en période chargée. Cas particulier : client signale non-réception à un point relais avec suivi de livraison confirmé.",
+      "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] a bien été expédiée [le DATE]. Vous pouvez suivre votre colis en temps réel ici :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=[NUMÉRO_SUIVI]\n\nLa livraison est estimée entre le [DATE_DEBUT] et le [DATE_FIN] à votre [point relais / adresse].\n\n**SI RETARD LOGISTIQUE SIGNALÉ**\n\nLe colis est effectivement en retard en transit suite aux flux importants de cette période. Nous relançons [Chronopost / le transporteur] aujourd'hui de notre côté, et nous vous invitons à les contacter directement au **09 69 391 391** (du lundi au samedi de 8h à 20h), avec votre numéro de suivi **[NUMÉRO_SUIVI]**. Cela accélère généralement le traitement.\n\nNous revenons vers vous dès que nous avons des éléments de réponse.\n\n**SI COLIS LIVRÉ MAIS NON RÉCUPÉRÉ**\n\nDe notre côté, le suivi Chronopost indique bien une livraison effectuée [DATE/jour] à [POINT RELAIS/CONSIGNE], avec une signature à l'appui.\n\nSi ce n'est pas vous qui avez retiré le colis, il faut déposer une plainte auprès de Chronopost avec votre numéro de suivi [NUMÉRO_SUIVI]. Nous ferons de même de notre côté.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton : rassurant, transparent. Engagements : enquête ouverte de notre côté + invitation au client de contacter le transporteur en parallèle. CRITIQUE : fournir toujours le lien de suivi direct et le numéro Chronopost (09 69 391 391, gratuit, lundi-samedi 8h-20h). Réclamation bilatérale = standard pour retards. Pour colis livré mais non récupéré : ne pas chercher à indemniser, inviter à porter plainte auprès du transporteur en parallèle de notre côté.",
+      "example_count": 108
+    },
+    {
+      "topic": "stock_disponibilite",
+      "topic_label": "Disponibilité et rupture de stock",
+      "situation": "Client apprend qu'une taille commandée n'est plus disponible en stock après passation de commande. Il doit choisir entre une taille alternative et un remboursement partiel (le reste de la commande étant expédié séparément). Inclut aussi les situations où le client cherche une taille rare (ex: 45) et on doit clarifier que c'est normal que les stocks soient limités.",
+      "response_template": "Bonjour [Prénom],\n\n**SITUATION DE STOCK**\n\nVotre commande #[NUM] ([PRODUIT], [VARIANTE]) ne peut pas être expédiée en totalité : la taille [TAILLE] n'est plus disponible en stock suite à une mauvaise synchronisation de notre côté. Nous sommes navrés de cette situation.\n\n**NOUS VOUS PROPOSONS DEUX OPTIONS**\n\n**Option 1 : Accepter une taille alternative**\nLa taille [TAILLE_ALTERNATIVE] est disponible. Si vous mesurez [MESURE] cm de pied, cette taille peut tout à fait vous convenir [expliquer pourquoi].\n\n**Option 2 : Remboursement partiel**\nNous remboursons le montant des [ARTICLE INDISPONIBLE] directement sur votre moyen de paiement, et expédions [RESTE DE COMMANDE : ex. lait nettoyant] séparément.\n\n**SUR LES POINTURES RARES (ex: 45)**\nAucune fermeture de prévue. Certaines pointures comme le 45 ont naturellement des stocks plus limités que les tailles intermédiaires et partent plus vite. C'est une limitation physique, pas un problème.\n\n**POUR L'AVENIR**\n\nNous vous invitons à activer l'alerte directement sur la fiche produit : vous serez notifié en priorité d'un réassort.\n\nDites-nous simplement quelle option vous convient le mieux et nous prenons en charge la suite immédiatement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton transparent, rassurant. Proposer alternative AVANT remboursement. Toujours donner les deux options (taille alternative + remboursement partiel). Clarifier quel article est indisponible et comment le reste sera traité (expédition séparée). Pour pointures rares : expliquer que c'est normal (stock limité, paires qui partent vite), ne pas alarmer. Ne pas s'engager sur réassort incertain. CRITIQUE : ne jamais laisser une commande bloquée longtemps — résoudre rapidement avec le client.",
+      "example_count": 69
+    },
+    {
       "topic": "probl_me_retour_suite_offre_black_friday",
       "topic_label": "Problème retour suite offre black Friday",
       "situation": "Problème retour suite offre black Friday",
@@ -162,14 +218,6 @@
       "example_count": 240
     },
     {
-      "topic": "stock_disponibilite",
-      "topic_label": "Disponibilité et rupture de stock",
-      "situation": "Client apprend qu'une taille commandée n'est plus disponible en stock après passation de commande. Il doit choisir entre une taille alternative et un remboursement partiel (le reste de la commande étant expédié séparément).",
-      "response_template": "Bonjour [Prénom],\n\n**SITUATION DE STOCK**\n\nVotre commande #[NUM] ([PRODUIT], [VARIANTE]) ne peut pas être expédiée en totalité : la taille [TAILLE] n'est plus disponible en stock suite à une mauvaise synchronisation de notre côté. Nous sommes navrés de cette situation.\n\n**NOUS VOUS PROPOSONS DEUX OPTIONS**\n\n**Option 1 : Accepter une taille alternative**\nLa taille [TAILLE_ALTERNATIVE] est disponible. Si vous mesurez [MESURE] cm de pied, cette taille peut tout à fait vous convenir [expliquer pourquoi].\n\n**Option 2 : Remboursement partiel**\nNous remboursons le montant des [ARTICLE INDISPONIBLE] directement sur votre moyen de paiement, et expédions [RESTE DE COMMANDE : ex. lait nettoyant] séparément.\n\n**POUR L'AVENIR**\n\nNous vous invitons à activer l'alerte directement sur la fiche produit : vous serez notifié en priorité d'un réassort.\n\nDites-nous simplement quelle option vous convient le mieux et nous prenons en charge la suite immédiatement.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "Ton transparent, rassurant. Proposer alternative AVANT remboursement. Toujours donner les deux options (taille alternative + remboursement partiel). Clarifier quel article est indisponible et comment le reste sera traité (expédition sépaissée du reste). Ne pas s'engager sur réassort incertain. CRITIQUE : ne jamais laisser une commande bloquée longtemps — résoudre rapidement avec le client. Promouvoir alerte taille comme solution.",
-      "example_count": 68
-    },
-    {
       "topic": "re__form_name_form_submitted_2026_12_19_11_32_55",
       "topic_label": "Re: Form name Form submitted 2026-12-19 11:32:55",
       "situation": "Re: Form name Form submitted 2026-12-19 11:32:55",
@@ -256,22 +304,6 @@
       "response_template": "Bonjour [Prénom],\n\n[Décrire les photos : la doublure du talon droit est décollée et effilochée / la semelle avant est décollée / l'article reçu est un modèle différent de celui commandé / une fente visible dans le cuir / etc.] confirme bien [un défaut de fabrication / une erreur de notre part]. Nous prenons cela en charge intégralement : retour, réparation et renvoi, sans frais pour vous.\n\n**Procédure pour retourner votre paire :**\n1. Téléchargez et complétez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « défaut fabrication »)\n2. Emballez soigneusement votre paire avec le bon à l'intérieur\n3. Expédiez à :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace.\n\n**Dossier de réparation ouvert**\n\nVotre paire a bien été réceptionnée chez nous le [DATE] et est actuellement en cours de traitement avec notre atelier. Comptez 6 à 8 semaines à partir de cette date pour un retour prévu [DATE ESTIMÉE]. Vous recevrez un email avec un lien de suivi dès que la paire repart.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "Ton : assumer le défaut/erreur clairement, sans hésitation. Humain, transparent sur délais. Jamais d'excuses excessives. Engagements : prise en charge 100% (retour, réparation, renvoi sans frais). Délai standard 6-8 semaines. Demander toujours photos avant confirmer. Code postal 13170 SANS ESPACE. Ne pas proposer lacets gratuits. Tenir client informé dès réception avec date précise.",
       "example_count": 86
-    },
-    {
-      "topic": "commande_modification",
-      "topic_label": "Modifier, compléter ou annuler une commande déjà passée",
-      "situation": "Client souhaite modifier une commande passée avant expédition : changement de pointure, modèle, adresse ou point relais. Solutions varient selon le statut. Inclut les précommandes en production. Client demande changement de point relais Chrono2Shop ou adresse avant expédition.",
-      "response_template": "Bonjour [Prénom],\n\n**MODIFICATION DE POINTURE OU MODÈLE (avant expédition)**\n\nSi la commande n'a pas encore quitté l'entrepôt, pas de souci. Nous venons de modifier votre commande : [Modèle] sera bien expédiée en taille [Nouvelle taille].\n\nVotre colis partira en livraison [Type] à votre adresse. Vous recevrez un lien de suivi dès l'expédition.\n\n[SI SURCOÛT : Parfait, nous attendons votre paiement pour l'ajustement de pointure, puis nous expédions votre [Modèle]. À très vite !]\n\n**MODIFICATION D'ADRESSE OU POINT RELAIS (avant expédition)**\n\nC'est noté ! Nous venons de mettre à jour [l'adresse / le point relais] avec :\n[Nom du point relais / Adresse complète]\n[Code postal] [Ville]\n\nVos articles sont prêts à partir. Vous recevrez un email avec votre lien de suivi dès que le colis sera pris en charge.\n\n**Note importante** : Si vous modifiez un point relais Chrono2Shop, le nouveau point doit également être un point Chronopost. Cette modification n'apparaîtra pas dans votre email de confirmation initial, mais elle est bien prise en compte dans votre lien de suivi.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "Ton : bienveillant, proactif, pratique. Proposer des solutions plutôt que d'énumérer les obstacles. Modifications AVANT expédition gratuites et toujours possibles. Changement point relais = doit rester sur même transporteur (Chrono2Shop → Chrono2Shop). Rappeler que la modification n'apparaît pas dans l'email de confirmation initial = NORMAL. Jamais de modification après expédition.",
-      "example_count": 41
-    },
-    {
-      "topic": "suivi_livraison",
-      "topic_label": "Suivi de colis, transporteur, point relais, colis perdu, adresse",
-      "situation": "Client demande où est son colis, vérifie le statut d'expédition, ou signale que son colis est en transit depuis plusieurs jours ou semble bloqué. Inclut les colis perdus et les retards Chronopost/logistique en période chargée. Cas particulier : client signale non-réception à un point relais avec suivi de livraison confirmé.",
-      "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] a bien été expédiée [le DATE]. Vous pouvez suivre votre colis en temps réel ici :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=[NUMÉRO_SUIVI]\n\nLa livraison est estimée entre le [DATE_DEBUT] et le [DATE_FIN] à votre [point relais / adresse].\n\n**SI RETARD LOGISTIQUE SIGNALÉ**\n\nLe colis est effectivement en retard en transit suite aux flux importants de cette période. Nous relançons [Chronopost / le transporteur] aujourd'hui de notre côté, et nous vous invitons à les contacter directement au **09 69 391 391** (du lundi au samedi de 8h à 20h), avec votre numéro de suivi **[NUMÉRO_SUIVI]**. Cela accélère généralement le traitement.\n\nNous revenons vers vous dès que nous avons des éléments de réponse.\n\n**SI COLIS LIVRÉ MAIS NON RÉCUPÉRÉ**\n\nDe notre côté, le suivi Chronopost indique bien une livraison effectuée [DATE/jour] à [POINT RELAIS/CONSIGNE], avec une signature à l'appui.\n\nSi ce n'est pas vous qui avez retiré le colis, il faut déposer une plainte auprès de Chronopost avec votre numéro de suivi [NUMÉRO_SUIVI]. Nous ferons de même de notre côté.\n\n**SI RETOUR DEPUIS L'ÉTRANGER**\n\nPour les retours expédiés en dehors de la France métropolitaine, les frais d'expédition restent à votre charge. Nous ne pouvons pas couvrir les frais de retour ni de reshipping. Nous traiterons votre demande dès réception et inspection du colis en entrepôt.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "Ton : rassurant, transparent. Engagements : enquête ouverte de notre côté + invitation au client de contacter le transporteur en parallèle. CRITIQUE : fournir toujours le lien de suivi direct et le numéro Chronopost (09 69 391 391, gratuit, lundi-samedi 8h-20h). Réclamation bilatérale = standard pour retards. Pour colis livré mais non récupéré : ne pas chercher à indemniser, inviter à porter plainte. Retours internationaux : frais TOUJOURS à charge du client.",
-      "example_count": 107
     },
     {
       "topic": "re__une_commande__14278_est_en_transit",
@@ -402,14 +434,6 @@
       "example_count": 132
     },
     {
-      "topic": "ceintures",
-      "topic_label": "Ceintures – Taille, boucle, longueur, ajustement",
-      "situation": "Questions sur ceintures : taille, boucle, longueur, ajustement, réassorts. Client demande sa taille de ceinture selon son tour de taille.",
-      "response_template": "Bonjour [Prénom],\n\n**SUR LA TAILLE DE CEINTURE**\n\nAvec un tour de taille de [MESURE] cm, je vous recommande la taille [TAILLE_RECOMMANDÉE]. Voici pourquoi :\n\n- Si la taille précédente vous semblait juste, la nouvelle taille vous donnera un confort supplémentaire avec de la marge pour ajuster selon votre tenue.\n- Chaque modèle dispose de plusieurs trous pour l'ajustement. Vérifiez que vous n'utilisez pas le dernier trou en permanence (signe que la ceinture est trop grande).\n- Exemple : une ceinture en taille 85 va jusqu'au trou 90 (dernier trou). Si vous portez habituellement du 90 sur le trou central, le 85 peut tout à fait vous convenir.\n\n**SUR LES RETOURS/ÉCHANGES**\n\nPour les ceintures : un avoir = même produit, même couleur (sauf ajustement stock).\n\n**SUR LES RÉASSORTS**\n\nSi le modèle n'est pas disponible actuellement, nous vous conseillons de vous abonner à l'alerte pointure/taille directement sur la fiche produit pour être notifié en priorité d'un réassort.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "Ton informatif et pratique. Tour de taille + 5-10 cm = bon ajustement avec marge. Ne pas utiliser le dernier trou en permanence = signe de mauvaise taille. Comparaison par nombre de trous valide. Avoir ceinture : même produit, même couleur strictement. Alerte taille pour réassorts.",
-      "example_count": 12
-    },
-    {
       "topic": "form_name_form_submitted_2026_12_15_21_11_44",
       "topic_label": "Form name Form submitted 2026-12-15 21:11:44",
       "situation": "Form name Form submitted 2026-12-15 21:11:44",
@@ -496,14 +520,6 @@
       "response_template": "Bonjour Maxime,\n\n**Pour la ceinture :** dès votre arrivée en France, recontactez-nous et nous vous envoyons l'étiquette de retour prépayée immédiatement. Comptez ensuite 6 à 8 semaines pour le passage en atelier et le retour chez vous.\n\n**Pour les mocassins :** voici la marche à suivre :\n\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « réparation »)\n2. Glissez-le dans le colis avec la paire\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nLe ressemelage est à 55 €. Comptez également 6 à 8 semaines de délai atelier.\n\nVous pouvez envoyer les deux colis en même temps dès jeudi si vous le souhaitez.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 3
-    },
-    {
-      "topic": "precommande_delai",
-      "topic_label": "Précommandes et délais de livraison",
-      "situation": "Client en précommande demande le statut, la date de livraison estimée, s'inquiète d'un délai. Articles en cours de fabrication ou de réception auprès de fournisseurs.",
-      "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] ([PRODUIT], [VARIANTE]) est bien enregistrée et le paiement est confirmé. Il s'agit d'une précommande, avec une livraison prévue pour [DATE : mi-décembre 2026, mi-janvier, etc.].\n\nCette date a été communiquée aussi bien dans les newsletters que sur la fiche produit au moment de votre commande. [SI CORRECTION : Une erreur de communication antérieure mentionnait une date différente, et je m'en excuse.]\n\n**Important à savoir :** Un statut de livraison vide sur Shopify est normal pour une précommande, ce n'est pas un incident. Votre commande est bien enregistrée et en cours de fabrication ou de réception auprès de nos fournisseurs.\n\nDès que votre colis est pris en charge par le transporteur, vous recevrez automatiquement un email avec votre lien de suivi et une livraison estimée en 3-5 jours ouvrés selon le transporteur choisi.",
-      "key_points": "Ton empathique mais honnête. POINT CRITIQUE : un statut Shopify vide sur précommande = NORMAL, ne JAMAIS alarmer le client ni dire 'on va vérifier pourquoi ça ne part pas'. Jamais de fausse promesse sur délai serré. Confirmation paiement + date estimée + processus clair (fabrication → réception → expédition) = rassurant. Si discordance avec date précédente : reconnaître l'erreur, clarifier la vraie date.",
-      "example_count": 94
     },
     {
       "topic": "retour_14188",
