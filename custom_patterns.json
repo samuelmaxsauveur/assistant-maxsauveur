@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__une_commande__13668_est_en_transit",
+      "topic_label": "Re: Une commande #13668 est en transit",
+      "situation": "Re: Une commande #13668 est en transit",
+      "response_template": "Bonjour Jérémy,\n\nLe suivi Chronopost confirme que votre colis est effectivement en retour expéditeur vers notre entrepôt. La situation chez le point relais (colis introuvable, messages contradictoires) est côté transporteur et indépendante de notre volonté.\n\nDès que le colis nous revient, nous vous le réexpédions vers le point relais de votre choix, sans frais. Dites-moi simplement quel point relais Chrono2Shop vous convient le mieux, vous pouvez en trouver un près de chez vous via ce lien : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\nCordialement,\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_22_12_52_19",
       "topic_label": "Form name Form submitted 2026-12-22 12:52:19",
       "situation": "Form name Form submitted 2026-12-22 12:52:19",
