@@ -639,6 +639,10 @@ def start():
     import braderie_programmee
     braderie_programmee.programmer(scheduler, paris_tz)
 
+    # Rappels de la vente en ligne Jingle Belt (demandés par Sam le 23/12) : mails à samuel@ le 28/12 et le 30/12 à 7h30.
+    import vente_jingle_rappels
+    vente_jingle_rappels.programmer(scheduler, paris_tz)
+
     scheduler.start()
     print(f"[{datetime.now()}] Scheduler started ({len(scheduler.get_jobs())} jobs).")
     return scheduler
