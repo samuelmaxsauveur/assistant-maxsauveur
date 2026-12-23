@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande_13551",
+      "topic_label": "Re: Commande 13551",
+      "situation": "Re: Commande 13551",
+      "response_template": "Bonjour Fabrice,\n\nDeux solutions s'offrent à vous :\n\n1. Appeler directement le point relais (Consigne Pickup Gare Les Grésillerons) pour leur demander de garder votre colis jusqu'à votre retour le 5 janvier. Les points relais ont parfois la possibilité de prolonger la mise en garde sur demande, même si ce n'est pas garanti.\n\n2. Si le colis revient chez nous faute de récupération, nous vous le réexpédions vers un point relais de votre choix dès votre retour. Dans ce cas, revenez vers nous à partir du 5 janvier et nous nous en occupons.\n\nBonnes fêtes,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__14352_confirm_e",
       "topic_label": "Re: Commande #14352 confirmée",
       "situation": "Re: Commande #14352 confirmée",
