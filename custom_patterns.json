@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__commande__14436_confirm_e",
+      "topic_label": "Re: Re: Commande #14436 confirmée",
+      "situation": "Re: Re: Commande #14436 confirmée",
+      "response_template": "Bonjour Luc,\n\nVotre commande #14436 n'a pas encore quitté l'entrepôt, elle sera expédiée en fin de semaine. Vous recevrez automatiquement votre lien de suivi dès la prise en charge par le transporteur.\n\nBelles fêtes de fin d'année à vous également !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re___change",
       "topic_label": "Re: Échange",
       "situation": "Re: Échange",
