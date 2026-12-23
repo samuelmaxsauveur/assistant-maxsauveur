@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_19_10_18_15",
+      "topic_label": "Re: Form name Form submitted 2026-12-19 10:18:15",
+      "situation": "Re: Form name Form submitted 2026-12-19 10:18:15",
+      "response_template": "Bonjour David,\n\nC'est bien noté. Notre réclamation est ouverte auprès de Chronopost en tant qu'expéditeur et les recherches approfondies sont en cours. Nous revenons vers vous dès que nous avons une réponse de leur part.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__re__commande__14436_confirm_e",
       "topic_label": "Re: Re: Commande #14436 confirmée",
       "situation": "Re: Re: Commande #14436 confirmée",
@@ -120,14 +128,6 @@
       "response_template": "Bonjour Mehdi,\n\nLe 42,5 est effectivement disponible sur le Blucher Cuir Noir. C'est une option tout à fait raisonnable si vous préférez un peu plus de jeu.\n\nPour être précis : avec 27,4 cm de pied, le 42 est la taille qui correspond au guide pour ce modèle qui chausse légèrement petit. Votre 42 de ville (Columbia, Weejuns) vous va bien, ce qui conforte cette recommandation. Le 42,5 sera légèrement plus confortable dès le premier port, mais le 42 s'assouplira aussi rapidement avec le cuir.\n\nLes deux tailles sont disponibles, le choix vous appartient.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 3
-    },
-    {
-      "topic": "re__form_name_form_submitted_2026_12_19_10_18_15",
-      "topic_label": "Re: Form name Form submitted 2026-12-19 10:18:15",
-      "situation": "Re: Form name Form submitted 2026-12-19 10:18:15",
-      "response_template": "Bonjour David,\n\nMerci pour ces précisions. Nous avons bien ouvert une réclamation auprès de Chronopost avec les éléments que vous nous avez transmis, et nous revenons vers vous dès que nous avons une réponse de leur part.\n\nBonne soirée,\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
     },
     {
       "topic": "_change",
