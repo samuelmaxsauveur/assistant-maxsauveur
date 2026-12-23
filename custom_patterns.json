@@ -2,6 +2,22 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__retour_14188",
+      "topic_label": "Re: Re: retour 14188",
+      "situation": "Re: Re: retour 14188",
+      "response_template": "Hi Graziano,\n\nThank you for the follow-up. Once a return is received by our logistics team, there is a processing period of up to 14 days before the refund request can be handled on our end.\n\nWe will come back to you as soon as the return has been processed.\n\nJohn – Customer Care – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "fwd__erreur_commande",
+      "topic_label": "Fwd: Erreur commande",
+      "situation": "Fwd: Erreur commande",
+      "response_template": "Bonjour Sariet,\n\nMerci pour les photos. Vous avez bien reçu Morricone - Ceinture Pony Imprimé Vache, Boucle Western en 85 au lieu de Morricone (ceinture western en cuir de veau noir) en 85 : l'erreur vient de notre préparation, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-23/LABEL-71c5e0bb-3855-4925-9945-1f7e18224e75-1798022399943-6A08556624848.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__une_commande__13668_est_en_transit",
       "topic_label": "Re: Re: Re: Une commande #13668 est en transit",
       "situation": "Re: Re: Re: Une commande #13668 est en transit",
