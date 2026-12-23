@@ -2,6 +2,22 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_23_08_48_33",
+      "topic_label": "Form name Form submitted 2026-12-23 08:48:33",
+      "situation": "Form name Form submitted 2026-12-23 08:48:33",
+      "response_template": "Bonjour Maxime,\n\nLe coloris grainé marron clair n'est pas prévu en réassort. Ce n'est pas un modèle que nous allons rééditer.\n\nEn revanche, la Deck Cuir Marron (cuir lisse) est bien disponible en 42 sur le site si jamais ce coloris vous convient.\n\nBelles fêtes à vous,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "fw__commande__13658_confirm_e",
+      "topic_label": "Fw: Commande #13658 confirmée",
+      "situation": "Fw: Commande #13658 confirmée",
+      "response_template": "Bonjour Nicolas,\n\nMerci pour votre message. Il manquait bien 2 La Gigi (ceinture cuir lézard noir) en 90 dans votre colis : l'erreur vient de notre préparation, et nous nous en excusons.\n\nNous vous l'envoyons dans les prochains jours, au même point relais (Carrefour Express PARIS BEURET). Vous recevrez le numéro de suivi par mail dès son départ.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
