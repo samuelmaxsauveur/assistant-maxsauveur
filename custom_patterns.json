@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__retour_14188",
+      "topic_label": "Re: Re: Re: retour 14188",
+      "situation": "Re: Re: Re: retour 14188",
+      "response_template": "Hi Graziano,\n\nThank you for the screenshots, the delivery to our logistics facility on 14 December is confirmed. We're checking the status of your return right now and will come back to you very shortly.\n\nJohn – Customer Care – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__re__re__re__re__re__une_commande__14112_est_en_t",
       "topic_label": "RE: RE: Re: RE: Re: RE: Re: RE: Une commande #14112 est en transit",
       "situation": "RE: RE: Re: RE: Re: RE: Re: RE: Une commande #14112 est en transit",
