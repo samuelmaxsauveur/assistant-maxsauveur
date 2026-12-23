@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__re__re__re__re__re__re__une_commande__14112_est_en_t",
+      "topic_label": "RE: RE: Re: RE: Re: RE: Re: RE: Une commande #14112 est en transit",
+      "situation": "RE: RE: Re: RE: Re: RE: Re: RE: Une commande #14112 est en transit",
+      "response_template": "Bonjour Baptiste,\n\nNous sommes toujours en attente d'un retour de Chronopost et faisons une relance auprès d'eux aujourd'hui même.\n\nNous vous recontactons dès que nous avons leur réponse.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_23_08_48_33",
       "topic_label": "Form name Form submitted 2026-12-23 08:48:33",
       "situation": "Form name Form submitted 2026-12-23 08:48:33",
