@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__14352_confirm_e",
+      "topic_label": "Re: Commande #14352 confirmée",
+      "situation": "Re: Commande #14352 confirmée",
+      "response_template": "Bonjour Valentin,\n\nNous avons bien vérifié votre commande #14352 et nous confirmons que l'embauchoir taille 42 n'était effectivement pas dans le colis. Toutes nos excuses pour cet oubli.\n\nNous allons vous l'expédier dans les meilleurs délais. Vous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_19_10_18_15",
       "topic_label": "Re: Form name Form submitted 2026-12-19 10:18:15",
       "situation": "Re: Form name Form submitted 2026-12-19 10:18:15",
