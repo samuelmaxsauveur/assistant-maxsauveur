@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_22_22_05_22",
+      "topic_label": "Form name Form submitted 2026-12-22 22:05:22",
+      "situation": "Form name Form submitted 2026-12-22 22:05:22",
+      "response_template": "Bonjour Antonin,\n\nPas de problème. Dès que nous aurons réceptionné votre ceinture, nous vous recontacterons pour organiser la réexpédition.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__re__retour_14188",
       "topic_label": "Re: Re: Re: retour 14188",
       "situation": "Re: Re: Re: retour 14188",
