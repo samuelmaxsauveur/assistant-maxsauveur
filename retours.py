@@ -35,6 +35,7 @@ import gmail as gmail_helper
 import repair_photos
 import returns as repair_returns
 import wing_repair
+import wing_repair
 
 PARIS = pytz.timezone("Europe/Paris")
 
@@ -557,6 +558,35 @@ def _normalise(node):
     }
 
 
+_WING_DELIVERY = {}   # order number -> (date or None, read at)
+
+
+def _wing_delivered(number):
+    """Delivery date of an order from its parcel history on the main Wing account.
+
+    Chronopost does not report its deliveries to Shopify (#13905 : deliveredAt empty, so the deadline
+    was never checked), while Wing keeps every event of the parcel. « DELIVERED » is the handover to the
+    customer, at home or when he picks the parcel up at the relay ; return parcels are left out.
+    A date found is kept, a miss is asked again after an hour."""
+    hit = _WING_DELIVERY.get(number)
+    if hit and (hit[0] or time.time() - hit[1] < 3600):
+        return hit[0]
+    found = None
+    try:
+        data = wing_repair._gql("""query($s: String!) { orders(input: { filter: { search: $s }, limit: 10 }) { ref
+            fulfillmentOrders { parcels { isReturn parcelEvents { status eventDate } } } } }""",
+                                {"s": number}, wing_repair._get_token("main"))
+        dates = [e["eventDate"] for o in (data.get("data") or {}).get("orders") or [] if (o.get("ref") or "").lstrip("#") == number
+                 for fo in o.get("fulfillmentOrders") or [] for p in fo.get("parcels") or [] if not p.get("isReturn")
+                 for e in p.get("parcelEvents") or [] if e.get("status") == "DELIVERED" and e.get("eventDate")]
+        if dates:
+            found = datetime.fromisoformat(min(dates).replace("Z", "+00:00")).astimezone(PARIS).date().isoformat()
+    except Exception as e:
+        print(f"[Retours] Wing tracking unreadable for #{number}: {e}")
+    _WING_DELIVERY[number] = (found, time.time())
+    return found
+
+
 def fetch_order(number):
     number = re.sub(r"\D", "", str(number or ""))
     if not number:
@@ -565,7 +595,12 @@ def fetch_order(number):
                         {"q": f"name:#{number}"})["orders"]["nodes"]
     if not nodes or nodes[0]["name"].lstrip("#") != number:
         return None
-    return _normalise(nodes[0])
+    order = _normalise(nodes[0])
+    if not order["delivered_at"] and order["shipped_at"]:
+        order["delivered_at"] = _wing_delivered(number)
+        if order["delivered_at"]:
+            order["delivered_source"] = "wing"
+    return order
 
 
 def fetch_by_tracking(number):
@@ -843,20 +878,21 @@ def analyse(data):
     if not data.get("arrival_from_slip"):
         add("warn", "Date d'arrivée chez SSL non lue sur le bon : j'ai mis la date de la photo, corrige-la si besoin.")
     delivered = _parse_date(order.get("delivered_at"))
+    src = " (suivi Wing)" if order.get("delivered_source") == "wing" else ""
     if arrival and delivered and arrival < delivered:
         add("bad", f"Arrivée chez SSL ({short_date(arrival)}) avant la livraison de la commande "
-                   f"({short_date(delivered)}) : corrige la date d'arrivée.")
+                   f"({short_date(delivered)}{src}) : corrige la date d'arrivée.")
     elif arrival and delivered:
         n = workdays_between(delivered, arrival)
         if n > DEADLINE_WORKDAYS:
-            add("bad", f"Délai dépassé : livrée le {short_date(delivered)}, arrivée chez SSL le {short_date(arrival)}, "
+            add("bad", f"Délai dépassé : livrée le {short_date(delivered)}{src}, arrivée chez SSL le {short_date(arrival)}, "
                        f"soit {n} jours ouvrés (maximum {DEADLINE_WORKDAYS}).")
         else:
-            add("ok", f"Délai : livrée le {short_date(delivered)}, arrivée chez SSL le {short_date(arrival)}, "
+            add("ok", f"Délai : livrée le {short_date(delivered)}{src}, arrivée chez SSL le {short_date(arrival)}, "
                       f"soit {n} jours ouvrés sur {DEADLINE_WORKDAYS}.")
     elif arrival:
         shipped = order.get("shipped_at")
-        add("warn", "Date de livraison inconnue dans Shopify" + (f" (expédiée le {short_date(shipped)})" if shipped else "")
+        add("warn", "Date de livraison inconnue dans Shopify et dans le suivi Wing" + (f" (expédiée le {short_date(shipped)})" if shipped else "")
                     + " : vérifie le délai à la main.")
 
     # What came back.
