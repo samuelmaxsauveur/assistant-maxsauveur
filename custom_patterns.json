@@ -2,6 +2,94 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande_ceintures__la_gigi___changement_de_taille",
+      "topic_label": "Commande ceintures \"La Gigi\", changement de taille",
+      "situation": "Commande ceintures \"La Gigi\", changement de taille",
+      "response_template": "Bonjour Victor,\n\nLes deux Gigi sont bien livrées, et les tailles commandées (75) sont épuisées sur les deux coloris, tout comme les tailles supérieures pour le moment.\n\nUn réassort est prévu début janvier : c'est le bon moment pour faire l'échange. Voici la marche à suivre dès maintenant :\n\n1. Téléchargez et remplissez le bon de retour (motif : « avoir ») : https://maxsauveur.com/pages/livraison-et-retour\n2. Glissez-le dans la boîte avec les ceintures\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, vous recevrez un avoir du prix catalogue de chaque ceinture, utilisable pour commander les bonnes tailles dès leur remise en ligne.\n\nBonnes fêtes à vous,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__13981",
+      "topic_label": "Votre retour pour la commande #13981",
+      "situation": "Votre retour pour la commande #13981",
+      "response_template": "Bonjour Goigoux,\n\nNous avons bien reçu votre retour (Wayne - Chaussures Boots Cuir Bordeaux, pointure 41.5).\n\nLe délai de retour prévu par nos conditions de vente étant dépassé, nous ne pouvons pas procéder au remboursement. En revanche, nous pouvons vous proposer un avoir de 410 €, du montant de votre paire, valable 6 mois sur toute la collection, chaussures et ceintures.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_retour_pour_la_commande__13905",
+      "topic_label": "Votre retour pour la commande #13905",
+      "situation": "Votre retour pour la commande #13905",
+      "response_template": "Bonjour Toussaint,\n\nNous avons bien reçu votre retour (Wayne - Chaussures Boots Cuir Bordeaux, pointure 41).\n\nLe délai de retour prévu par nos conditions de vente étant dépassé, nous ne pouvons pas procéder au remboursement. En revanche, nous pouvons vous proposer un avoir de 410 €, du montant de votre paire, valable 6 mois sur toute la collection, chaussures et ceintures.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande_13757",
+      "topic_label": "Commande 13757",
+      "situation": "Commande 13757",
+      "response_template": "Bonjour Maud,\n\nMerci pour votre retour et vos bons mots, ça fait plaisir à lire.\n\nPour la couleur de la Gigi marron : c'est un cuir de veau teinté à la main, les tons peuvent paraître très profonds selon la lumière, notamment en intérieur. C'est une caractéristique du cuir, pas un défaut.\n\nPour l'échange en taille 75 : toutes les tailles de la Gigi Marron sont actuellement épuisées, vous avez raison. Nous remettons un réassort en ligne début janvier, ce qui permettra justement à ceux qui souhaitent changer de taille de le faire à ce moment-là.\n\nVoici la marche à suivre pour préparer le retour dès maintenant :\n\n1. Téléchargez et remplissez le bon de retour (motif : « avoir ») : https://maxsauveur.com/pages/livraison-et-retour\n2. Glissez-le dans la boîte avec la ceinture\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle de la ceinture, nous vous envoyons un avoir du prix catalogue de la Gigi, sans que vous ayez rien à payer en plus sur votre prochain achat (hors frais d'expédition). \n\nTrès belles fêtes de fin d'année à vous également !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande__13696___mauvaise_taille",
+      "topic_label": "Commande #13696 - Mauvaise Taille",
+      "situation": "Commande #13696 - Mauvaise Taille",
+      "response_template": "Bonjour Floriane,\n\nL'étiquette Colissimo ne fonctionne pas en point relais, c'est normal. Il faut la déposer directement dans un bureau de La Poste ou un point agréé Colissimo (reconnaissable au logo La Poste).\n\nDès que le colis arrive chez nous, nous vous expédions la taille 75.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "fwd__erreur_commande",
+      "topic_label": "Fwd: Erreur commande",
+      "situation": "Fwd: Erreur commande",
+      "response_template": "Bonjour Sariet,\n\nL'étiquette que nous vous avons envoyée est malheureusement valable uniquement en France : elle ne peut pas être utilisée depuis la Suisse.\n\nPour compenser les frais que vous aurez à avancer pour le retour, nous vous rembourserons les frais d'expédition initiaux de votre commande #13777 dès réception de la ceinture chez nous.\n\nDès que nous avons reçu et contrôlé le retour, nous vous envoyons la Morricone (ceinture western en cuir de veau noir) en 85, sans frais supplémentaires de votre côté.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "fw__commande__13658_confirm_e",
+      "topic_label": "Fw: Commande #13658 confirmée",
+      "situation": "Fw: Commande #13658 confirmée",
+      "response_template": "Bonjour Nicolas,\n\nAucun problème, nous notons de notre côté de ne pas expédier avant une dizaine de jours. Dès que l'envoi est fait, vous recevrez le numéro de suivi par email.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "commande__13761",
+      "topic_label": "Commande #13761",
+      "situation": "Commande #13761",
+      "response_template": "Bonjour Maxime,\n\nMerci pour les photos. Vous avez bien reçu Morricone - Ceinture Western en Cuir de veau Noir - 95 au lieu de Morricone (ceinture pony imprimé vache, boucle western) en 95 : l'erreur vient de notre préparation, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-23/LABEL-e63bf93e-0a79-4b6a-aeb4-abe053bbf7ed-1798058731862-6A08555965300.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "suivi_livraison",
+      "topic_label": "Suivi de livraison et colis",
+      "situation": "Client demande où est son colis, vérifie le statut d'expédition, ou signale que son colis est en transit depuis plusieurs jours ou semble bloqué. Inclut les colis perdus et les retards Chronopost/logistique en période chargée. Cas particulier : client signale non-réception à un point relais avec suivi de livraison confirmé.",
+      "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] a bien été expédiée [le DATE]. Vous pouvez suivre votre colis en temps réel ici :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=[NUMÉRO_SUIVI]\n\nLa livraison est estimée entre le [DATE_DEBUT] et le [DATE_FIN] à votre [point relais / adresse].\n\n**SI RETARD LOGISTIQUE SIGNALÉ**\n\nLe colis est effectivement en retard en transit suite aux flux importants de cette période. Nous relançons [Chronopost / le transporteur] aujourd'hui de notre côté, et nous vous invitons à les contacter directement au **09 69 391 391** (du lundi au samedi de 8h à 20h), avec votre numéro de suivi **[NUMÉRO_SUIVI]**. Cela accélère généralement le traitement.\n\nNous revenons vers vous dès que nous avons des éléments de réponse.\n\n**SI COLIS LIVRÉ MAIS NON RÉCUPÉRÉ**\n\nDe notre côté, le suivi Chronopost indique bien une livraison effectuée [DATE/jour] à [POINT RELAIS/CONSIGNE], avec une signature à l'appui.\n\nSi ce n'est pas vous qui avez retiré le colis, il faut déposer une plainte auprès de Chronopost avec votre numéro de suivi [NUMÉRO_SUIVI]. Nous ferons de même de notre côté.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton : rassurant, transparent. Engagements : enquête ouverte de notre côté + invitation au client de contacter le transporteur en parallèle. CRITIQUE : fournir toujours le lien de suivi direct et le numéro Chronopost (09 69 391 391, gratuit, lundi-samedi 8h-20h). Réclamation bilatérale = standard pour retards. Pour colis livré mais non récupéré : ne pas chercher à indemniser, inviter à porter plainte. Période chargée (Noël, Black Friday) = retards normaux.",
+      "example_count": 110
+    },
+    {
+      "topic": "retour_procedure",
+      "topic_label": "Procédure de retour",
+      "situation": "Client demande comment retourner un article, incluant retours pour réparation (ressemelage, défaut) avec bon de retour et adresse logistique. Inclut aussi les procédures d'échange avec étiquette prépayée.",
+      "response_template": "Bonjour [Prénom],\n\nPas de problème pour organiser ce retour. Voici la procédure complète :\n\n**Étape 1 : Téléchargez le bon de retour**\nRendez-vous sur : https://maxsauveur.com/pages/livraison-et-retour\n\n**Étape 2 : Remplissez le bon de retour**\nComplétez le formulaire avec :\n- Vos nom et prénom\n- Le numéro de votre commande\n- La raison du retour : « avoir », « remboursement », « défaut fabrication », « réparation » ou « échange »\n\n**Étape 3 : Emballez soigneusement**\nMettez la paire (ou ceinture) dans sa boîte d'origine, **glissez le bon de retour à l'intérieur du colis**, et emballez l'ensemble. Le bon à l'intérieur permet à notre équipe logistique d'identifier votre retour.\n\n**Étape 4 : Expédiez à notre adresse logistique**\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace.\n\n**Frais de retour**\nLes frais de retour sont à votre charge, sauf en cas de défaut de fabrication avéré, erreur de notre part (mauvais article/taille expédié), ou échange de pointure pendant les promotions Mad Max.\n\n**Pour les réparations (ressemelage, défaut)**\nMentionnez « réparation » ou « défaut fabrication » sur le bon. Délai atelier : 6 à 8 semaines. Ressemelage Vibram : 55€.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Bon de retour OBLIGATOIRE à l'intérieur avec motif précisé — clé de l'identification. Code postal 13170 SANS ESPACE. Frais à charge du client sauf défaut/erreur/échange Mad Max. Pour réparations : délai 6-8 semaines, ressemelage 55€. Retours partiels : spécifier sur le bon. Étiquette prépayée : uniquement en cas d'erreur de notre part (jamais pour mauvaise taille choisie).",
+      "example_count": 63
+    },
+    {
+      "topic": "defaut_fabrication",
+      "topic_label": "Défaut de fabrication / Erreur de préparation",
+      "situation": "Client signale un défaut avéré (semelle décollée, couture lâchée, cuir fendu, languette décollée, talon endommagé, mauvais modèle reçu). Max Sauveur prend en charge intégralement retour, réparation et renvoi sans frais. Dossier de réparation ouvert en attente de réception. Inclut aussi les erreurs de préparation (mauvais article/taille expédié).",
+      "response_template": "Bonjour [Prénom],\n\n[Décrire les photos : la doublure du talon droit est décollée et effilochée / la semelle avant est décollée / l'article reçu est un modèle différent de celui commandé / une fente visible dans le cuir / etc.] confirme bien [un défaut de fabrication / une erreur de notre part]. Nous prenons cela en charge intégralement : retour, réparation et renvoi, sans frais pour vous.\n\n**Procédure pour retourner votre paire :**\n1. Téléchargez et complétez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « défaut fabrication »)\n2. Emballez soigneusement votre paire avec le bon à l'intérieur\n3. Expédiez à :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace.\n\n**Dossier de réparation ouvert**\n\nVotre paire a bien été réceptionnée chez nous le [DATE] et est actuellement en cours de traitement avec notre atelier. Comptez 6 à 8 semaines à partir de cette date pour un retour prévu [DATE ESTIMÉE]. Vous recevrez un email avec un lien de suivi dès que la paire repart.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton : assumer le défaut/erreur clairement, sans hésitation. Humain, transparent sur délais. Jamais d'excuses excessives. Engagements : prise en charge 100% (retour, réparation, renvoi sans frais). Délai standard 6-8 semaines. Demander toujours photos avant confirmer. Code postal 13170 SANS ESPACE. Ne pas proposer lacets gratuits. Tenir client informé dès réception avec date précise. Erreur de préparation = même procédure que défaut.",
+      "example_count": 88
+    },
+    {
       "topic": "re__commande_13551",
       "topic_label": "Re: Commande 13551",
       "situation": "Re: Commande 13551",
@@ -74,14 +162,6 @@
       "example_count": 1
     },
     {
-      "topic": "fw__commande__13658_confirm_e",
-      "topic_label": "Fw: Commande #13658 confirmée",
-      "situation": "Fw: Commande #13658 confirmée",
-      "response_template": "Bonjour Nicolas,\n\nMerci pour votre message. Il manquait bien 2 La Gigi (ceinture cuir lézard noir) en 90 dans votre colis : l'erreur vient de notre préparation, et nous nous en excusons.\n\nNous vous l'envoyons dans les prochains jours, au même point relais (Carrefour Express PARIS BEURET). Vous recevrez le numéro de suivi par mail dès son départ.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
@@ -98,14 +178,6 @@
       "example_count": 186
     },
     {
-      "topic": "defaut_fabrication",
-      "topic_label": "Défaut de fabrication",
-      "situation": "Client signale un défaut avéré (semelle décollée, couture lâchée, cuir fendu, languette décollée, talon endommagé, mauvais modèle reçu). Max Sauveur prend en charge intégralement retour, réparation et renvoi sans frais. Dossier de réparation ouvert en attente de réception. Inclut aussi les erreurs de préparation (mauvais article/taille expédié).",
-      "response_template": "Bonjour [Prénom],\n\n[Décrire les photos : la doublure du talon droit est décollée et effilochée / la semelle avant est décollée / l'article reçu est un modèle différent de celui commandé / une fente visible dans le cuir / etc.] confirme bien [un défaut de fabrication / une erreur de notre part]. Nous prenons cela en charge intégralement : retour, réparation et renvoi, sans frais pour vous.\n\n**Procédure pour retourner votre paire :**\n1. Téléchargez et complétez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « défaut fabrication »)\n2. Emballez soigneusement votre paire avec le bon à l'intérieur\n3. Expédiez à :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace.\n\n**Dossier de réparation ouvert**\n\nVotre paire a bien été réceptionnée chez nous le [DATE] et est actuellement en cours de traitement avec notre atelier. Comptez 6 à 8 semaines à partir de cette date pour un retour prévu [DATE ESTIMÉE]. Vous recevrez un email avec un lien de suivi dès que la paire repart.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "Ton : assumer le défaut/erreur clairement, sans hésitation. Humain, transparent sur délais. Jamais d'excuses excessives. Engagements : prise en charge 100% (retour, réparation, renvoi sans frais). Délai standard 6-8 semaines. Demander toujours photos avant confirmer. Code postal 13170 SANS ESPACE. Ne pas proposer lacets gratuits. Tenir client informé dès réception avec date précise. Erreur de préparation = étiquette de retour prépayée fournie au client avec instructions claires (imprimer, coller, déposer à La Poste). Dès retour reçu, envoyer immédiatement le bon article.",
-      "example_count": 87
-    },
-    {
       "topic": "re__re__retour_14188",
       "topic_label": "Re: Re: retour 14188",
       "situation": "Re: Re: retour 14188",
@@ -114,26 +186,10 @@
       "example_count": 1
     },
     {
-      "topic": "fwd__erreur_commande",
-      "topic_label": "Fwd: Erreur commande",
-      "situation": "Fwd: Erreur commande",
-      "response_template": "Bonjour Sariet,\n\nMerci pour les photos. Vous avez bien reçu Morricone - Ceinture Pony Imprimé Vache, Boucle Western en 85 au lieu de Morricone (ceinture western en cuir de veau noir) en 85 : l'erreur vient de notre préparation, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-23/LABEL-71c5e0bb-3855-4925-9945-1f7e18224e75-1798022399943-6A08556624848.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
       "topic": "re__re__re__une_commande__13668_est_en_transit",
       "topic_label": "Re: Re: Re: Une commande #13668 est en transit",
       "situation": "Re: Re: Re: Une commande #13668 est en transit",
       "response_template": "Bonjour Jérémy,\n\nPas de problème, nous attendrons le retour du colis en janvier pour réexpédier vers le Suwarna Supermarché au 23 rue Berthollet, 75005 Paris.\n\nBonnes fêtes !\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "commande__13761",
-      "topic_label": "Commande #13761",
-      "situation": "Commande #13761",
-      "response_template": "Bonjour Maxime,\n\nMerci pour votre message. Pourriez-vous nous envoyer quelques photos de la ceinture reçue, notamment de l'article dans son ensemble et de l'étiquette sur la ceinture ? Cela nous permettra de vérifier et de revenir vers vous rapidement.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
@@ -242,14 +298,6 @@
       "example_count": 1
     },
     {
-      "topic": "suivi_livraison",
-      "topic_label": "Suivi de colis, transporteur, retards, colis perdu",
-      "situation": "Client demande où est son colis, vérifie le statut d'expédition, ou signale que son colis est en transit depuis plusieurs jours ou semble bloqué. Inclut les colis perdus et les retards Chronopost/logistique en période chargée. Cas particulier : client signale non-réception à un point relais avec suivi de livraison confirmé.",
-      "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] a bien été expédiée [le DATE]. Vous pouvez suivre votre colis en temps réel ici :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=[NUMÉRO_SUIVI]\n\nLa livraison est estimée entre le [DATE_DEBUT] et le [DATE_FIN] à votre [point relais / adresse].\n\n**SI RETARD LOGISTIQUE SIGNALÉ**\n\nLe colis est effectivement en retard en transit suite aux flux importants de cette période. Nous relançons [Chronopost / le transporteur] aujourd'hui de notre côté, et nous vous invitons à les contacter directement au **09 69 391 391** (du lundi au samedi de 8h à 20h), avec votre numéro de suivi **[NUMÉRO_SUIVI]**. Cela accélère généralement le traitement.\n\nNous revenons vers vous dès que nous avons des éléments de réponse.\n\n**SI COLIS LIVRÉ MAIS NON RÉCUPÉRÉ**\n\nDe notre côté, le suivi Chronopost indique bien une livraison effectuée [DATE/jour] à [POINT RELAIS/CONSIGNE], avec une signature à l'appui.\n\nSi ce n'est pas vous qui avez retiré le colis, il faut déposer une plainte auprès de Chronopost avec votre numéro de suivi [NUMÉRO_SUIVI]. Nous ferons de même de notre côté.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "Ton : rassurant, transparent. Engagements : enquête ouverte de notre côté + invitation au client de contacter le transporteur en parallèle. CRITIQUE : fournir toujours le lien de suivi direct et le numéro Chronopost (09 69 391 391, gratuit, lundi-samedi 8h-20h). Réclamation bilatérale = standard pour retards. Pour colis livré mais non récupéré : ne pas chercher à indemniser, inviter à porter plainte auprès de Chronopost.",
-      "example_count": 109
-    },
-    {
       "topic": "pointure_echange",
       "topic_label": "Échange de pointure après réception",
       "situation": "Client a reçu une paire dans une mauvaise pointure et souhaite l'échanger. Diagnostic pointure avant retour pour éviter aller-retours inutiles. Conseil basé sur comparaison de modèles Max Sauveur et autres marques comme repères valides. Cas particulier des ceintures : erreur de taille (ex: taille 70 au lieu de 75).",
@@ -262,14 +310,6 @@
       "topic_label": "Commande 13551",
       "situation": "Commande 13551",
       "response_template": "Bonjour Fabrice,\n\nVotre commande #13551 a bien été expédiée le 16 décembre, avec livraison prévue à la Consigne Pickup Gare Les Grésillerons. Voici votre suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR765176442TS\n\nJe vous invite à consulter le lien pour voir où en est le colis en temps réel. Si vous constatez un blocage, revenez vers nous et nous intervenons immédiatement.\n\nBonnes fêtes,\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "commande__13696___mauvaise_taille",
-      "topic_label": "Commande #13696 - Mauvaise Taille",
-      "situation": "Commande #13696 - Mauvaise Taille",
-      "response_template": "Bonjour Floriane,\n\nMerci pour les photos. Vous avez bien reçu La Gigi - Ceinture Cuir Marron en taille 70 au lieu de La Gigi (ceinture cuir marron) en 75 : l'erreur vient de notre préparation, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-22/LABEL-595a1371-b96a-4dea-bf10-f189101a3594-1797960153815-6A08560093968.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
@@ -704,14 +744,6 @@
       "response_template": "Bonjour Fahd,\n\nMerci pour le suivi. Nous confirmons la réception de votre colis et allons vérifier côté logistique. Comptez jusqu'à 10 jours ouvrés pour le traitement, la période étant particulièrement chargée en ce moment. Vous recevrez l'avoir par email dès que c'est traité.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "retour_procedure",
-      "topic_label": "Procédure de retour",
-      "situation": "Client demande comment retourner un article, incluant retours pour réparation (ressemelage, défaut) avec bon de retour et adresse logistique.",
-      "response_template": "Bonjour [Prénom],\n\nPas de problème pour organiser ce retour. Voici la procédure complète :\n\n**Étape 1 : Téléchargez le bon de retour**\nRendez-vous sur : https://maxsauveur.com/pages/livraison-et-retour\n\n**Étape 2 : Remplissez le bon de retour**\nComplétez le formulaire avec :\n- Vos nom et prénom\n- Le numéro de votre commande\n- La raison du retour : « avoir », « remboursement », « défaut fabrication », « réparation » ou « échange »\n\n**Étape 3 : Emballez soigneusement**\nMettez la paire (ou ceinture) dans sa boîte d'origine, **glissez le bon de retour à l'intérieur du colis**, et emballez l'ensemble. Le bon à l'intérieur permet à notre équipe logistique d'identifier votre retour.\n\n**Étape 4 : Expédiez à notre adresse logistique**\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace.\n\n**Frais de retour**\nLes frais de retour sont à votre charge, sauf en cas de défaut de fabrication avéré, erreur de notre part (mauvais article/taille expédié), ou échange de pointure pendant les promotions Mad Max.\n\n**Pour les réparations (ressemelage, défaut)**\nMentionnez « réparation » ou « défaut fabrication » sur le bon. Délai atelier : 6 à 8 semaines. Ressemelage Vibram : 55€.\n\n**Retours partiels**\nSi vous retournez uniquement certains articles, précisez clairement sur le bon quels articles reviennent et lesquels sont gardés.",
-      "key_points": "Bon de retour OBLIGATOIRE à l'intérieur avec motif précisé — clé de l'identification. Code postal 13170 SANS ESPACE. Frais à charge du client sauf défaut/erreur/échange Mad Max. Pour réparations : délai 6-8 semaines, ressemelage 55€. Retours partiels : spécifier sur le bon.",
-      "example_count": 62
     },
     {
       "topic": "re__re__chapman_semelle_fendue",
