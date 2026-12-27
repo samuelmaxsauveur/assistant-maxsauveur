@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_25_09_04_44",
+      "topic_label": "Form name Form submitted 2026-12-25 09:04:44",
+      "situation": "Form name Form submitted 2026-12-25 09:04:44",
+      "response_template": "Bonjour Jonas,\n\nMerci pour votre message et vos vœux, nous vous les souhaitons tout autant.\n\nVotre commande #13577 est bien enregistrée et le paiement est confirmé. Nous regardons ce qu'il se passe et revenons vers vous très rapidement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__14266_confirm_e",
       "topic_label": "Re: Commande #14266 confirmée",
       "situation": "Re: Commande #14266 confirmée",
