@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_19_11_32_55",
+      "topic_label": "Re: Form name Form submitted 2026-12-19 11:32:55",
+      "situation": "Re: Form name Form submitted 2026-12-19 11:32:55",
+      "response_template": "Bonjour Blandine,\n\nComme indiqué dans notre email et dans nos CGV, les commandes ont été suspendues à partir du 16 décembre. La reprise des expéditions est prévue ce lundi, et votre ceinture Jesse partira en express dès ce moment.\n\nMerci pour votre patience.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__chelsea_chapman",
       "topic_label": "Re: Chelsea Chapman",
       "situation": "Re: Chelsea Chapman",
@@ -592,14 +600,6 @@
       "response_template": "Bonjour Mélanie,\n\nVotre commande #14341 est bien enregistrée, mais nous devons vous informer que la ceinture Carter Daim Marron Cognac en taille 90 n'est malheureusement plus disponible en stock au moment de la préparation de votre colis. Nous aurions dû vous prévenir plus tôt, et nous en sommes sincèrement navrés.\n\nDeux options s'offrent à vous :\n\n**Un produit de substitution** : si une autre couleur ou un autre modèle de la collection vous intéresse, dites-le nous et nous ferons notre possible pour vous le proposer dans les mêmes conditions.\n\n**Un remboursement complet** de votre commande : nous procédons au virement sur votre moyen de paiement d'origine dès votre confirmation, avec un délai de 2 à 5 jours ouvrés selon votre banque.\n\nDites-nous simplement quelle option vous convient le mieux et nous nous occupons du reste immédiatement.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 12
-    },
-    {
-      "topic": "re__form_name_form_submitted_2026_12_19_11_32_55",
-      "topic_label": "Re: Form name Form submitted 2026-12-19 11:32:55",
-      "situation": "Re: Form name Form submitted 2026-12-19 11:32:55",
-      "response_template": "Bonjour Blandine,\n\nLa commande est bien passée, vous recevrez un email avec votre lien de suivi dès l'expédition.\n\nBonnes fêtes !\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
     },
     {
       "topic": "re__form_name_form_submitted_2026_12_19_15_53_04",
