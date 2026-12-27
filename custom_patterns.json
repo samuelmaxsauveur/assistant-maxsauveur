@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__vous_avez_oubli__quelque_chose_je_crois___",
+      "topic_label": "Re: Vous avez oublié quelque chose je crois...",
+      "situation": "Re: Vous avez oublié quelque chose je crois...",
+      "response_template": "Bonjour Lionel,\n\nPas de panique ! Le réflexe de vous baser sur votre taille en Vans est précisément ce qu'il ne faut pas faire : les sneakers taillent généralement 1 à 2 tailles plus grand que les chaussures en cuir. Votre mesure de 26,3 cm est en réalité tout à fait cohérente avec un 40 sur notre guide, mais le Paul est un cas particulier.\n\nLe Paul chausse serré au départ, et sans lacets le maintien repose entièrement sur le cou-de-pied. Je vous recommande le **41** pour votre mesure, et non le 40, pour anticiper l'assouplissement du cuir et ne pas vous retrouver à l'étroit.\n\nLe 41 est disponible en Mocassin Cuir Grainé Noir (2 en stock), vous pouvez passer commande.\n\nQuelques points à anticiper : la sensation sera un peu ferme au premier port, c'est normal. Le cuir et la semelle en liège se moulent progressivement au pied après quelques sorties, le confort s'installe rapidement.\n\nBonne commande !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__pointure___choix_chaussure",
       "topic_label": "Re: Pointure / choix chaussure",
       "situation": "Re: Pointure / choix chaussure",
