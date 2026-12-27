@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "pointure_paul",
+      "topic_label": "Pointure Paul",
+      "situation": "Pointure Paul",
+      "response_template": "Bonjour Guillaume,\n\nAvec 26,6 cm + 0,2 cm = 26,8 cm, notre guide vous place en **41**.\n\nLe Paul chausse serré au départ, donc je vous recommande le **42**. Avec un pied de 10,4 cm de large, c'est la bonne direction pour ne pas être à l'étroit.\n\nLe 42 est bien disponible en cuir noir si vous souhaitez passer commande.\n\nUn point à anticiper : la sensation sera un peu serrée au premier port, c'est normal sur un mocassin sans lacets. Le cuir et la semelle en liège se moulent progressivement au pied après quelques sorties.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "pointure___choix_chaussure",
       "topic_label": "Pointure / choix chaussure",
       "situation": "Pointure / choix chaussure",
