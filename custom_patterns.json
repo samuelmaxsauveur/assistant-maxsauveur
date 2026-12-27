@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "pointure_disponible",
+      "topic_label": "Pointure disponible",
+      "situation": "Pointure disponible",
+      "response_template": "Bonjour Jawad,\n\nAucun réassort du Wayne Bordeaux en 45 n'est prévu pour le moment.\n\nJe vous invite à activer l'alerte directement sur la fiche produit en cliquant sur la taille barrée : si la situation change, vous serez prévenu en priorité.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
