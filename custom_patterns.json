@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "impossible_d_ajouter_la_ceinture_vicky_noire_en_taille_90_au",
+      "topic_label": "Impossible d’ajouter la ceinture Vicky noire en taille 90 au panier",
+      "situation": "Impossible d’ajouter la ceinture Vicky noire en taille 90 au panier",
+      "response_template": "Bonjour Mathias,\n\nVotre commande #14457 du 26 décembre est bien enregistrée et le paiement confirmé : le Moc Jagger Cuir Pony Marron en 40 et la Vicky Cuir Grainé Noir en 90 sont bien là. Le problème de panier est donc réglé.\n\nVotre commande sera expédiée le mardi 29 décembre et livrée entre le 4 et le 6 janvier à votre point relais. Vous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nSur la remise pop-up : nous ne pouvons pas appliquer les conditions d'un événement physique à une commande en ligne, même rétroactivement.\n\nSur la détaxe : nous ne proposons pas la détaxe sur les commandes en ligne.\n\nBelles fêtes à vous également,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "demande_de_retour___ceinture_offerte___no_l",
       "topic_label": "Demande de retour – Ceinture offerte à Noël",
       "situation": "Demande de retour – Ceinture offerte à Noël",
