@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__14452",
+      "topic_label": "Re: Commande #14452",
+      "situation": "Re: Commande #14452",
+      "response_template": "Bonjour David,\n\nC'est noté, nous allons rembourser les frais d'expédition de votre commande #14465. Comptez 2 à 5 jours ouvrés selon votre banque.\n\nBon weekend à vous aussi !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__14472_confirm_e",
       "topic_label": "Re: Commande #14472 confirmée",
       "situation": "Re: Commande #14472 confirmée",
