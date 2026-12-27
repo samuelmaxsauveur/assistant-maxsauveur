@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_26_19_27_48",
+      "topic_label": "Form name Form submitted 2026-12-26 19:27:48",
+      "situation": "Form name Form submitted 2026-12-26 19:27:48",
+      "response_template": "Bonjour Edouard,\n\nRavi que la Gigi vous plaise ! Nous allons vous envoyer un avoir du montant de votre ceinture pour que vous puissiez commander la 90 sans frais supplémentaires.\n\nLe stock sera remis en ligne début janvier. Pour être averti dès que la taille 90 est disponible, le plus simple est d'activer l'alerte directement sur la fiche produit en cliquant sur la taille barrée.\n\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__commande__14471_confirm_e",
       "topic_label": "Re: Re: Commande #14471 confirmée",
       "situation": "Re: Re: Commande #14471 confirmée",
