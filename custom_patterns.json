@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_27_16_21_19",
+      "topic_label": "Form name Form submitted 2026-12-27 16:21:19",
+      "situation": "Form name Form submitted 2026-12-27 16:21:19",
+      "response_template": "Bonjour Rémi,\n\nVotre calcul est bon : 26,4 cm vous place en 41 sur notre guide, et le 41 est bien disponible (4 paires en stock).\n\nPetite précision sur la Wico : c'est une boot, donc le cuir enveloppe davantage le pied qu'un derby ou un mocassin. Vous aurez naturellement un peu plus de tenue et d'espace qu'avec une chaussure basse, ce qui rend le 41 tout à fait adapté à votre mesure. Cela dit, les pieds varient d'une morphologie à l'autre, donc gardez en tête que c'est un conseil, pas une certitude absolue.\n\nBonne journée,\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "impossible_d_ajouter_la_ceinture_vicky_noire_en_taille_90_au",
       "topic_label": "Impossible d’ajouter la ceinture Vicky noire en taille 90 au panier",
       "situation": "Impossible d’ajouter la ceinture Vicky noire en taille 90 au panier",
