@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "pointure___choix_chaussure",
+      "topic_label": "Pointure / choix chaussure",
+      "situation": "Pointure / choix chaussure",
+      "response_template": "Bonjour Guillem,\n\nVous avez bien compris : 42 sur le Blucher Cuir Marron, et 41 sur les Brogues Cuir Gras Marron.\n\nPour vos pieds larges, les Brogues ont un avantage concret : elles sont plus larges au niveau du cou-de-pied que les Bluchers. Si c'est souvent un point de friction avec vos chaussures, ce serait le critère qui ferait pencher la balance en faveur des Brogues.\n\nLes deux modèles sont disponibles dans vos tailles respectives.\n\nBonnes fêtes !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_26_19_27_48",
       "topic_label": "Form name Form submitted 2026-12-26 19:27:48",
       "situation": "Form name Form submitted 2026-12-26 19:27:48",
