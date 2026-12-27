@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__re__commande__14471_confirm_e",
+      "topic_label": "Re: Re: Commande #14471 confirmée",
+      "situation": "Re: Re: Commande #14471 confirmée",
+      "response_template": "Bonjour Yann,\n\nNoté, nous ne procédons pas à l'annulation. Votre commande #14471 reste en l'état.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_26_21_52_13",
       "topic_label": "Re: Form name Form submitted 2026-12-26 21:52:13",
       "situation": "Re: Form name Form submitted 2026-12-26 21:52:13",
