@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__pointure___choix_chaussure",
+      "topic_label": "Re: Pointure / choix chaussure",
+      "situation": "Re: Pointure / choix chaussure",
+      "response_template": "Bonjour Guillem,\n\nNous n'avons pas de réassort du Blucher en bordeaux prévu à ce stade. Si ce coloris revient un jour, le meilleur moyen d'être prévenu en priorité est d'activer l'alerte directement sur la fiche produit en cliquant sur la taille barrée.\n\nBonne fin d'année !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__mocassin_paul___recommandation_pointure",
       "topic_label": "Re: Mocassin Paul - Recommandation Pointure",
       "situation": "Re: Mocassin Paul - Recommandation Pointure",
