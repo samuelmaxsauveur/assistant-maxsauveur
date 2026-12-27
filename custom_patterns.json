@@ -2,6 +2,22 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__14472_confirm_e",
+      "topic_label": "Re: Commande #14472 confirmée",
+      "situation": "Re: Commande #14472 confirmée",
+      "response_template": "Bonjour Pierre-Jean,\n\nPas de souci, votre commande sera expédiée le mardi 29 décembre, avec une livraison estimée entre le 4 et le 6 janvier à votre point relais. Le timing colle parfaitement avec votre retour.\n\nVous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_26_21_12_36",
+      "topic_label": "Form name Form submitted 2026-12-26 21:12:36",
+      "situation": "Form name Form submitted 2026-12-26 21:12:36",
+      "response_template": "Bonjour Marjorie,\n\nMerci pour votre message. Il manquait bien Lait nettoyant dans votre colis : l'erreur vient de notre préparation, et nous nous en excusons.\n\nNous vous l'envoyons dans les prochains jours, au même point relais (La Poste de Salon Jean Moulin). Vous recevrez le numéro de suivi par mail dès son départ.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_26_21_52_13",
       "topic_label": "Re: Form name Form submitted 2026-12-26 21:52:13",
       "situation": "Re: Form name Form submitted 2026-12-26 21:52:13",
