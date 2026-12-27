@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_27_14_49_53",
+      "topic_label": "Form name Form submitted 2026-12-27 14:49:53",
+      "situation": "Form name Form submitted 2026-12-27 14:49:53",
+      "response_template": "Bonjour Lucas,\n\nLa procédure de retour est indiquée dans l'email automatique d'expédition que vous avez reçu le 15 décembre : il vous suffit de suivre les instructions qui y figurent.\n\nPar ailleurs, vous n'avez pas besoin de votre facture pour effectuer un retour.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__d_lai_d__change_ou_de_remboursement___no_l",
       "topic_label": "Re: Délai d’échange ou de remboursement - Noël",
       "situation": "Re: Délai d’échange ou de remboursement - Noël",
