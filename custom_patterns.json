@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_26_21_52_13",
+      "topic_label": "Form name Form submitted 2026-12-26 21:52:13",
+      "situation": "Form name Form submitted 2026-12-26 21:52:13",
+      "response_template": "Bonjour Romain,\n\nPas de problème pour dépasser le délai dans ce contexte.\n\nEn revanche, la Jesse Western Cuir Marron est actuellement épuisée dans toutes les tailles, ce qui ne permet pas un échange direct. Ce que nous pouvons faire : vous envoyer un avoir du montant de la ceinture dès réception du retour, utilisable pendant 6 mois sur toute la collection.\n\nUn remboursement n'est pas possible dans ce cadre, le délai légal de 14 jours étant dépassé.\n\nSi cela vous convient, voici la procédure :\n\n1. Téléchargez et remplissez le bon de retour (motif : « avoir ») : https://maxsauveur.com/pages/livraison-et-retour\n2. Glissez-le dans le colis avec la ceinture dans son état d'origine\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous vous enverrons le code par email.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande__14466",
       "topic_label": "Commande #14466",
       "situation": "Commande #14466",
