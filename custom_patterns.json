@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__mocassin_paul___recommandation_pointure",
+      "topic_label": "Re: Mocassin Paul - Recommandation Pointure",
+      "situation": "Re: Mocassin Paul - Recommandation Pointure",
+      "response_template": "Bonjour Authom,\n\nNous acceptons la prise en charge de votre paire pour réparation.\n\nVoici la procédure :\n\n1. Imprimez l'étiquette de retour prépayée ci-dessous et collez-la sur le colis :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-27/LABEL-bc8ded16-fd2c-498a-96ce-916099f76308-1798393064764-6A08564506006.pdf\n\n2. Téléchargez et complétez le bon de retour disponible ici : https://maxsauveur.com/pages/livraison-et-retour\nIndiquez comme motif : \"réparation\".\nNotez également votre référence de réparation : #14264_REPARATION\n\n3. Glissez le bon de retour à l'intérieur du colis et expédiez-le à :\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nComptez 6 à 8 semaines maximum entre la réception de votre paire et son retour chez vous. Si la réparation n'est pas possible, nous procéderons à un échange directement avec notre atelier.\n\nN'hésitez pas si vous avez la moindre question.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_25_09_04_44",
       "topic_label": "Form name Form submitted 2026-12-25 09:04:44",
       "situation": "Form name Form submitted 2026-12-25 09:04:44",
@@ -16,14 +24,6 @@
       "response_template": "Bonjour Madame Lehoreau,\n\nLa ceinture Jonas en cuir de veau noir est actuellement disponible en taille 80 sur notre site, si c'est la taille au-dessus qui vous convient.\n\nPour procéder à l'échange, voici la marche à suivre :\n\n1. Téléchargez et remplissez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « avoir »)\n2. Glissez-le dans le colis avec la ceinture\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous vous enverrons un avoir correspondant au montant de la ceinture pour passer votre nouvelle commande.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__mocassin_paul___recommandation_pointure",
-      "topic_label": "Re: Mocassin Paul - Recommandation Pointure",
-      "situation": "Re: Mocassin Paul - Recommandation Pointure",
-      "response_template": "Bonjour Antoine,\n\nMerci pour les photos. Pouvez-vous nous communiquer votre numéro de commande ? Nous le trouvons dans l'email de confirmation que vous avez reçu lors de votre achat.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "commande__13712_article_manquant",
