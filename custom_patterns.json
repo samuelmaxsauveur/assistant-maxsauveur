@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande__14466",
+      "topic_label": "Commande #14466",
+      "situation": "Commande #14466",
+      "response_template": "Bonjour Kerian,\n\nVous avez déjà la Cody en 43 et vous chaussez du 43 en cuir : c'est exactement la bonne référence. Le conseil de descendre d'une demi-taille sur la Springsteen s'adresse surtout aux clients qui se basent sur leurs sneakers ou qui achètent leur première paire en cuir. Dans votre cas, le 43 est la bonne pointure.\n\nBonne réception !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
