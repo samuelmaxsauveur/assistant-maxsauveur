@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_26_21_52_13",
+      "topic_label": "Re: Form name Form submitted 2026-12-26 21:52:13",
+      "situation": "Re: Form name Form submitted 2026-12-26 21:52:13",
+      "response_template": "Bonjour Romain,\n\nNous n'avons pas de boutique physique, tout passe par notre centre logistique. L'échange devra donc se faire via la procédure habituelle :\n\n1. Téléchargez le bon de retour (motif : « avoir ») : https://maxsauveur.com/pages/livraison-et-retour\n2. Glissez-le dans le colis avec la ceinture\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous vous envoyons un avoir pour commander la Jesse Croco Noir dans la bonne taille.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__commande__9564",
       "topic_label": "Re: Commande #9564",
       "situation": "Re: Commande #9564",
@@ -78,14 +86,6 @@
       "topic_label": "Re: Re: Commande #14471 confirmée",
       "situation": "Re: Re: Commande #14471 confirmée",
       "response_template": "Bonjour Yann,\n\nNoté, nous ne procédons pas à l'annulation. Votre commande #14471 reste en l'état.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__form_name_form_submitted_2026_12_26_21_52_13",
-      "topic_label": "Re: Form name Form submitted 2026-12-26 21:52:13",
-      "situation": "Re: Form name Form submitted 2026-12-26 21:52:13",
-      "response_template": "Bonjour Romain,\n\nLa Jesse Croco Noir est bien disponible dans plusieurs tailles. Pour la taille, vous portez actuellement la marron sur le dernier cran : c'est le signe que vous êtes à la limite basse de cette taille. Je vous conseille de prendre une taille en dessous dans la Jesse Croco Noir.\n\nPour lancer l'échange, la procédure reste la même :\n\n1. Téléchargez le bon de retour (motif : « avoir ») : https://maxsauveur.com/pages/livraison-et-retour\n2. Glissez-le dans le colis avec la ceinture\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous vous envoyons un avoir pour commander la Jesse Croco Noir dans la bonne taille.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
