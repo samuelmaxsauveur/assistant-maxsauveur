@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__9564",
+      "topic_label": "Re: Commande #9564",
+      "situation": "Re: Commande #9564",
+      "response_template": "Bonjour Maxime,\n\nOui, vous pouvez tout mettre dans le même colis : la ceinture et les mocassins ensemble.\n\nL'étiquette de retour vous a déjà été envoyée, vous pouvez l'utiliser directement. Glissez le bon de retour à l'intérieur du colis avec les deux articles et déposez-le à La Poste lors de votre prochain passage en France.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 4
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_27_16_21_19",
       "topic_label": "Form name Form submitted 2026-12-27 16:21:19",
       "situation": "Form name Form submitted 2026-12-27 16:21:19",
@@ -880,14 +888,6 @@
       "response_template": "Bonjour Hugo,\n\nVotre paire est arrivée chez nous et a été envoyée à notre atelier le 3 décembre. Comptez 6 à 8 semaines à partir de cette date, soit un retour prévu courant janvier.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__commande__9564",
-      "topic_label": "Re: Commande #9564",
-      "situation": "Re: Commande #9564",
-      "response_template": "Bonjour Maxime,\n\n**Pour la ceinture :** dès votre arrivée en France, recontactez-nous et nous vous envoyons l'étiquette de retour prépayée immédiatement. Comptez ensuite 6 à 8 semaines pour le passage en atelier et le retour chez vous.\n\n**Pour les mocassins :** voici la marche à suivre :\n\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « réparation »)\n2. Glissez-le dans le colis avec la paire\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nLe ressemelage est à 55 €. Comptez également 6 à 8 semaines de délai atelier.\n\nVous pouvez envoyer les deux colis en même temps dès jeudi si vous le souhaitez.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 3
     },
     {
       "topic": "retour_14188",
