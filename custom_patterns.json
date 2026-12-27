@@ -2,6 +2,30 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__mocassin_paul___recommandation_pointure",
+      "topic_label": "Re: Mocassin Paul - Recommandation Pointure",
+      "situation": "Re: Mocassin Paul - Recommandation Pointure",
+      "response_template": "Bonjour Antoine,\n\nMerci pour les photos. Pouvez-vous nous communiquer votre numéro de commande ? Nous le trouvons dans l'email de confirmation que vous avez reçu lors de votre achat.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "commande__13712_article_manquant",
+      "topic_label": "Commande #13712 article manquant",
+      "situation": "Commande #13712 article manquant",
+      "response_template": "Bonjour Binuani,\n\nMerci pour votre message. Il manquait bien Jesse (ceinture western cuir croco noir) en 95 dans votre colis : l'erreur vient de notre préparation, et nous nous en excusons.\n\nNous vous l'envoyons dans les prochains jours, au même point relais (La poste de ST DENIS LA PLAINE). Vous recevrez le numéro de suivi par mail dès son départ.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande_incompl_te",
+      "topic_label": "Commande incomplète",
+      "situation": "Commande incomplète",
+      "response_template": "Bonjour Mathis,\n\nMerci pour la photo. Il manquait bien Kit d'entretien cuirs lisses toutes couleurs en 41 dans votre colis : l'erreur vient de notre préparation, et nous nous en excusons.\n\nNous vous l'envoyons dans les prochains jours, au même point relais (BOULANGERIE Le p’tit audouard). Vous recevrez le numéro de suivi par mail dès son départ.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__14452",
       "topic_label": "Re: Commande #14452",
       "situation": "Re: Commande #14452",
@@ -1286,14 +1310,6 @@
       "topic_label": "RE: Re: RE: Une commande #14112 est en transit",
       "situation": "RE: Re: RE: Une commande #14112 est en transit",
       "response_template": "Bonjour Baptiste,\n\nNous avons eu une réponse de Chronopost : il n'est pas possible de changer de point relais une fois le colis livré en agence.\n\nDeux options s'offrent à vous :\n\n1. Appeler directement le point relais et leur demander de mettre le colis de côté pour que vous puissiez venir le récupérer.\n2. Leur demander de nous le retourner immédiatement, et nous vous réexpédions ensuite vers un point relais de votre choix.\n\nDites-nous quelle option vous préférez.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__mocassin_paul___recommandation_pointure",
-      "topic_label": "Re: Mocassin Paul - Recommandation Pointure",
-      "situation": "Re: Mocassin Paul - Recommandation Pointure",
-      "response_template": "Bonjour Antoine,\n\nLe 43,5 n'est pas disponible dans le Paul marron, ce coloris ne se fait pas dans cette demi-pointure.\n\nLe 43 est bien en stock si vous souhaitez passer commande.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
