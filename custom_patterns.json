@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__d_lai_d__change_ou_de_remboursement___no_l",
+      "topic_label": "Re: Délai d’échange ou de remboursement - Noël",
+      "situation": "Re: Délai d’échange ou de remboursement - Noël",
+      "response_template": "Bonjour Delphine,\n\nBelles fêtes à vous aussi !\n\nAvec 27,5 à 27,7 cm de pied, le **43** est la bonne cible sur les Brogues Derby. Pour affiner le chaussant, nous recommandons d'y ajouter une semelle d'ajustement fine, qui comblera le léger jeu restant.\n\nPour procéder à l'échange :\n\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « avoir »)\n2. Glissez-le dans la boîte avec la paire et expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous vous envoyons un avoir pour commander le 43. Le stock est disponible.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_26_21_52_13",
       "topic_label": "Form name Form submitted 2026-12-26 21:52:13",
       "situation": "Form name Form submitted 2026-12-26 21:52:13",
@@ -920,14 +928,6 @@
       "response_template": "Bonjour Léo,\n\nVotre commande #13688 (La Gigi Ceinture Cuir Lézard Noir, taille 90) est bien enregistrée et le paiement est confirmé. Il s'agit d'une précommande, avec une livraison prévue pour mi-décembre 2026. Vous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__d_lai_d__change_ou_de_remboursement___no_l",
-      "topic_label": "Re: Délai d’échange ou de remboursement - Noël",
-      "situation": "Re: Délai d’échange ou de remboursement - Noël",
-      "response_template": "Bonjour Delphine,\n\nMalheureusement, votre commande a été expédiée ce matin, il n'est plus possible de l'annuler à ce stade.\n\nVous pouvez suivre votre colis ici : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR762427345TS\n\nMais à titre exceptionnel, si vous passez en boutique, vous pourrez, sur présentation de votre commande, récupérer une ceinture offerte. \n\nJe tiens juste à vous informer que si la paire de chaussures ne convenait pas, nous ne pourrons faire que des échanges si vous souhaitez profiter de cette offre. \n\nMerci pour votre compréhension.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "form_name_form_submitted_2026_12_14_10_06_07",
