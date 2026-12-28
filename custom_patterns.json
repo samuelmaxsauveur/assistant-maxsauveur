@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__14466",
+      "topic_label": "Re: Commande #14466",
+      "situation": "Re: Commande #14466",
+      "response_template": "Bonjour Kerian,\n\nPas d'inquiétude : votre commande est bien orientée vers le point relais de Salon de Provence. C'est ce que nous avons dans notre système.\n\nVous recevrez un email avec votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
