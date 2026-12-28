@@ -2,6 +2,38 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_22_18_11_15",
+      "topic_label": "Re: Form name Form submitted 2026-12-22 18:11:15",
+      "situation": "Re: Form name Form submitted 2026-12-22 18:11:15",
+      "response_template": "Bonjour Florian,\n\nC'est bien noté, votre colis repart aujourd'hui. Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "paire_de_cody__urgent",
+      "topic_label": "Paire de Cody- URGENT",
+      "situation": "Paire de Cody- URGENT",
+      "response_template": "Bonjour Pierre-Emilio,\n\nVotre paire a bien été réceptionnée et est en cours de réparation dans notre atelier. Comptez 6 à 8 semaines à partir de la réception pour le passage en atelier, soit un retour prévu courant février. Vous recevrez un email avec un lien de suivi dès qu'elle repart.\n\nN'hésitez pas si vous avez d'autres questions.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_22_18_11_15",
+      "topic_label": "Form name Form submitted 2026-12-22 18:11:15",
+      "situation": "Form name Form submitted 2026-12-22 18:11:15",
+      "response_template": "Bonjour Florian,\n\nParfait, nous allons réexpédier vos embauchoirs vers la consigne ESSO Bagneux (380AX).\n\nPour finaliser la réexpédition, voici le lien pour régler les frais de livraison : https://secure.payplug.com/pay/77aHCQ7eJuFW5cXGrJM93i\n\nDès réception du paiement, nous lançons l'envoi.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "commande__9564",
+      "topic_label": "Commande #9564",
+      "situation": "Commande #9564",
+      "response_template": "Bonjour Maxime,\n\nVoici l'étiquette de retour prépayée pour la ceinture :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-09-22/LABEL-f9d03c36-e9ab-4803-aad1-1d6d260ee0e8-1790050199934-6A07823408228.pdf\n\nMettez la ceinture et les mocassins dans le même colis, glissez le bon de retour à l'intérieur (motif \"échange\" pour la ceinture, \"réparation\" pour les mocassins), et déposez-le à La Poste lors de votre prochain passage en France.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__vous_avez_oubli__quelque_chose_je_crois___",
       "topic_label": "Re: Vous avez oublié quelque chose je crois...",
       "situation": "Re: Vous avez oublié quelque chose je crois...",
@@ -538,14 +570,6 @@
       "example_count": 1
     },
     {
-      "topic": "form_name_form_submitted_2026_12_22_18_11_15",
-      "topic_label": "Form name Form submitted 2026-12-22 18:11:15",
-      "situation": "Form name Form submitted 2026-12-22 18:11:15",
-      "response_template": "Bonjour Florian,\n\nVotre colis (embauchoirs bois de cèdre) a bien été expédié le 17 novembre, mais il n'a pas été récupéré au point relais et nous est revenu.\n\nDeux options s'offrent à vous :\n\n1. Renvoi gratuit vers un autre point relais Chrono2Shop de votre choix. Pour trouver le point relais le plus proche : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html. Transmettez-nous simplement l'adresse complète.\n\n2. Remboursement de 49,50 € (59,00 € moins 9,50 € de frais de retour). Les frais de livraison initiaux étant offerts, ils ne sont pas remboursés.\n\nDites-moi ce que vous préférez.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
       "topic": "pointure_echange",
       "topic_label": "Échange de pointure après réception",
       "situation": "Client a reçu une paire dans une mauvaise pointure et souhaite l'échanger. Diagnostic pointure avant retour pour éviter aller-retours inutiles. Conseil basé sur comparaison de modèles Max Sauveur et autres marques comme repères valides. Cas particulier des ceintures : erreur de taille (ex: taille 70 au lieu de 75).",
@@ -926,14 +950,6 @@
       "topic_label": "Votre paire Max Sauveur est prête",
       "situation": "Votre paire Max Sauveur est prête",
       "response_template": "Bonjour Jérémie,\n\nVotre paire a bien été expédiée la semaine dernière. Voici votre numéro de suivi Colissimo : 6A08493868640\n\nVous pouvez suivre votre colis directement sur le site de La Poste.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "commande__9564",
-      "topic_label": "Commande #9564",
-      "situation": "Commande #9564",
-      "response_template": "Bonjour Maxime,\n\nPour la ceinture, vous avez raison : c'est bien un échange. Le traitement sera plus rapide qu'une réparation.\n\nPour les mocassins, nous pouvons effectivement vous les renvoyer aux États-Unis à l'issue de la réparation. Les frais de port sont de 45 € à votre charge pour cet envoi international.\n\nDites-nous dès que vous êtes en France et nous lançons la procédure pour la ceinture. Pour les mocassins, vous pouvez dès maintenant nous les envoyer selon la procédure déjà communiquée.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
