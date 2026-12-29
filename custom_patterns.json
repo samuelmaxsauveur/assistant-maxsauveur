@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande_n__14457___demande_de_livraison_anticip_e",
+      "topic_label": "Re: Commande n° 14457 – Demande de livraison anticipée",
+      "situation": "Re: Commande n° 14457 – Demande de livraison anticipée",
+      "response_template": "Bonjour Mathias,\n\nVotre commande a été collectée hier par Chronopost en express afin que vous puissiez la recevoir avant votre départ le 4 janvier au : 6 Avenue Mac-Mahon 75017 Paris -  FR\n\nVous recevrez séparément un lien de paiement pour le complément de frais de livraison express.\n\nÀ très bientôt\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__commande__14460_confirm_e",
       "topic_label": "Re: Commande #14460 confirmée",
       "situation": "Re: Commande #14460 confirmée",
