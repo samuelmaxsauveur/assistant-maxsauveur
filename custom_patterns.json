@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "retour_14188",
+      "topic_label": "retour 14188",
+      "situation": "retour 14188",
+      "response_template": "Hi Graziano,\n\nA refund of 410.00 EUR was processed on 28 December via Alma. You should see it reflected within a few business days depending on your bank. If you don't see it by then, Alma's customer space will have the details.\n\nJohn – Customer Care – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__commande__14342_confirm_e",
       "topic_label": "Re: Commande #14342 confirmée",
       "situation": "Re: Commande #14342 confirmée",
@@ -1110,14 +1118,6 @@
       "topic_label": "Re: Re: Chapman semelle fendue",
       "situation": "Re: Re: Chapman semelle fendue",
       "response_template": "Bonjour Hugo,\n\nVotre paire est arrivée chez nous et a été envoyée à notre atelier le 3 décembre. Comptez 6 à 8 semaines à partir de cette date, soit un retour prévu courant janvier.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "retour_14188",
-      "topic_label": "retour 14188",
-      "situation": "retour 14188",
-      "response_template": "Hi Graziano,\n\nThank you for following up. We're checking with our logistics team to confirm that your return has been received and recorded on their end. We'll come back to you as soon as we have their confirmation, which should be very shortly.\n\nOnce the return is confirmed as received, Alma will be notified and will cancel the remaining instalments and refund any amounts already collected. That process takes up to 14 days from the date of reception.\n\nJohn – Customer Care – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
