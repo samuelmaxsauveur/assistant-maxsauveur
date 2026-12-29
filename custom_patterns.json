@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__votre_retour_pour_la_commande__14327",
+      "topic_label": "Re: Votre retour pour la commande #14327",
+      "situation": "Re: Votre retour pour la commande #14327",
+      "response_template": "Bonjour Abdallah,\n\nParfait, tout est en ordre. Votre avoir est actif et vous recevrez l'alerte dès que la Jonas Daim Marron 90 revient en stock début janvier.\n\nTrès bonne soirée à vous également.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "votre_commande_max_sauveur___information_importante",
       "topic_label": "Votre commande Max Sauveur — information importante",
       "situation": "Votre commande Max Sauveur — information importante",
