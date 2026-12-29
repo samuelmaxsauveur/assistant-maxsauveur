@@ -5,9 +5,9 @@
       "topic": "votre_commande_max_sauveur___information_importante",
       "topic_label": "Votre commande Max Sauveur — information importante",
       "situation": "Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Jeremy,\n\nVotre commande de la Jesse Croco Noir en taille 80 est bien enregistrée, mais nous ne sommes malheureusement pas en mesure de l'expédier : cette taille n'est plus disponible en stock.\n\nVoici ce que nous pouvons faire : vous envoyer la ceinture en taille 75 ou en taille 85. La différence avec un 80 est de 2,5 cm seulement, ce qui reste très proche. Si vous connaissez votre tour de taille exact, je peux vous confirmer laquelle des deux sera la plus adaptée.\n\nDites-moi ce que vous préférez et on s'occupe du reste immédiatement.\n\nJohn de Max Sauveur",
+      "response_template": "Bonjour Alice,\n\nVotre commande #14420 contient la ceinture Carter en Daim Marron Cognac (95), qui n'est malheureusement plus disponible en stock au moment de sa préparation.\n\nUn réassort est prévu pour la mi-février. Seriez-vous prête à patienter jusqu'à cette date, auquel cas nous expédions votre commande dès réception des articles ? \n\nBien entendu, pour compenser l’attente, nous vous rembourserons les frais d’expédition.\n\nDites-nous ce qui vous convient le mieux, nous nous adaptons.\n\nJohn de Max Sauveur",
       "key_points": "",
-      "example_count": 13
+      "example_count": 14
     },
     {
       "topic": "re___change",
