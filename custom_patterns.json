@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "entretien_bateau",
+      "topic_label": "Entretien bateau",
+      "situation": "Entretien bateau",
+      "response_template": "Bonjour Romain,\n\nLa Deck est en nubuck grainé, une matière qui ne supporte pas les crèmes hydratantes classiques : sur ce type de cuir, seul un imperméabilisant ou un shampoing spécial nubuck/velours est adapté.\n\nMalheureusement, à ce stade, il sera difficile de revenir en arrière. Votre meilleure option est de consulter un cordonnier : certains ont des produits et des techniques pour limiter les dégâts sur le nubuck, et il sera le mieux placé pour évaluer ce qui est faisable.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__votre_retour_pour_la_commande__14327",
       "topic_label": "Re: Votre retour pour la commande #14327",
       "situation": "Re: Votre retour pour la commande #14327",
