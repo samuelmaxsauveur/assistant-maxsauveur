@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__14342_confirm_e",
+      "topic_label": "Re: Commande #14342 confirmée",
+      "situation": "Re: Commande #14342 confirmée",
+      "response_template": "Bonjour Marianne,\n\nNous avons un problème avec votre adresse de livraison : elle est incomplète et notre système n'a pas pu la valider, ce qui a bloqué l'expédition.\n\nPourriez-vous nous communiquer votre adresse complète ? Dès réception, nous prenons en charge l'envoi.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__votre_retour_pour_la_commande__13808",
       "topic_label": "Re: Votre retour pour la commande #13808",
       "situation": "Re: Votre retour pour la commande #13808",
@@ -72,14 +80,6 @@
       "response_template": "Hi Graziano,\n\nA refund of 410.00 EUR was processed on 28 December via Alma. You should see it reflected within a few business days depending on your bank. If you don't see it by then, Alma's customer space will have the details.\n\nJohn – Customer Care – Max Sauveur",
       "key_points": "",
       "example_count": 2
-    },
-    {
-      "topic": "re__commande__14342_confirm_e",
-      "topic_label": "Re: Commande #14342 confirmée",
-      "situation": "Re: Commande #14342 confirmée",
-      "response_template": "Bonjour Marianne,\n\nVotre ceinture est expédiée ce matin. Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
     },
     {
       "topic": "re__14348_commande_ceinture",
