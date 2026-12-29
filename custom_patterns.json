@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__demande_commande_en_cours",
+      "topic_label": "Re: Demande commande en cours",
+      "situation": "Re: Demande commande en cours",
+      "response_template": "Bonjour David,\n\nToutes nos excuses pour ce délai : nous étions en inventaire, ce qui a retardé l'expédition de votre commande. Votre ceinture Jonas Marron (75) part aujourd'hui. Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\nMerci pour votre patience.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "retour_14188",
       "topic_label": "retour 14188",
       "situation": "retour 14188",
