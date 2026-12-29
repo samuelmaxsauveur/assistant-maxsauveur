@@ -2,6 +2,46 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_26_19_27_48",
+      "topic_label": "Re: Form name Form submitted 2026-12-26 19:27:48",
+      "situation": "Re: Form name Form submitted 2026-12-26 19:27:48",
+      "response_template": "Bonjour Edouard,\n\nLa Gigi en taille 90 est actuellement disponible à l'unité en stock. Dès réception de votre retour et génération de l'avoir, vous pourrez la commander directement.\n\nJe note votre demande et ferai le nécessaire pour que l'avoir soit traité en priorité dès que votre colis arrivera chez nous.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__14224",
+      "topic_label": "Votre avoir pour la commande #14224",
+      "situation": "Votre avoir pour la commande #14224",
+      "response_template": "Bonjour Charlotte,\n\nNous avons bien reçu votre retour (Jesse - Ceinture Western Cuir Croco Noir) et venons de générer votre avoir d'un montant de 169 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nAS8Y3YNXAG7G\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable sur nos chaussures et ceintures homme, en une seule commande,\n- réservé à votre adresse e-mail (cha.keraval@gmail.com) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__13662",
+      "topic_label": "Votre avoir pour la commande #13662",
+      "situation": "Votre avoir pour la commande #13662",
+      "response_template": "Bonjour Baptiste,\n\nNous avons bien reçu votre retour (La Gigi - Ceinture Cuir Lézard Noir + La Gigi - Ceinture Cuir Marron) et venons de générer votre avoir d'un montant de 238 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nP7D7S4GX7EGY\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable uniquement sur le modèle La Gigi - Ceinture Cuir Lézard Noir + La Gigi - Ceinture Cuir Marron, en une seule commande,\n- réservé à votre adresse e-mail (baptiste@moyson.eu) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__13389",
+      "topic_label": "Votre avoir pour la commande #13389",
+      "situation": "Votre avoir pour la commande #13389",
+      "response_template": "Bonjour Eric,\n\nNous avons bien reçu votre retour (Wico - Chaussures Boots Mocassin Veau Velours Chocolat) et venons de générer votre avoir d'un montant de 299 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nL7HVN5YN85R3\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable sur nos chaussures et ceintures homme, en une seule commande,\n- réservé à votre adresse e-mail (eric.le-quere0551@orange.fr) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__14125",
+      "topic_label": "Votre avoir pour la commande #14125",
+      "situation": "Votre avoir pour la commande #14125",
+      "response_template": "Bonjour Damian,\n\nNous avons bien reçu votre retour (Wico - Chaussures Boots Mocassin Cuir Grainé Noir) et venons de générer votre avoir d'un montant de 299 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nNSC9AX4R7F4B\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable uniquement sur le modèle Wico - Chaussures Boots Mocassin Cuir Grainé Noir, en une seule commande,\n- réservé à votre adresse e-mail (damian.mathey@gmail.com) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "fw__re__re__fw__commande__14439",
       "topic_label": "Fw: Re: Re: Fw: Commande #14439",
       "situation": "Fw: Re: Re: Fw: Commande #14439",
