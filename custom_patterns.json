@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__commande__14485_confirm_e",
+      "topic_label": "Re: Commande #14485 confirmée",
+      "situation": "Re: Commande #14485 confirmée",
+      "response_template": "Bonjour Quentin,\n\nÀ ce stade, il ne nous est pas possible de modifier la commande. Voici ce que nous vous proposons : repassez commande avec la Vicky Cuir Grainé Noir en taille 90 et les Dakota, et nous annulons la commande #14485 dans la foulée. Le remboursement des 429 € sera traité sur votre Visa se terminant par 9259.\n\nN'hésitez pas à nous confirmer dès que c'est fait.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
