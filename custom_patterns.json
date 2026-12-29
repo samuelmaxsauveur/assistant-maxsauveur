@@ -2,6 +2,86 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "votre_commande_max_sauveur___information_importante",
+      "topic_label": "Votre commande Max Sauveur — information importante",
+      "situation": "Votre commande Max Sauveur — information importante",
+      "response_template": "Bonjour Jeremy,\n\nVotre commande de la Jesse Croco Noir en taille 80 est bien enregistrée, mais nous ne sommes malheureusement pas en mesure de l'expédier : cette taille n'est plus disponible en stock.\n\nVoici ce que nous pouvons faire : vous envoyer la ceinture en taille 75 ou en taille 85. La différence avec un 80 est de 2,5 cm seulement, ce qui reste très proche. Si vous connaissez votre tour de taille exact, je peux vous confirmer laquelle des deux sera la plus adaptée.\n\nDites-moi ce que vous préférez et on s'occupe du reste immédiatement.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 13
+    },
+    {
+      "topic": "re___change",
+      "topic_label": "Re: Échange",
+      "situation": "Re: Échange",
+      "response_template": "Bonjour,\n\nMerci pour les photos.\n\nAprès examen, nous ne sommes pas en mesure d'accepter le retour de cette paire : les plis sur le cuir et l'état de la semelle ne permettent plus une remise en vente à l'état neuf.\n\nNous ne pouvons donc pas procéder à l'échange.\n\nNous sommes désolés.\n\nCordialement,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "commande_modification",
+      "topic_label": "Modifier, compléter ou annuler une commande déjà passée",
+      "situation": "Client souhaite modifier une commande passée (changement de taille, modèle, etc.) avant expédition, ou l'annuler complètement. Solutions : repassage de commande + annulation de l'ancienne, ou annulation simple si possible.",
+      "response_template": "Bonjour [Prénom],\n\n**MODIFICATION DE COMMANDE**\n\nÀ ce stade, il ne nous est pas possible de modifier la commande. Voici ce que nous vous proposons : repassez commande avec [NOUVEAUX ARTICLES] et nous annulons la commande #[NUM] dans la foulée. Le remboursement de [MONTANT]€ sera traité sur [MOYEN DE PAIEMENT].\n\nN'hésitez pas à nous confirmer dès que c'est fait.\n\n**ANNULATION DE COMMANDE**\n\nNous venons d'annuler votre commande #[NUM]. Le remboursement de [MONTANT]€ sera effectué sur [MOYEN : Visa se terminant par XXXX / Alma / PayPal], comptez 2 à 5 jours ouvrés selon votre banque.\n\nVous pourrez ensuite repasser votre commande directement sur le site avec les bonnes informations.\n\nCordialement,\nJohn – Service Client – Max Sauveur",
+      "key_points": "Ton : bienveillant, proactif. Annulation gratuite et immédiate. Remboursement standard 2-5 jours ouvrés selon banque. Lire historique Shopify pour confirmer date et montant exacts avant répondre. Ne jamais annoncer un délai futur pour un remboursement déjà traité — si enregistré, donner date et montant, sinon laisser Samuel confirmer.",
+      "example_count": 45
+    },
+    {
+      "topic": "defaut_fabrication",
+      "topic_label": "Défaut avéré : semelle décollée, couture lâchée, cuir fendu, garantie",
+      "situation": "Client signale un défaut avéré (semelle décollée, couture lâchée, cuir fendu, languette décollée, talon endommagé, mauvais modèle reçu). Max Sauveur prend en charge intégralement retour, réparation et renvoi sans frais. Dossier de réparation ouvert en attente de réception. Cas nouveau : confirmation que la paire a bien été reçue en atelier et entrée en dossier de réparation.",
+      "response_template": "Bonjour [Prénom],\n\n[Décrire les photos : la doublure du talon droit est décollée et effilochée / la semelle avant est décollée / l'article reçu est un modèle différent de celui commandé / une fente visible dans le cuir / etc.] confirme bien [un défaut de fabrication / une erreur de notre part]. Nous prenons cela en charge intégralement : retour, réparation et renvoi, sans frais pour vous.\n\n**Procédure pour retourner votre paire :**\n1. Téléchargez et complétez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « défaut fabrication »)\n2. Emballez soigneusement votre paire avec le bon à l'intérieur\n3. Expédiez à :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace.\n\n**Dossier de réparation**\n\nVotre paire a bien été réceptionnée chez nous le [DATE] et est actuellement en cours de traitement avec notre atelier. Comptez 6 à 8 semaines à partir de cette date pour un retour prévu [DATE ESTIMÉE]. Vous recevrez un email avec un lien de suivi dès que la paire repart.",
+      "key_points": "Ton : assumer le défaut/erreur clairement, sans hésitation. Humain, transparent sur délais. Jamais d'excuses excessives. Engagements : prise en charge 100% (retour prépayé, réparation, renvoi sans frais). Délai standard 6-8 semaines à partir de réception. Demander toujours photos avant confirmer. Code postal 13170 SANS ESPACE. Ne pas proposer lacets gratuits. Tenir client informé dès réception avec date estimée de renvoi.",
+      "example_count": 91
+    },
+    {
+      "topic": "remboursement_avoir",
+      "topic_label": "Remboursements, avoirs, délais de traitement, montants retenus",
+      "situation": "Client en attente de réassort accepte un avoir commercial en lieu et place d'un remboursement immédiat. L'avoir lui permet de commander au moment du réassort sans délai d'attente supplémentaire. Cas nouveau : proposition d'avoir anticipée avant réassort avec conditions claires (validité, non-cumulabilité, restrictions de produits). Inclut aussi demandes d'exception et litige post-délai.",
+      "response_template": "Bonjour [Prénom],\n\n**RETOUR APRÈS DÉLAI LÉGAL / AVANT RÉASSORT ANNONCÉ**\n\nLe délai de retour prévu par nos conditions de vente étant dépassé, nous ne pouvons pas procéder au remboursement. En revanche, nous pouvons vous proposer un avoir commercial de [MONTANT]€, du montant de votre [ARTICLE].\n\nCet avoir fonctionne comme un code promo unique : vous pourrez l'utiliser sur votre prochain achat sans frais supplémentaires (hors frais d'expédition).\n\n**CAS PARTICULIER : RÉASSORT ANNONCÉ À UNE DATE DONNÉE**\n\nNous aurons une mise à jour des stocks [DATE : début janvier, première semaine, etc.]. Si l'article revient en votre taille, vous en serez informé via l'alerte que vous avez activée.\n\nVoici ce que je vous propose : nous vous préparons l'avoir maintenant. Cela vous permet de commander la taille souhaitée au prix que vous avez payé dès qu'elle revient, sans régler la différence si le prix venait à changer d'ici là. Si mi-janvier votre taille n'est toujours pas disponible, nous pourrons à ce moment-là effectuer le remboursement comme vous le souhaitiez initialement.\n\n**VOTRE AVOIR : [MONTANT]€**\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\n[CODE_PROMO]\n\nConditions d'utilisation :\n- valable jusqu'au [DATE],\n- utilisable sur [nos chaussures et ceintures homme / produits spécifiés], en une seule commande,\n- réservé à votre adresse e-mail ([EMAIL]) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nDites-moi si cette option vous convient, ou si vous préférez qu'on revoit cela ensemble.\n\nCordialement,\nJohn de Max Sauveur",
+      "key_points": "Ton informatif, rassurant, transparent. CRITIQUE : lire l'historique Shopify qui fait foi — ne jamais annoncer un délai futur (« sous 3-5 jours ») pour un remboursement déjà traité. Après délai légal (14 jours) : proposer avoir commercial de 6 mois minimum. CAS NOUVEAU ET CLÉ : si réassort prévu à une date donnée, clarifier que c'est le moment optimal pour préparer son retour en échange d'avoir DÈS MAINTENANT, sans attendre remboursement bancaire. L'avoir garde le prix au moment de l'achat. Conditions : validité 6 mois, usage unique, non-cumulable, sur même produit ou collection large selon le cas.",
+      "example_count": 193
+    },
+    {
+      "topic": "stock_disponibilite",
+      "topic_label": "Disponibilité, rupture, modèle ou taille non disponible",
+      "situation": "Client apprend qu'une taille est épuisée. Réassort annoncé à une date donnée. Client peut préparer son retour en échange d'avoir DÈS MAINTENANT pour commander au moment du réassort, sans attendre un remboursement. Inclut alertes pointure et préparation d'avoir anticipée.",
+      "response_template": "Bonjour [Prénom],\n\n**DISPONIBILITÉ**\n\nLe modèle [MODÈLE] [en taille XX] sera disponible à la vente à partir du [DATE : 31 décembre, début janvier, etc.] sur le site.\n\n**SUR LES RÉASSORTS PRÉVUS / PRÉPARATION DE L'AVOIR**\n\nSi vous souhaitez échanger votre commande ou utiliser un avoir en attendant le réassort, vous pouvez préparer votre retour dès maintenant. C'est le bon moment : vous recevrez votre avoir rapidement et pourrez commander immédiatement le jour du réassort, sans délai d'attente supplémentaire.\n\n1. Téléchargez et remplissez le bon de retour (motif : « avoir ») : https://maxsauveur.com/pages/livraison-et-retour\n2. Glissez-le dans la boîte avec l'article\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, vous recevrez un avoir du prix catalogue, utilisable dès que la taille souhaitée sera remise en stock.\n\n**ALERTE POINTURE**\n\nVous pouvez également vous abonner à l'alerte pointure directement sur la fiche produit pour être notifié en priorité du réassort.",
+      "key_points": "Ton : transparent, rassurant. Communiquer date précise si connue. CAS CLÉ : si réassort annoncé à une date, clarifier que le client peut préparer son retour en échange d'avoir DÈS MAINTENANT, sans attendre — c'est le bon moment. Avantage pour le client : avoir reçu rapidement, permet d'acheter le jour du réassort sans délai de remboursement bancaire. Code postal 13170 SANS ESPACE.",
+      "example_count": 76
+    },
+    {
+      "topic": "suivi_livraison",
+      "topic_label": "Suivi de colis, transporteur, point relais, colis perdu, adresse",
+      "situation": "Client demande où est son colis, vérifie le statut d'expédition, ou signale que son colis est en transit depuis plusieurs jours ou semble bloqué. Inclut les colis perdus et les retards Chronopost/logistique en période chargée. Cas particulier : client signale non-réception à un point relais avec suivi de livraison confirmé. Cas nouveau : confirmation que le colis a bien repris et notification automatique du lien de suivi.",
+      "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] a bien été expédiée [le DATE]. Vous pouvez suivre votre colis en temps réel ici :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=[NUMÉRO_SUIVI]\n\nLa livraison est estimée entre le [DATE_DEBUT] et le [DATE_FIN] à votre [point relais / adresse].\n\n**SI RETARD LOGISTIQUE SIGNALÉ**\n\nLe colis est effectivement en retard en transit suite aux flux importants de cette période. Nous relançons [Chronopost / le transporteur] aujourd'hui de notre côté, et nous vous invitons à les contacter directement au **09 69 391 391** (du lundi au samedi de 8h à 20h), avec votre numéro de suivi **[NUMÉRO_SUIVI]**. Cela accélère généralement le traitement.\n\nNous revenons vers vous dès que nous avons des éléments de réponse.\n\n**SI COLIS REPART APRÈS RETARD OU APRÈS PAIEMENT**\n\nC'est bien noté, votre colis repart [aujourd'hui / [DATE]]. Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\n**SI COLIS LIVRÉ MAIS NON RÉCUPÉRÉ**\n\nDe notre côté, le suivi Chronopost indique bien une livraison effectuée [DATE/jour] à [POINT RELAIS/CONSIGNE], avec une signature à l'appui. Si ce n'est pas vous qui avez retiré le colis, contactez directement Chronopost au 09 69 391 391 pour clarifier la situation.",
+      "key_points": "Ton : rassurant, transparent. Engagements : enquête ouverte de notre côté + invitation au client de contacter le transporteur en parallèle. CRITIQUE : fournir toujours le lien de suivi direct et le numéro Chronopost (09 69 391 391, gratuit, lundi-samedi 8h-20h). Réclamation bilatérale = standard pour retards. Pour colis livré mais non récupéré : ne pas chercher à indemniser, inviter à porter plainte auprès du transporteur.",
+      "example_count": 113
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__14222",
+      "topic_label": "Votre avoir pour la commande #14222",
+      "situation": "Votre avoir pour la commande #14222",
+      "response_template": "Bonjour Elizabeth,\n\nNous avons bien reçu votre retour (Jonny - Ceinture Western en Cuir de Veau Noir) et venons de générer votre avoir d'un montant de 169 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\n7K5GY5BBKL57\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable sur nos chaussures et ceintures homme, en une seule commande,\n- réservé à votre adresse e-mail (lilizsim@hotmail.fr) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__14127",
+      "topic_label": "Votre avoir pour la commande #14127",
+      "situation": "Votre avoir pour la commande #14127",
+      "response_template": "Bonjour Victor,\n\nNous avons bien reçu votre retour (Jesse - Ceinture Western Cuir Croco Noir) et venons de générer votre avoir d'un montant de 169 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nUJK5QH33GD8E\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable uniquement sur le modèle Jesse - Ceinture Western Cuir Croco Noir, en une seule commande,\n- réservé à votre adresse e-mail (victor.grivel@outlook.fr) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__14141",
+      "topic_label": "Votre avoir pour la commande #14141",
+      "situation": "Votre avoir pour la commande #14141",
+      "response_template": "Bonjour Fahd,\n\nNous avons bien reçu votre retour (Jesse - Ceinture Western Cuir Croco Noir) et venons de générer votre avoir d'un montant de 169 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nZ8H346AEWHH8\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable uniquement sur le modèle Jesse - Ceinture Western Cuir Croco Noir, en une seule commande,\n- réservé à votre adresse e-mail (jaibarfahd@gmail.com) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "question_concernant_le_retour_et_le_remboursement___commande",
       "topic_label": "Question concernant le retour et le remboursement – Commande #13539 (Facture INV-FR-5800)",
       "situation": "Question concernant le retour et le remboursement – Commande #13539 (Facture INV-FR-5800)",
@@ -202,22 +282,6 @@
       "example_count": 65
     },
     {
-      "topic": "stock_disponibilite",
-      "topic_label": "Disponibilité, rupture, modèle ou taille non disponible",
-      "situation": "Client apprend qu'une taille est épuisée. Réassort annoncé à une date donnée. Client peut préparer son retour en échange d'avoir DÈS MAINTENANT pour commander au moment du réassort, sans attendre un remboursement. Inclut alertes pointure et préparation d'avoir anticipée.",
-      "response_template": "Bonjour [Prénom],\n\n**DISPONIBILITÉ**\n\nLe modèle [MODÈLE] [en taille XX] sera disponible à la vente à partir du [DATE : 31 décembre, début janvier, etc.] sur le site.\n\n**SUR LES RÉASSORTS PRÉVUS / PRÉPARATION DE L'AVOIR**\n\nSi vous souhaitez échanger votre commande ou utiliser un avoir en attendant le réassort, vous pouvez préparer votre retour dès maintenant. C'est le bon moment : vous recevrez votre avoir rapidement et pourrez commander immédiatement le jour du réassort, sans délai d'attente supplémentaire.\n\n1. Téléchargez et remplissez le bon de retour (motif : « avoir ») : https://maxsauveur.com/pages/livraison-et-retour\n2. Glissez-le dans la boîte avec l'article\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, vous recevrez un avoir du prix catalogue, utilisable dès que la taille souhaitée sera remise en stock.\n\n**ALERTE POINTURE**\n\nVous pouvez également vous abonner à l'alerte pointure directement sur la fiche produit pour être notifié en priorité du réassort.",
-      "key_points": "Ton : transparent, rassurant. Communiquer date précise si connue. CAS NOUVEAU : si réassort annoncé à une date, clarifier que le client peut préparer son retour en échange d'avoir DÈS MAINTENANT, sans attendre — c'est le bon moment. Avantage pour le client : avoir reçu rapidement, permet d'acheter le jour du réassort sans délai de remboursement bancaire. Code postal 13170 SANS ESPACE.",
-      "example_count": 75
-    },
-    {
-      "topic": "remboursement_avoir",
-      "topic_label": "Remboursements, avoirs, délais de traitement, montants retenus",
-      "situation": "Client en attente de réassort accepte un avoir commercial en lieu et place d'un remboursement immédiat. L'avoir lui permet de commander au moment du réassort sans délai d'attente supplémentaire. Inclut confirmation que l'avoir est prêt et les conditions d'utilisation (validité, non-cumulabilité, restriction de produits).",
-      "response_template": "Bonjour [Prénom],\n\n**RETOUR APRÈS DÉLAI LÉGAL**\n\nLe délai de retour prévu par nos conditions de vente étant dépassé, nous ne pouvons pas procéder au remboursement. En revanche, nous pouvons vous proposer un avoir de [MONTANT]€, du montant de votre [ARTICLE], valable 6 mois sur toute la collection, chaussures et ceintures.\n\nCet avoir fonctionne comme un code promo unique : vous pourrez l'utiliser sur votre prochain achat sans frais supplémentaires (hors frais d'expédition).\n\n**ALTERNATIVE À L'AVOIR / AVOIR EN ATTENTE DE RÉASSORT**\n\nSi vous restez intéressé par la collection et qu'une autre pointure ou un autre modèle vous tente, nous pouvons vous envoyer un avoir majoré : [MONTANT ARTICLE]€ + [BONUS]€ offerts par la maison = [TOTAL AVOIR]€. Il est valable 6 mois sur toute la collection, chaussures et ceintures, et la livraison de votre nouvelle commande est offerte, à l'adresse de votre choix.\n\n**AVANT UN RÉASSORT ANNONCÉ**\n\nNous aurons une mise à jour des stocks [DATE : début janvier, fin janvier, etc.]. Si l'article revient en votre taille, vous en serez informé via l'alerte que vous avez activée. Nous vous préparons l'avoir maintenant. Cela vous permet de commander dès que la taille revient, au prix que vous avez payé, sans régler la différence si le prix venait à changer d'ici là. Si [DATE LIMITE : mi-janvier] votre taille n'est toujours pas disponible, nous pourrons à ce moment-là effectuer le remboursement comme vous le souhaitiez initialement.\n\n**VOTRE AVOIR EST PRÊT**\n\nVoici vos codes, à saisir dans votre panier avant de finaliser la commande :\n\n[CODE1] : votre avoir de [MONTANT]€\n[CODE2] : [autre avantage si applicable : livraison offerte]\n\nConditions d'utilisation :\n- Valable jusqu'au [DATE : 29/06/2027],\n- Utilisable sur [PRODUITS : chaussures et ceintures homme / femme],\n- En une seule commande,\n- Réservé à votre adresse e-mail ([EMAIL]) : pensez à commander avec cette adresse,\n- Non cumulable avec d'autres codes ou promotions.\n\n**REMBOURSEMENT ENREGISTRÉ**\n\nVotre remboursement de [MONTANT]€ a bien été traité sur [MOYEN : Visa se terminant par XXXX / Alma / PayPal] le [DATE]. Il peut prendre 2 à 5 jours ouvrés pour apparaître sur votre compte.\n\nDites-moi si cette option vous convient, ou si vous préférez qu'on revoit cela ensemble.",
-      "key_points": "Ton informatif, rassurant, transparent. CRITIQUE : lire l'historique Shopify qui fait foi — ne jamais annoncer un délai futur (« sous 3-5 jours ») pour un remboursement déjà traité. Après délai légal (14 jours) : proposer avoir commercial de 6 mois. CAS NOUVEAU : si réassort prévu à une date donnée, clarifier que c'est le bon moment pour préparer son retour en échange d'avoir DÈS MAINTENANT, sans attendre un remboursement. Avantage : avoir reçu rapidement, permet d'acheter le jour du réassort sans délai. Codes restreints (ceintures homme, chaussures) = s'appliquent UNIQUEMENT sur les produits spécifiés. Toujours préciser l'email réservé au code.",
-      "example_count": 192
-    },
-    {
       "topic": "pointure_mocassins",
       "topic_label": "Pointure mocassins",
       "situation": "Pointure mocassins",
@@ -248,22 +312,6 @@
       "response_template": "Bonjour Deguise,\n\nNous aurons une mise à jour des stocks début janvier (première semaine). Si la Jonas Daim Marron 90 revient, vous en serez informé via l'alerte que vous avez activée.\n\nVoici ce que je vous propose : nous vous préparons l'avoir maintenant. Cela vous permet de commander la 90 au prix que vous avez payé dès qu'elle revient, sans régler la différence si le prix venait à changer d'ici là. Si mi-janvier votre taille n'est toujours pas disponible, nous pourrons à ce moment-là effectuer le remboursement comme vous le souhaitiez initialement.\n\nVotre avoir de 184 € est prêt et il est à saisir dans votre panier avant de finaliser la commande :\n\nNEYADJ3UJPLL : votre avoir de 184 €\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable sur nos ceintures homme, en une seule commande,\n- réservé à votre adresse e-mail (abdallahdeguise@gmail.com) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nDites-moi si cette option vous convient, ou si vous préférez qu'on revoit cela ensemble.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 2
-    },
-    {
-      "topic": "defaut_fabrication",
-      "topic_label": "Défaut avéré : semelle décollée, couture lâchée, cuir fendu, garantie",
-      "situation": "Client signale un défaut avéré (semelle décollée, couture lâchée, cuir fendu, languette décollée, talon endommagé, mauvais modèle reçu). Max Sauveur prend en charge intégralement retour, réparation et renvoi sans frais. Dossier de réparation ouvert en attente de réception. Inclut aussi les erreurs de préparation (mauvais article/taille expédié). Cas nouveau : confirmation que la paire a bien été reçue et est en cours de réparation à l'atelier.",
-      "response_template": "Bonjour [Prénom],\n\n[Décrire les photos : la doublure du talon droit est décollée et effilochée / la semelle avant est décollée / l'article reçu est un modèle différent de celui commandé / une fente visible dans le cuir / etc.] confirme bien [un défaut de fabrication / une erreur de notre part]. Nous prenons cela en charge intégralement : retour, réparation et renvoi, sans frais pour vous.\n\n**Procédure pour retourner votre paire :**\n1. Téléchargez et complétez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « défaut fabrication »)\n2. Emballez soigneusement votre paire avec le bon à l'intérieur\n3. Expédiez à :\n\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\nFrance\n\n⚠️ **IMPORTANT** : Le code postal doit s'écrire **13170** sans espace.\n\n**Dossier de réparation**\n\nVotre paire a bien été réceptionnée chez nous le [DATE] et est actuellement en cours de traitement avec notre atelier. Comptez 6 à 8 semaines à partir de cette date pour un retour prévu [DATE ESTIMÉE]. Vous recevrez un email avec un lien de suivi dès que la paire repart.",
-      "key_points": "Ton : assumer le défaut/erreur clairement, sans hésitation. Humain, transparent sur délais. Jamais d'excuses excessives. Engagements : prise en charge 100% (retour prépayé, réparation, renvoi sans frais). Délai standard 6-8 semaines à partir de réception. Demander toujours photos avant confirmer. Code postal 13170 SANS ESPACE. Ne pas proposer lacets gratuits. Tenir client informé dès réception avec confirmation claire du dossier ouvert.",
-      "example_count": 90
-    },
-    {
-      "topic": "suivi_livraison",
-      "topic_label": "Suivi de colis, transporteur, point relais, colis perdu, adresse",
-      "situation": "Client demande où est son colis, vérifie le statut d'expédition, ou signale que son colis est en transit depuis plusieurs jours ou semble bloqué. Inclut les colis perdus et les retards Chronopost/logistique en période chargée. Cas particulier : client signale non-réception à un point relais avec suivi de livraison confirmé. Cas nouveau : confirmation que le colis a bien repris et notification auto. Cas nouveau : confirmation simple et directe que le colis repart après paiement reçu.",
-      "response_template": "Bonjour [Prénom],\n\nVotre commande #[NUM] a bien été expédiée [le DATE]. Vous pouvez suivre votre colis en temps réel ici :\n\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=[NUMÉRO_SUIVI]\n\nLa livraison est estimée entre le [DATE_DEBUT] et le [DATE_FIN] à votre [point relais / adresse].\n\n**SI RETARD LOGISTIQUE SIGNALÉ**\n\nLe colis est effectivement en retard en transit suite aux flux importants de cette période. Nous relançons [Chronopost / le transporteur] aujourd'hui de notre côté, et nous vous invitons à les contacter directement au **09 69 391 391** (du lundi au samedi de 8h à 20h), avec votre numéro de suivi **[NUMÉRO_SUIVI]**. Cela accélère généralement le traitement.\n\nNous revenons vers vous dès que nous avons des éléments de réponse.\n\n**SI COLIS REPART APRÈS RETARD OU APRÈS PAIEMENT**\n\nC'est bien noté, votre colis repart [aujourd'hui / [DATE]]. Vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par le transporteur.\n\n**SI COLIS LIVRÉ MAIS NON RÉCUPÉRÉ**\n\nDe notre côté, le suivi Chronopost indique bien une livraison effectuée [DATE/jour] à [POINT RELAIS/CONSIGNE], avec une signature à l'appui.\n\nSi ce n'est pas vous qui avez retiré le colis, il faut vérifier auprès de la consigne ou du point relais s'il est encore en attente. Ne pas chercher à indemniser, inviter à porter plainte auprès du transporteur si le colis a disparu.",
-      "key_points": "Ton : rassurant, transparent. Engagements : enquête ouverte de notre côté + invitation au client de contacter le transporteur en parallèle. CRITIQUE : fournir toujours le lien de suivi direct et le numéro Chronopost (09 69 391 391, gratuit, lundi-samedi 8h-20h). Réclamation bilatérale = standard pour retards. Pour colis livré mais non récupéré : ne pas chercher à indemniser, inviter à porter plainte auprès du transporteur. Confirmation de repartance : simple et directe, sans détails supplémentaires, avec notification automatique du lien de suivi à venir.",
-      "example_count": 112
     },
     {
       "topic": "votre_retour_pour_la_commande__14213",
@@ -546,14 +594,6 @@
       "example_count": 98
     },
     {
-      "topic": "commande_modification",
-      "topic_label": "Modifier, compléter ou annuler une commande déjà passée",
-      "situation": "Client souhaite annuler une commande passée avant expédition. Solutions varient selon le statut (précommande en production, commande en attente d'expédition). Inclut les annulations simples avec remboursement.",
-      "response_template": "Bonjour [Prénom],\n\n**ANNULATION DE COMMANDE**\n\nVotre commande #[NUM] ne peut pas être modifiée une fois passée. En revanche, nous pouvons l'annuler complètement.\n\nNous venons d'annuler votre commande #[NUM]. Le remboursement de [MONTANT]€ sera effectué sur [MOYEN : Visa se terminant par XXXX / Alma / PayPal], comptez 2 à 5 jours ouvrés selon votre banque.\n\nVous pourrez ensuite repasser votre commande directement sur le site avec les bonnes informations.\n\n[SI PRÉCOMMANDE : Cette commande était en précommande. L'annulation est immédiate et le remboursement suit le délai habituel.]\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "Ton : bienveillant, proactif. Annulation gratuite et immédiate. Remboursement standard 2-5 jours ouvrés selon banque. Lire historique Shopify pour confirmer date et montant exacts avant répondre. Ne jamais annoncer un délai futur pour un remboursement déjà traité — si enregistré, donner date et montant, sinon laisser Samuel confirmer.",
-      "example_count": 44
-    },
-    {
       "topic": "pointure_disponible",
       "topic_label": "Pointure disponible",
       "situation": "Pointure disponible",
@@ -670,14 +710,6 @@
       "topic_label": "Re: Re: Commande #14436 confirmée",
       "situation": "Re: Re: Commande #14436 confirmée",
       "response_template": "Bonjour Luc,\n\nVotre commande #14436 n'a pas encore quitté l'entrepôt, elle sera expédiée en fin de semaine. Vous recevrez automatiquement votre lien de suivi dès la prise en charge par le transporteur.\n\nBelles fêtes de fin d'année à vous également !\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re___change",
-      "topic_label": "Re: Échange",
-      "situation": "Re: Échange",
-      "response_template": "Bonjour,\n\nMerci pour ces précisions. Avant de pouvoir regarder ce qu'on peut faire pour un échange, nous avons besoin de quelques photos de la paire afin de vérifier son état.\n\nPourriez-vous nous envoyer des photos de la semelle, de l'intérieur et de l'extérieur des deux mocassins ?\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
@@ -984,14 +1016,6 @@
       "response_template": "Bonjour Fanny,\n\nVotre commande #14344 est bien enregistrée et le paiement est confirmé. Votre colis part demain matin.\n\nCela dit, notre garantie livraison avant Noël s'appliquait aux commandes passées jusqu'au 13 décembre. Passé cette date, nous ne pouvons malheureusement pas garantir la réception avant le 25. Votre colis devrait arriver dans les tout premiers jours après les fêtes.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "votre_commande_max_sauveur___information_importante",
-      "topic_label": "Votre commande Max Sauveur — information importante",
-      "situation": "Votre commande Max Sauveur — information importante",
-      "response_template": "Bonjour Mélanie,\n\nVotre commande #14341 est bien enregistrée, mais nous devons vous informer que la ceinture Carter Daim Marron Cognac en taille 90 n'est malheureusement plus disponible en stock au moment de la préparation de votre colis. Nous aurions dû vous prévenir plus tôt, et nous en sommes sincèrement navrés.\n\nDeux options s'offrent à vous :\n\n**Un produit de substitution** : si une autre couleur ou un autre modèle de la collection vous intéresse, dites-le nous et nous ferons notre possible pour vous le proposer dans les mêmes conditions.\n\n**Un remboursement complet** de votre commande : nous procédons au virement sur votre moyen de paiement d'origine dès votre confirmation, avec un délai de 2 à 5 jours ouvrés selon votre banque.\n\nDites-nous simplement quelle option vous convient le mieux et nous nous occupons du reste immédiatement.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 12
     },
     {
       "topic": "re__form_name_form_submitted_2026_12_19_15_53_04",
