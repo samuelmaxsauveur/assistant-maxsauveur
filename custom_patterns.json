@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__la_commande__14485_a__t__annul_e",
+      "topic_label": "Re: La commande #14485 a été annulée",
+      "situation": "Re: La commande #14485 a été annulée",
+      "response_template": "Bonjour Quentin,\n\nLa commande #14487 (Dakota Cuir Noir 43 + Vicky Cuir Grainé Noir 90) est bien enregistrée et le paiement confirmé. Le remboursement des 429 € de la commande annulée est en cours sur votre Visa se terminant par 9259.\n\nVotre nouvelle commande sera expédiée le jeudi 31 décembre, avec une livraison estimée entre le 6 et le 8 janvier.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__re__commande_n__14457___demande_de_livraison_anticip_e",
       "topic_label": "Re: Re: Commande n° 14457 – Demande de livraison anticipée",
       "situation": "Re: Re: Commande n° 14457 – Demande de livraison anticipée",
