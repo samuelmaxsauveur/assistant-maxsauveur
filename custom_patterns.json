@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "question_concernant_le_retour_et_le_remboursement___commande",
+      "topic_label": "Question concernant le retour et le remboursement – Commande #13539 (Facture INV-FR-5800)",
+      "situation": "Question concernant le retour et le remboursement – Commande #13539 (Facture INV-FR-5800)",
+      "response_template": "Bonjour Jean-Baptiste,\n\nMerci pour votre message.\n\nPour cette commande, nous ne pouvons pas procéder à un remboursement : mais un échange de taille dans ce cas. \n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_26_19_27_48",
       "topic_label": "Re: Form name Form submitted 2026-12-26 19:27:48",
       "situation": "Re: Form name Form submitted 2026-12-26 19:27:48",
