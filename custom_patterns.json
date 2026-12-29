@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2026_12_28_11_22_40",
+      "topic_label": "Form name Form submitted 2026-12-28 11:22:40",
+      "situation": "Form name Form submitted 2026-12-28 11:22:40",
+      "response_template": "Bonjour Charlotte,\n\nVotre colis retour a bien été réceptionné chez nous le 28 décembre. Nous revenons vers vous aujourd'hui avec la suite.\n\nTrès belles fêtes à vous aussi !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__la_commande__14485_a__t__annul_e",
       "topic_label": "Re: La commande #14485 a été annulée",
       "situation": "Re: La commande #14485 a été annulée",
