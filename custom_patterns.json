@@ -2,6 +2,22 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "fw__re__re__fw__commande__14439",
+      "topic_label": "Fw: Re: Re: Fw: Commande #14439",
+      "situation": "Fw: Re: Re: Fw: Commande #14439",
+      "response_template": "Bonjour Jean-Baptiste,\n\nLe remboursement de 14,75 € correspondant aux frais de livraison de votre commande #14439 a bien été effectué ce jour. Vous devriez le voir apparaître dans les prochains jours ouvrés selon votre banque.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande__13580___demande_d__change",
+      "topic_label": "Commande #13580 – Demande d’échange",
+      "situation": "Commande #13580 – Demande d’échange",
+      "response_template": "Bonjour Maxence-Antoine,\n\nMerci pour les photos. Vous avez bien reçu Morricone - Ceinture Western en Cuir de veau Noir - 85 au lieu de Morricone (ceinture pony imprimé vache, boucle western) en 85 : l'erreur vient de notre préparation, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-29/LABEL-541406ee-8537-4f01-9df4-ebd1ae622fc3-1798560190827-6A08619140407.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__mocassin_paul___recommandation_pointure",
       "topic_label": "Re: Mocassin Paul - Recommandation Pointure",
       "situation": "Re: Mocassin Paul - Recommandation Pointure",
