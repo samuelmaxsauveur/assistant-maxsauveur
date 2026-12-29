@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_19_11_32_55",
+      "topic_label": "Re: Form name Form submitted 2026-12-19 11:32:55",
+      "situation": "Re: Form name Form submitted 2026-12-19 11:32:55",
+      "response_template": "Bonjour Blandine,\n\nNous avons envoyé un email à l'ensemble de nos clients pour les informer de la suspension des expéditions du 15 au 27 décembre. Il est possible que ce message soit passé dans vos indésirables.\n\nVotre ceinture Jesse Croco Noir est en cours de préparation et partira en express aujourd'hui.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
       "topic": "conseil_de_taille_sur_une_premi_re_paire_chez_vous",
       "topic_label": "Conseil de taille sur une première paire chez vous",
       "situation": "Conseil de taille sur une première paire chez vous",
@@ -376,14 +384,6 @@
       "response_template": "Bonjour Mathieu,\n\nPas de souci pour déposer le colis lundi 28 décembre, c'est tout à fait raisonnable.\n\nUn point important à savoir avant d'aller plus loin : la Jonas Marron est actuellement épuisée dans toutes les tailles, sauf le 70. Si votre cousin a besoin d'une taille différente du 75, nous pouvons lui proposer un avoir du montant de la ceinture, valable 6 mois sur toute la collection. En revanche, un remboursement n'est pas possible.\n\nPour procéder :\n\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « avoir »)\n2. Glissez-le dans la boîte avec la ceinture\n3. Déposez le colis à La Poste lundi 28\n\nAdresse de retour :\nSSL – Solutions & Services Logistiques\n14 avenue Lamartine\n13170 Les Pennes-Mirabeau\n\nDès réception, nous vous envoyons le code par email.\n\nBelles fêtes à vous et votre cousin,\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__form_name_form_submitted_2026_12_19_11_32_55",
-      "topic_label": "Re: Form name Form submitted 2026-12-19 11:32:55",
-      "situation": "Re: Form name Form submitted 2026-12-19 11:32:55",
-      "response_template": "Bonjour Blandine,\n\nComme indiqué dans notre email et dans nos CGV, les commandes ont été suspendues à partir du 16 décembre. La reprise des expéditions est prévue ce lundi, et votre ceinture Jesse partira en express dès ce moment.\n\nMerci pour votre patience.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "re__chelsea_chapman",
