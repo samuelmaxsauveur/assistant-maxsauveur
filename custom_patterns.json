@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__mocassin_paul___recommandation_pointure",
+      "topic_label": "Re: Mocassin Paul - Recommandation Pointure",
+      "situation": "Re: Mocassin Paul - Recommandation Pointure",
+      "response_template": "Bonjour Antoine,\n\nNotre ligne téléphonique n'est pas accessible en ce moment, elle rouvrira début janvier. D'ici là, nous restons disponibles par email.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 5
+    },
+    {
       "topic": "re__commande_14313",
       "topic_label": "RE: Commande 14313",
       "situation": "RE: Commande 14313",
@@ -40,14 +48,6 @@
       "response_template": "Bonjour Louis-Gabriel,\n\nAvec 27,3 cm de pied, notre guide vous placerait en 42/43, et votre référence Scarosso en 42 est un repère fiable, les espadrilles en cuir taillant de façon similaire à nos modèles.\n\nJe vous recommande le 42 sur la Deck Bordeaux. La Deck chausse légèrement grand, donc le 42 sera parfait pour votre pied.\n\nBonne nouvelle côté stock : il reste 2 exemplaires disponibles en 42.\n\nBonne commande !\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__mocassin_paul___recommandation_pointure",
-      "topic_label": "Re: Mocassin Paul - Recommandation Pointure",
-      "situation": "Re: Mocassin Paul - Recommandation Pointure",
-      "response_template": "Bonjour Antoine,\n\nSur le délai : lorsqu'une paire présente un défaut, notre atelier procède d'abord à une réparation. C'est la bonne façon de traiter ce type de problème, et nous voulons le faire correctement. Les 6 à 8 semaines sont le délai nécessaire pour cela, mais nous ferons au plus vite. Si, à l'issue de l'inspection, la réparation s'avère impossible, nous procéderons alors à un échange.\n\nL'étiquette de retour prépayée vous a été transmise dans notre précédent message. Dès que nous réceptionnons la paire, le dossier est pris en charge.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 4
     },
     {
       "topic": "form_name_form_submitted_2026_12_28_11_22_40",
