@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "pointure_mocassins",
+      "topic_label": "Pointure mocassins",
+      "situation": "Pointure mocassins",
+      "response_template": "Bonjour Semih,\n\nAvec 26 cm de pied, notre guide vous place en **41**. Le Paul chausse serré au départ, donc je vous recommande le **42**.\n\nVotre intuition était la bonne. Et votre expérience avec la Finsbury va dans le même sens : sur un mocassin sans lacets, c'est le cou-de-pied qui assure le maintien, pas la longueur. Si le talon sortait en 42 sur le Finsbury, c'est que le modèle taillait grand. Sur le Paul, le chaussant est plus enveloppant, ce qui règle précisément ce problème.\n\nLe 42 est bien disponible si vous souhaitez passer commande.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_28_23_13_51",
       "topic_label": "Form name Form submitted 2026-12-28 23:13:51",
       "situation": "Form name Form submitted 2026-12-28 23:13:51",
