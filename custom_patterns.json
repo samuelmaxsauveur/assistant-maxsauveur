@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__votre_retour_pour_la_commande__13808",
+      "topic_label": "Re: Votre retour pour la commande #13808",
+      "situation": "Re: Votre retour pour la commande #13808",
+      "response_template": "Bonjour Sofiane,\n\nLe remboursement de 410 € a bien été effectué ce matin sur votre Payplug. Vous avez dû recevoir une confirmation par email. Comptez 3 à 5 jours ouvrés pour que le crédit apparaisse sur votre compte selon votre banque.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_19_11_32_55",
       "topic_label": "Re: Form name Form submitted 2026-12-19 11:32:55",
       "situation": "Re: Form name Form submitted 2026-12-19 11:32:55",
@@ -2014,14 +2022,6 @@
       "topic_label": "Réclamation : commande n° 13967",
       "situation": "Réclamation : commande n° 13967",
       "response_template": "Bonjour Axel,\n\nMerci pour votre message.\n\nAvant de traiter votre dossier, nous avons besoin de quelques photos pour confirmer l'erreur :\n\n- La boîte de la paire reçue, avec l'étiquette de pointure bien visible\n- L'intérieur de la chaussure, avec la pointure marquée\n\nDès réception, nous revenons vers vous rapidement.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__votre_retour_pour_la_commande__13808",
-      "topic_label": "Re: Votre retour pour la commande #13808",
-      "situation": "Re: Votre retour pour la commande #13808",
-      "response_template": "Bonjour Sofiane,\n\nMerci pour votre relance. Le remboursement de 410 € est bien en cours de traitement, nous nous en occupons.\n\nVous recevrez une confirmation dès qu'il est émis.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
