@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__une_commande__13725_a__t__livr_e",
+      "topic_label": "Re: Une commande #13725 a été livrée",
+      "situation": "Re: Une commande #13725 a été livrée",
+      "response_template": "Bonjour Mathieu,\n\nLe suivi indique que votre colis a bien été livré à la Consigne Pickup Métro Opéra (23 rue de la Paix, Paris 2e). Si le délai de mise à disposition en point relais est dépassé, Chronopost reprend effectivement le colis et nous le retourne.\n\nDès que nous le réceptionnons ici, vous avez deux options :\n\n1. **Réexpédition gratuite** vers un autre point relais Chrono2Shop de votre choix. Vous pouvez en trouver un ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\n2. **Remboursement** de votre commande, déduction faite de 15,50 € de frais de retour.\n\nDites-moi quelle option vous préférez, et si vous choisissez la réexpédition, indiquez-moi l'adresse complète du point relais souhaité. Je m'en occupe dès réception du colis.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
