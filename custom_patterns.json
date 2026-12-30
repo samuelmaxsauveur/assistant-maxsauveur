@@ -2,6 +2,102 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__max_sauveur___service_client",
+      "topic_label": "Re: Max Sauveur — Service Client",
+      "situation": "Re: Max Sauveur — Service Client",
+      "response_template": "Bonjour Jeremy,\n\nPour la réexpédition vers SUWARNA SUPERMARCHE, voici le lien de paiement : https://secure.payplug.com/pay/2s51JwdFOw3VdPWSmeCJrW\n\nDès réception du paiement, le colis partira vendredi 31 décembre.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 18
+    },
+    {
+      "topic": "max_sauveur___service_client",
+      "topic_label": "Max Sauveur — Service Client",
+      "situation": "Max Sauveur — Service Client",
+      "response_template": "Bonjour Jeremy,\n\nNous avons récemment reçu votre colis en retour expéditeur : il semble que La Gigi - Ceinture Cuir Marron (85) n'ait pas pu être récupérée au point relais dans les délais impartis.\n\nPas de panique, la ceinture est bien chez nous et vous avez deux options :\n\n**1. Renvoyer la commande**\nIndiquez-moi un autre point relais Chrono2Shop et nous vous renvoyons la ceinture gratuitement. Vous pouvez en trouver un ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\n**2. Être remboursé**\nSi vous ne souhaitez plus votre commande, nous vous la remboursons, déduction faite de 15,50 € de frais de retour.\n\nDites-moi simplement quelle option vous convient et je m'en occupe dans la foulée.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 21
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__14072",
+      "topic_label": "Votre avoir pour la commande #14072",
+      "situation": "Votre avoir pour la commande #14072",
+      "response_template": "Bonjour Elie,\n\nNous avons bien reçu votre retour (Deck - Chaussures Bateau Cuir Grainé Noir) et venons de générer votre avoir d'un montant de 335 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nS8EE6DP4BLBH\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable sur nos chaussures et ceintures homme, en une seule commande,\n- réservé à votre adresse e-mail (elie.bertolino74@gmail.com) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__13661",
+      "topic_label": "Votre avoir pour la commande #13661",
+      "situation": "Votre avoir pour la commande #13661",
+      "response_template": "Bonjour Réda,\n\nNous avons bien reçu votre retour (La Gigi - Ceinture Cuir Lézard Noir) et venons de générer votre avoir d'un montant de 149 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nACU2SE8CJ3YM\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable uniquement sur le modèle La Gigi - Ceinture Cuir Lézard Noir, en une seule commande,\n- réservé à votre adresse e-mail (reo25.inbox@gmail.com) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "votre_avoir_pour_la_commande__14200",
+      "topic_label": "Votre avoir pour la commande #14200",
+      "situation": "Votre avoir pour la commande #14200",
+      "response_template": "Bonjour Erwan,\n\nNous avons bien reçu votre retour (Jonas - Ceinture Western en Daim Marron) et venons de générer votre avoir d'un montant de 169 €.\n\nVoici votre code à saisir dans votre panier avant de finaliser la commande :\n\nJWSZEDXFT7GJ\n\nConditions d'utilisation :\n- valable jusqu'au 29/06/2027,\n- utilisable sur nos chaussures et ceintures homme, en une seule commande,\n- réservé à votre adresse e-mail (e_yvon@orange.fr) : pensez à commander avec cette adresse,\n- non cumulable avec d'autres codes ou promotions.\n\nSi vous avez la moindre question, je reste disponible.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "commande__13696___mauvaise_taille",
+      "topic_label": "Commande #13696 - Mauvaise Taille",
+      "situation": "Commande #13696 - Mauvaise Taille",
+      "response_template": "Bonjour Floriane,\n\nVotre colis retour est bien arrivé chez nous, merci.\n\nLa Gigi (ceinture cuir marron) en 75, est prête à partir. Pour la recevoir, il vous reste à choisir le point relais Chronopost (Shop2Shop) où vous souhaitez la recevoir sur cette page :\nhttps://assistant-maxsauveur-production.up.railway.app/erreur/l64-lC7reREgkf6ay8Jr6w\n\nElle partira dès votre confirmation.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
+      "topic": "commande__13603_confirm_e",
+      "topic_label": "Commande #13603 confirmée",
+      "situation": "Commande #13603 confirmée",
+      "response_template": "Bonjour Harmonie,\n\nVotre colis retour est bien arrivé chez nous, merci.\n\nLa Morricone (ceinture pony imprimé vache, boucle western) en 95, est bientôt prête à partir. Pour la recevoir, il vous reste à choisir le point relais Chronopost (Shop2Shop) où vous souhaitez la recevoir sur cette page :\nhttps://assistant-maxsauveur-production.up.railway.app/erreur/cwTxwLtV95qFGcD7bbuE1A\n\nElle partira dès votre confirmation.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "fw__commande__13658_confirm_e",
+      "topic_label": "Fw: Commande #13658 confirmée",
+      "situation": "Fw: Commande #13658 confirmée",
+      "response_template": "Bonjour Nicolas,\n\nVotre article est parti : La Gigi (ceinture cuir lézard noir) en 90.\n\nVous pouvez suivre le colis ici :\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR771222821TS\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
+      "topic": "commande__13712_article_manquant",
+      "topic_label": "Commande #13712 article manquant",
+      "situation": "Commande #13712 article manquant",
+      "response_template": "Bonjour Binuani,\n\nVotre article est parti : Jesse (ceinture western cuir croco noir) en 95.\n\nVous pouvez suivre le colis ici :\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR771228594TS\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "commande_incompl_te",
+      "topic_label": "Commande incomplète",
+      "situation": "Commande incomplète",
+      "response_template": "Bonjour Mathis,\n\nVotre article est parti : Kit d'entretien cuirs lisses toutes couleurs en 41.\n\nVous pouvez suivre le colis ici :\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR770322372TS\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
+      "topic": "votre_commande__14352",
+      "topic_label": "Votre commande #14352",
+      "situation": "Votre commande #14352",
+      "response_template": "Bonjour Valentin,\n\nVotre article est parti : Embauchoirs bois de cèdre en 42.\n\nVous pouvez suivre le colis ici :\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR770320867TS\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "form_name_form_submitted_2026_12_26_21_12_36",
+      "topic_label": "Form name Form submitted 2026-12-26 21:12:36",
+      "situation": "Form name Form submitted 2026-12-26 21:12:36",
+      "response_template": "Bonjour Marjorie,\n\nVotre article est parti : Lait nettoyant.\n\nVous pouvez suivre le colis ici :\nhttps://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR770324020TS\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "entretien_bateau",
       "topic_label": "Entretien bateau",
       "situation": "Entretien bateau",
@@ -450,22 +546,6 @@
       "example_count": 1
     },
     {
-      "topic": "commande__13712_article_manquant",
-      "topic_label": "Commande #13712 article manquant",
-      "situation": "Commande #13712 article manquant",
-      "response_template": "Bonjour Binuani,\n\nMerci pour votre message. Il manquait bien Jesse (ceinture western cuir croco noir) en 95 dans votre colis : l'erreur vient de notre préparation, et nous nous en excusons.\n\nNous vous l'envoyons dans les prochains jours, au même point relais (La poste de ST DENIS LA PLAINE). Vous recevrez le numéro de suivi par mail dès son départ.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "commande_incompl_te",
-      "topic_label": "Commande incomplète",
-      "situation": "Commande incomplète",
-      "response_template": "Bonjour Mathis,\n\nMerci pour la photo. Il manquait bien Kit d'entretien cuirs lisses toutes couleurs en 41 dans votre colis : l'erreur vient de notre préparation, et nous nous en excusons.\n\nNous vous l'envoyons dans les prochains jours, au même point relais (BOULANGERIE Le p’tit audouard). Vous recevrez le numéro de suivi par mail dès son départ.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
       "topic": "re__commande__14452",
       "topic_label": "Re: Commande #14452",
       "situation": "Re: Commande #14452",
@@ -478,14 +558,6 @@
       "topic_label": "Re: Commande #14472 confirmée",
       "situation": "Re: Commande #14472 confirmée",
       "response_template": "Bonjour Pierre-Jean,\n\nPas de souci, votre commande sera expédiée le mardi 29 décembre, avec une livraison estimée entre le 4 et le 6 janvier à votre point relais. Le timing colle parfaitement avec votre retour.\n\nVous recevrez automatiquement un email avec votre lien de suivi dès l'expédition.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "form_name_form_submitted_2026_12_26_21_12_36",
-      "topic_label": "Form name Form submitted 2026-12-26 21:12:36",
-      "situation": "Form name Form submitted 2026-12-26 21:12:36",
-      "response_template": "Bonjour Marjorie,\n\nMerci pour votre message. Il manquait bien Lait nettoyant dans votre colis : l'erreur vient de notre préparation, et nous nous en excusons.\n\nNous vous l'envoyons dans les prochains jours, au même point relais (La Poste de Salon Jean Moulin). Vous recevrez le numéro de suivi par mail dès son départ.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
@@ -666,26 +738,10 @@
       "example_count": 1
     },
     {
-      "topic": "commande__13696___mauvaise_taille",
-      "topic_label": "Commande #13696 - Mauvaise Taille",
-      "situation": "Commande #13696 - Mauvaise Taille",
-      "response_template": "Bonjour Floriane,\n\nL'étiquette Colissimo ne fonctionne pas en point relais, c'est normal. Il faut la déposer directement dans un bureau de La Poste ou un point agréé Colissimo (reconnaissable au logo La Poste).\n\nDès que le colis arrive chez nous, nous vous expédions la taille 75.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 2
-    },
-    {
       "topic": "fwd__erreur_commande",
       "topic_label": "Fwd: Erreur commande",
       "situation": "Fwd: Erreur commande",
       "response_template": "Bonjour Sariet,\n\nL'étiquette que nous vous avons envoyée est malheureusement valable uniquement en France : elle ne peut pas être utilisée depuis la Suisse.\n\nPour compenser les frais que vous aurez à avancer pour le retour, nous vous rembourserons les frais d'expédition initiaux de votre commande #13777 dès réception de la ceinture chez nous.\n\nDès que nous avons reçu et contrôlé le retour, nous vous envoyons la Morricone (ceinture western en cuir de veau noir) en 85, sans frais supplémentaires de votre côté.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 2
-    },
-    {
-      "topic": "fw__commande__13658_confirm_e",
-      "topic_label": "Fw: Commande #13658 confirmée",
-      "situation": "Fw: Commande #13658 confirmée",
-      "response_template": "Bonjour Nicolas,\n\nAucun problème, nous notons de notre côté de ne pas expédier avant une dizaine de jours. Dès que l'envoi est fait, vous recevrez le numéro de suivi par email.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 2
     },
@@ -798,14 +854,6 @@
       "topic_label": "Re: Re: Une commande #13668 est en transit",
       "situation": "Re: Re: Une commande #13668 est en transit",
       "response_template": "Bonjour Jérémy,\n\nMerci pour votre compréhension, et très bonnes fêtes à vous aussi.\n\nAvant de réexpédier, une question : êtes-vous sûr de vouloir que l'on renvoie à ce même point relais (Journey super market) ? Nous voulons être certains que la situation ne se reproduit pas.\n\nSi vous préférez un autre point relais Chrono2Shop, vous pouvez en trouver un près de chez vous ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\nDites-nous simplement et nous réexpédions dès que le colis est de retour chez nous.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "commande__13603_confirm_e",
-      "topic_label": "Commande #13603 confirmée",
-      "situation": "Commande #13603 confirmée",
-      "response_template": "Bonjour Harmonie,\n\nMerci pour les photos. Vous avez bien reçu Morricone - Ceinture Western en Cuir de veau Noir, taille 95 au lieu de Morricone (ceinture pony imprimé vache, boucle western) en 95 : l'erreur vient de notre préparation, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-22/LABEL-bbcf5ed2-f1d6-479f-8492-1ae15ff64135-1797962148148-6A08549424288.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
@@ -1962,14 +2010,6 @@
       "example_count": 71
     },
     {
-      "topic": "re__max_sauveur___service_client",
-      "topic_label": "Re: Max Sauveur — Service Client",
-      "situation": "Re: Max Sauveur — Service Client",
-      "response_template": "Bonjour Idriss,\n\nCe code est valable uniquement pour commander à nouveau la même paire, le Moc Jagger en cuir Pony Marron.\n\nIl ne s'applique pas sur d'autres articles du site.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 17
-    },
-    {
       "topic": "re__re__re__fw__commande__13970_annule_et_remplace",
       "topic_label": "Re: Re: Re: Fw: Commande #13970 Annule et remplace",
       "situation": "Re: Re: Re: Fw: Commande #13970 Annule et remplace",
@@ -2432,14 +2472,6 @@
       "response_template": "Bonjour Jean-Baptiste,\n\nSur la pointure, voici ce qu'il faut garder en tête : le cuir et la semelle en liège des Wayne évoluent vraiment avec le port. Ce que vous ressentez aujourd'hui comme serré peut s'assouplir significativement au fil des sorties, le liège agissant comme une mémoire de forme qui épouse progressivement votre pied.\n\nTout dépend de comment vous ressentez le 40 concrètement. Si le talon frotte et que les orteils touchent le bout de la chaussure, alors le 41 aurait effectivement été la bonne pointure et on peut vous le renvoyer. Si en revanche c'est une sensation générale de tenue ferme sans point de friction précis, il y a de bonnes chances que le 40 s'assouplisse et devienne très confortable après quelques sorties.\n\nSi vous décidez de repasser sur le 41, nous prenons en charge la réexpédition.\n\nDites-moi ce que vous ressentez précisément, et on organise la suite.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 2
-    },
-    {
-      "topic": "max_sauveur___service_client",
-      "topic_label": "Max Sauveur — Service Client",
-      "situation": "Max Sauveur — Service Client",
-      "response_template": "Bonjour Morgan,\n\nJe me permets de vous contacter au sujet de votre commande #14100, et plus particulièrement de vos Dakota.\n\nNous avons réceptionné un réassort la semaine dernière, depuis lequel votre paire aurait dû partir. Malheureusement, ce réassort n'a pas passé notre contrôle qualité : des problèmes de finitions et de cuir ont été détectés sur plusieurs paires, et nous avons dû les retourner à notre atelier. Votre pointure fait partie des paires concernées, et nous n'en avons plus en stock à ce jour.\n\nNotre atelier s'est engagé à reproduire les paires non conformes pour mi-janvier. C'est à cette date que nous pourrons vous expédier les Dakota en 42.\n\nNous comprenons que ce délai supplémentaire n'est pas idéal. Si vous préférez ne pas attendre et commander une autre paire, nous effectuerons l'échange sans problème. Dans le cas contraire, votre commande reste en attente et repart dès que les paires arrivent en entrepôt.\n\nDites-moi ce que vous préférez, je m'en occupe.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 20
     },
     {
       "topic": "commande__13998_confirm_e",
