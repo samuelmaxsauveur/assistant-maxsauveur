@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_12_19_10_18_15",
+      "topic_label": "Re: Form name Form submitted 2026-12-19 10:18:15",
+      "situation": "Re: Form name Form submitted 2026-12-19 10:18:15",
+      "response_template": "Bonjour David,\n\nNous avons relancé Chronopost en début de semaine. Ils nous ont confirmé que la réclamation est toujours en cours de traitement de leur côté, sans issue trouvée pour le moment.\n\nDès qu'ils nous donnent une réponse, nous revenons vers vous immédiatement.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
       "topic": "form_name_form_submitted_2026_12_30_14_40_16",
       "topic_label": "Form name Form submitted 2026-12-30 14:40:16",
       "situation": "Form name Form submitted 2026-12-30 14:40:16",
@@ -848,14 +856,6 @@
       "response_template": "Bonjour Valentin,\n\nNous avons bien vérifié votre commande #14352 et nous confirmons que l'embauchoir taille 42 n'était effectivement pas dans le colis. Toutes nos excuses pour cet oubli.\n\nNous allons vous l'expédier dans les meilleurs délais. Vous recevrez automatiquement un email avec votre lien de suivi dès que le colis est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__form_name_form_submitted_2026_12_19_10_18_15",
-      "topic_label": "Re: Form name Form submitted 2026-12-19 10:18:15",
-      "situation": "Re: Form name Form submitted 2026-12-19 10:18:15",
-      "response_template": "Bonjour David,\n\nC'est bien noté. Notre réclamation est ouverte auprès de Chronopost en tant qu'expéditeur et les recherches approfondies sont en cours. Nous revenons vers vous dès que nous avons une réponse de leur part.\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "re__re__commande__14436_confirm_e",
