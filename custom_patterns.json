@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "commande_n__14457____change_de_pointure",
+      "topic_label": "Commande n° 14457 – Échange de pointure",
+      "situation": "Commande n° 14457 – Échange de pointure",
+      "response_template": "Bonjour Mathias,\n\nLe Moc Jagger Pony Marron en 41 est disponible, mais une livraison avant le 4 janvier n'est malheureusement pas possible : nous sommes jeudi après 11h, et la prochaine expédition ne pourrait partir qu'au Lundi 4 janvier, pour une livraison estimée entre le 6 et le 8 janvier.\n\nVoici ce que je vous propose : passez commande du 41 directement sur le site en express, à l'adresse de votre choix (votre destination après Paris, par exemple). En parallèle, retournez le 40 pour remboursement via notre procédure habituelle :\n\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « remboursement »)\n2. Glissez-le dans la boîte avec la paire\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, nous procédons au remboursement du 40 sur votre carte Visa.\n\nBonne année à vous,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "conseil_sur_les_pointures___wayne__blucher__dakota__paul_et_",
       "topic_label": "Conseil sur les pointures – Wayne, Blucher, Dakota, Paul et Bateau",
       "situation": "Conseil sur les pointures – Wayne, Blucher, Dakota, Paul et Bateau",
