@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "conseil_sur_les_pointures___wayne__blucher__dakota__paul_et_",
+      "topic_label": "Conseil sur les pointures – Wayne, Blucher, Dakota, Paul et Bateau",
+      "situation": "Conseil sur les pointures – Wayne, Blucher, Dakota, Paul et Bateau",
+      "response_template": "Bonjour Florian,\n\nOui, la longueur de votre pied en cm sera utile pour affiner les recommandations sur chacun de ces modèles. Mesurez le pied nu, talon contre un mur, et marquez le bout du gros orteil.\n\nDès que vous avez la mesure, on vous répond avec les conseils pour chaque modèle.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "entretien",
       "topic_label": "Entretien",
       "situation": "Entretien",
