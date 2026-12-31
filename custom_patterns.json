@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__form_name_form_submitted_2026_11_27_20_14_05",
+      "topic_label": "Re: Form name Form submitted 2026-11-27 20:14:05",
+      "situation": "Re: Form name Form submitted 2026-11-27 20:14:05",
+      "response_template": "Bonjour Antoine,\n\nNous avons posé la question à notre atelier : une réparation de la doublure talon est tout à fait possible, pour un montant de 50 €.\n\nSi vous souhaitez aller dans ce sens, il vous suffit de nous renvoyer la paire avec le bon de retour disponible ici : https://maxsauveur.com/pages/livraison-et-retour (motif : « réparation »), à l'adresse suivante :\n\nSSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nComptez 6 à 8 semaines de délai atelier. N'hésitez pas si vous avez des questions.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 2
+    },
+    {
       "topic": "retour___commande__14286",
       "topic_label": "Retour - commande #14286",
       "situation": "Retour - commande #14286",
@@ -2486,14 +2494,6 @@
       "topic_label": "Brogues Cuir marron",
       "situation": "Brogues Cuir marron",
       "response_template": "Bonjour Valentin,\n\nPas de souci, et bonne nouvelle : vous avez déjà passé commande hier soir, et les Brogues Derby Cuir Marron en 43 sont expédiées. Voici votre suivi : https://www.chronopost.fr/fr/chrono_suivi_search?listeNumerosLT=XR749258580TS\n\nLe 43 est la bonne pointure pour votre pied, le maintien du talon et le confort des orteils seront au rendez-vous.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 1
-    },
-    {
-      "topic": "re__form_name_form_submitted_2026_11_27_20_14_05",
-      "topic_label": "Re: Form name Form submitted 2026-11-27 20:14:05",
-      "situation": "Re: Form name Form submitted 2026-11-27 20:14:05",
-      "response_template": "Bonjour Antoine,\n\nMerci pour la précision. La doublure talon au même endroit sur les deux pieds, c'est un point que nous voulons examiner avant de vous répondre.\n\nNous posons la question à notre atelier et revenons vers vous très rapidement.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
     },
