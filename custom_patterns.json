@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "retour___commande__14286",
+      "topic_label": "Retour - commande #14286",
+      "situation": "Retour - commande #14286",
+      "response_template": "Bonjour Charly,\n\nLa Jesse Croco Noir est disponible en taille 95, vous pouvez donc procéder à l'échange sans problème.\n\nLe fonctionnement est le suivant : nous ne faisons pas d'échange direct, tout passe par un avoir. À réception de votre retour, nous vous envoyons un code que vous utilisez pour passer une nouvelle commande en 95. Vous n'avez pas besoin de la facture, la confirmation de commande de votre frère suffit.\n\nPour procéder :\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour (motif : « avoir »)\n2. Glissez-le dans la boîte avec la ceinture\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle, vous recevrez votre code par email.\n\nBelles fêtes de fin d'année à vous également !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "commande_n__14457____change_de_pointure",
       "topic_label": "Commande n° 14457 – Échange de pointure",
       "situation": "Commande n° 14457 – Échange de pointure",
