@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "max_sauveur___service_client",
+      "topic_label": "Max Sauveur — Service Client",
+      "situation": "Max Sauveur — Service Client",
+      "response_template": "Bonjour Fabrice,\n\nNous avons récemment reçu votre colis en retour expéditeur : il semble que vos ceintures (commande #13551) n'aient pas pu être récupérées au point relais dans les délais impartis.\n\nPas de panique, les articles sont bien chez nous et vous avez deux options :\n\n**1. Renvoyer la commande**\nIndiquez-moi un autre point relais Chrono2Shop et nous vous renvoyons le colis gratuitement. Vous pouvez en trouver un ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\n**2. Être remboursé**\nSi vous ne souhaitez plus votre commande, nous vous la remboursons, déduction faite de 15,50 € de frais de retour.\n\nDites-moi simplement quelle option vous convient et je m'en occupe dans la foulée.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 22
+    },
+    {
       "topic": "re__form_name_form_submitted_2026_12_19_10_18_15",
       "topic_label": "Re: Form name Form submitted 2026-12-19 10:18:15",
       "situation": "Re: Form name Form submitted 2026-12-19 10:18:15",
@@ -136,14 +144,6 @@
       "response_template": "Bonjour Jeremy,\n\nPour la réexpédition vers SUWARNA SUPERMARCHE, voici le lien de paiement : https://secure.payplug.com/pay/2s51JwdFOw3VdPWSmeCJrW\n\nDès réception du paiement, le colis partira vendredi 31 décembre.\n\nJohn de Max Sauveur",
       "key_points": "",
       "example_count": 18
-    },
-    {
-      "topic": "max_sauveur___service_client",
-      "topic_label": "Max Sauveur — Service Client",
-      "situation": "Max Sauveur — Service Client",
-      "response_template": "Bonjour Jeremy,\n\nNous avons récemment reçu votre colis en retour expéditeur : il semble que La Gigi - Ceinture Cuir Marron (85) n'ait pas pu être récupérée au point relais dans les délais impartis.\n\nPas de panique, la ceinture est bien chez nous et vous avez deux options :\n\n**1. Renvoyer la commande**\nIndiquez-moi un autre point relais Chrono2Shop et nous vous renvoyons la ceinture gratuitement. Vous pouvez en trouver un ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\n**2. Être remboursé**\nSi vous ne souhaitez plus votre commande, nous vous la remboursons, déduction faite de 15,50 € de frais de retour.\n\nDites-moi simplement quelle option vous convient et je m'en occupe dans la foulée.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 21
     },
     {
       "topic": "votre_avoir_pour_la_commande__14072",
