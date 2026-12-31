@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "entretien",
+      "topic_label": "Entretien",
+      "situation": "Entretien",
+      "response_template": "Bonjour Chakir,\n\nOui, les produits Saphir fonctionnent très bien sur nos cuirs. Pour une ceinture en cuir lisse, voici ce qui s'applique :\n\n- **Nettoyage** : la lotion nettoyante Saphir est parfaite pour enlever les résidus et la crasse légère avant tout entretien.\n- **Nourrissage** : une crème nourrissante incolore ou dans le ton du cuir pour l'hydrater et l'assouplir.\n- **Cirage** : un cirage incolore ou teinté pour la finition et la protection. L'incolore est le choix le plus sûr si vous avez un doute sur la teinte.\n\nPour le daim (votre Carter Daim Marron Cognac), c'est différent : brosse à daim, spray imperméabilisant spécial daim, et gomme à daim pour les taches légères. Pas de crème ni de cirage classique sur cette matière.\n\nPour le cuir croco (Jesse, Tony), la crème nourrissante incolore est adaptée, en application légère.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
