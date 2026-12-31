@@ -5,9 +5,9 @@
       "topic": "max_sauveur___service_client",
       "topic_label": "Max Sauveur — Service Client",
       "situation": "Max Sauveur — Service Client",
-      "response_template": "Bonjour Mathieu,\n\nNous avons récemment reçu votre colis en retour expéditeur : il semble que vos deux ceintures Gigi (Cuir Lézard Noir 75 et Cuir Marron 75) n'aient pas pu être récupérées au point relais dans les délais impartis.\n\nPas de panique, les ceintures sont bien chez nous et vous avez deux options :\n\n**1. Renvoyer la commande**\nIndiquez-moi un autre point relais Chrono2Shop et nous vous renvoyons le colis gratuitement. Vous pouvez en trouver un ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\n**2. Être remboursé**\nSi vous ne souhaitez plus votre commande, nous vous la remboursons, déduction faite de 15,50 € de frais de retour.\n\nDites-moi simplement quelle option vous convient et je m'en occupe dans la foulée.\n\nJohn de Max Sauveur",
+      "response_template": "Bonjour Antonin,\n\nNous avons récemment reçu votre colis en retour expéditeur : il semble que La Gigi - Ceinture Cuir Lézard Noir (90) n'ait pas pu être récupérée au point relais dans les délais impartis.\n\nPas de panique, la ceinture est bien chez nous et vous avez deux options :\n\n**1. Renvoyer la commande**\nIndiquez-moi un autre point relais Chrono2Shop et nous vous renvoyons la ceinture gratuitement. Vous pouvez en trouver un ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\n**2. Être remboursé**\nSi vous ne souhaitez plus votre commande, nous vous la remboursons, déduction faite de 15,50 € de frais de retour.\n\nDites-moi simplement quelle option vous convient et je m'en occupe dans la foulée.\n\nJohn de Max Sauveur",
       "key_points": "",
-      "example_count": 23
+      "example_count": 24
     },
     {
       "topic": "re__form_name_form_submitted_2026_12_19_10_18_15",
