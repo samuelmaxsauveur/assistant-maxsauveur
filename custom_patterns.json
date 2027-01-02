@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "carte_cadeau_non_pass_e",
+      "topic_label": "Carte cadeau non passée",
+      "situation": "Carte cadeau non passée",
+      "response_template": "Bonjour Hélène,\n\nVotre commande a bien été annulée et le remboursement de 178,75 € est en cours sur votre American Express se terminant par 2009. Comptez 2 à 5 jours ouvrés selon votre banque.\n\nVous pouvez repasser commande en appliquant votre carte cadeau (FDA2 D576 4A46 BF8B) directement au moment du paiement.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "re__max_sauveur___service_client",
       "topic_label": "Re: Max Sauveur — Service Client",
       "situation": "Re: Max Sauveur — Service Client",
