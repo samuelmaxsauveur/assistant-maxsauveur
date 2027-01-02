@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__max_sauveur___service_client",
+      "topic_label": "Re: Max Sauveur — Service Client",
+      "situation": "Re: Max Sauveur — Service Client",
+      "response_template": "Bonjour Antonin,\n\nC'est bien noté, la réexpédition vers Stop Fleurs (18 rue Gabriel Péri, 92320 Châtillon) est confirmée. Le colis partira mardi 5 janvier, vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par Chronopost.\n\nBonne rentrée !\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 19
+    },
+    {
       "topic": "_daily_doc",
       "topic_label": "Document des réponses types (mis à jour chaque soir)",
       "situation": "Document de référence consolidé de toutes les réponses types",
@@ -176,14 +184,6 @@
       "response_template": "Bonjour Mathieu,\n\nLe suivi indique que votre colis a bien été livré à la Consigne Pickup Métro Opéra (23 rue de la Paix, Paris 2e). Si le délai de mise à disposition en point relais est dépassé, Chronopost reprend effectivement le colis et nous le retourne.\n\nDès que nous le réceptionnons ici, vous avez deux options :\n\n1. **Réexpédition gratuite** vers un autre point relais Chrono2Shop de votre choix. Vous pouvez en trouver un ici : https://www.chronopost.fr/expeditionAvanceeSec/ounoustrouver.html\n\n2. **Remboursement** de votre commande, déduction faite de 15,50 € de frais de retour.\n\nDites-moi quelle option vous préférez, et si vous choisissez la réexpédition, indiquez-moi l'adresse complète du point relais souhaité. Je m'en occupe dès réception du colis.\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__max_sauveur___service_client",
-      "topic_label": "Re: Max Sauveur — Service Client",
-      "situation": "Re: Max Sauveur — Service Client",
-      "response_template": "Bonjour Jeremy,\n\nPour la réexpédition vers SUWARNA SUPERMARCHE, voici le lien de paiement : https://secure.payplug.com/pay/2s51JwdFOw3VdPWSmeCJrW\n\nDès réception du paiement, le colis partira vendredi 31 décembre.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 18
     },
     {
       "topic": "votre_avoir_pour_la_commande__14072",
