@@ -2,20 +2,20 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "re__max_sauveur___service_client",
+      "topic_label": "Re: Max Sauveur — Service Client",
+      "situation": "Re: Max Sauveur — Service Client",
+      "response_template": "Bonjour Mathieu,\n\nC'est noté. Votre colis est déjà en cours de préparation pour le point relais Capital 3 (133 boulevard de Grenelle, 75015 Paris). Vous recevrez un email avec votre lien de suivi dès qu'il est pris en charge par le transporteur.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 20
+    },
+    {
       "topic": "carte_cadeau_non_pass_e",
       "topic_label": "Carte cadeau non passée",
       "situation": "Carte cadeau non passée",
       "response_template": "Bonjour Hélène,\n\nVotre commande a bien été annulée et le remboursement de 178,75 € est en cours sur votre American Express se terminant par 2009. Comptez 2 à 5 jours ouvrés selon votre banque.\n\nVous pouvez repasser commande en appliquant votre carte cadeau (FDA2 D576 4A46 BF8B) directement au moment du paiement.\n\nBonne journée,\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "re__max_sauveur___service_client",
-      "topic_label": "Re: Max Sauveur — Service Client",
-      "situation": "Re: Max Sauveur — Service Client",
-      "response_template": "Bonjour Antonin,\n\nC'est bien noté, la réexpédition vers Stop Fleurs (18 rue Gabriel Péri, 92320 Châtillon) est confirmée. Le colis partira mardi 5 janvier, vous recevrez automatiquement un email avec votre lien de suivi dès la prise en charge par Chronopost.\n\nBonne rentrée !\n\nJohn – Service Client – Max Sauveur",
-      "key_points": "",
-      "example_count": 19
     },
     {
       "topic": "_daily_doc",
