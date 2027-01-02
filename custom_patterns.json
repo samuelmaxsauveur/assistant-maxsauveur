@@ -2,6 +2,30 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2027_01_01_14_33_04",
+      "topic_label": "Form name Form submitted 2027-01-01 14:33:04",
+      "situation": "Form name Form submitted 2027-01-01 14:33:04",
+      "response_template": "Bonjour Axel,\n\nAvec 28,2 cm sur votre pied droit (c'est lui qui guide le choix), voici mes recommandations :\n\nPour les Brogues Derby Cuir Grainé Noir : ce modèle chausse légèrement grand, je vous recommande le 43. Il est bien disponible en stock.\n\nPour le Penny Loafer Marron : ce modèle est nouveau et chausse grand lui aussi, donc le 43 est également la bonne pointure pour vous.\n\nN'hésitez pas si vous avez d'autres questions avant de passer commande.\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
+      "topic": "fwd__erreur_commande",
+      "topic_label": "Fwd: Erreur commande",
+      "situation": "Fwd: Erreur commande",
+      "response_template": "Bonjour Sariet,\n\nVotre colis retour est bien arrivé chez nous, merci.\n\nLa bonne paire, Morricone (ceinture western en cuir de veau noir) en 85, est prête à partir. Pour la recevoir, il vous reste à confirmer votre adresse de livraison sur cette page :\nhttps://assistant-maxsauveur-production.up.railway.app/erreur/A6BiwowlnYo8-fXTIy47iw\n\nElle partira dès votre confirmation.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
+      "topic": "commande__13761",
+      "topic_label": "Commande #13761",
+      "situation": "Commande #13761",
+      "response_template": "Bonjour Maxime,\n\nVotre colis retour est bien arrivé chez nous, merci.\n\nLa bonne paire, Morricone (ceinture pony imprimé vache, boucle western) en 95, est prête à partir. Pour la recevoir, il vous reste à choisir le point relais Chronopost (Shop2Shop) où vous souhaitez la recevoir sur cette page :\nhttps://assistant-maxsauveur-production.up.railway.app/erreur/pUsVtZoChH2NjI9NFgUTuw\n\nElle partira dès votre confirmation.\n\nJohn de Max Sauveur",
+      "key_points": "",
+      "example_count": 3
+    },
+    {
       "topic": "max_sauveur___service_client",
       "topic_label": "Max Sauveur — Service Client",
       "situation": "Max Sauveur — Service Client",
@@ -824,22 +848,6 @@
       "response_template": "Bonjour Maud,\n\nMerci pour votre retour et vos bons mots, ça fait plaisir à lire.\n\nPour la couleur de la Gigi marron : c'est un cuir de veau teinté à la main, les tons peuvent paraître très profonds selon la lumière, notamment en intérieur. C'est une caractéristique du cuir, pas un défaut.\n\nPour l'échange en taille 75 : toutes les tailles de la Gigi Marron sont actuellement épuisées, vous avez raison. Nous remettons un réassort en ligne début janvier, ce qui permettra justement à ceux qui souhaitent changer de taille de le faire à ce moment-là.\n\nVoici la marche à suivre pour préparer le retour dès maintenant :\n\n1. Téléchargez et remplissez le bon de retour (motif : « avoir ») : https://maxsauveur.com/pages/livraison-et-retour\n2. Glissez-le dans la boîte avec la ceinture\n3. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nDès réception et contrôle de la ceinture, nous vous envoyons un avoir du prix catalogue de la Gigi, sans que vous ayez rien à payer en plus sur votre prochain achat (hors frais d'expédition). \n\nTrès belles fêtes de fin d'année à vous également !\n\nJohn – Service Client – Max Sauveur",
       "key_points": "",
       "example_count": 1
-    },
-    {
-      "topic": "fwd__erreur_commande",
-      "topic_label": "Fwd: Erreur commande",
-      "situation": "Fwd: Erreur commande",
-      "response_template": "Bonjour Sariet,\n\nL'étiquette que nous vous avons envoyée est malheureusement valable uniquement en France : elle ne peut pas être utilisée depuis la Suisse.\n\nPour compenser les frais que vous aurez à avancer pour le retour, nous vous rembourserons les frais d'expédition initiaux de votre commande #13777 dès réception de la ceinture chez nous.\n\nDès que nous avons reçu et contrôlé le retour, nous vous envoyons la Morricone (ceinture western en cuir de veau noir) en 85, sans frais supplémentaires de votre côté.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 2
-    },
-    {
-      "topic": "commande__13761",
-      "topic_label": "Commande #13761",
-      "situation": "Commande #13761",
-      "response_template": "Bonjour Maxime,\n\nMerci pour les photos. Vous avez bien reçu Morricone - Ceinture Western en Cuir de veau Noir - 95 au lieu de Morricone (ceinture pony imprimé vache, boucle western) en 95 : l'erreur vient de notre préparation, et nous nous en excusons.\n\nVoici votre étiquette de retour prépayée :\nhttps://wing-labelling-system.s3.eu-west-3.amazonaws.com/549146d6-4924-4a03-a1b7-297a86f83bcd/LABEL/2026-12-23/LABEL-e63bf93e-0a79-4b6a-aeb4-abe053bbf7ed-1798058731862-6A08555965300.pdf\n\nIl vous suffit de l'imprimer, de la coller sur le colis avec la paire dans sa boîte, puis de le déposer dans un bureau de poste ou un point Colissimo.\n\nDès que la paire arrive chez nous, nous vous envoyons la bonne. Vous n'avez rien à payer.\n\nJohn de Max Sauveur",
-      "key_points": "",
-      "example_count": 2
     },
     {
       "topic": "re__commande_13551",
