@@ -2,6 +2,14 @@
   "_comment": "Patterns de réponse sauvegardés. Ajoutés ici = permanents sur Railway.",
   "patterns": [
     {
+      "topic": "form_name_form_submitted_2027_01_02_08_11_59",
+      "topic_label": "Form name Form submitted 2027-01-02 08:11:59",
+      "situation": "Form name Form submitted 2027-01-02 08:11:59",
+      "response_template": "Bonjour Claire,\n\nVotre demande de rétractation sur la commande #13726 est bien enregistrée.\n\nPour respecter le délai légal de 14 jours à compter de la réception (le 19 décembre), nous vous invitons à nous retourner la ceinture dans les meilleurs délais.\n\nVoici la procédure :\n1. Téléchargez le bon de retour : https://maxsauveur.com/pages/livraison-et-retour\n2. Indiquez le motif : « rétractation »\n3. Emballez soigneusement la ceinture avec le bon à l'intérieur\n4. Expédiez à : SSL – Solutions & Services Logistiques, 14 avenue Lamartine, 13170 Les Pennes-Mirabeau\n\nJohn – Service Client – Max Sauveur",
+      "key_points": "",
+      "example_count": 1
+    },
+    {
       "topic": "form_name_form_submitted_2027_01_01_14_33_04",
       "topic_label": "Form name Form submitted 2027-01-01 14:33:04",
       "situation": "Form name Form submitted 2027-01-01 14:33:04",
